@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T05:02:38",
-  "next_issue_at": "2026-11-30T10:00:00",
+  "updated_at": "2026-11-30T05:09:10",
+  "next_issue_at": "2026-12-03T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
     {
@@ -11,75 +11,15 @@
       "items": [
         {
           "id": 1,
-          "headline": "UX в финтехе 2026: как создать надежное финансовое ПО",
-          "description": "Исследование трендов UX в финансовой сфере на 2026 год показывает важность дизайна, вызывающего доверие. Это критично для продуктового дизайнера, работающего с конфиденциальными данными.",
-          "source": "habr.com",
-          "favicon_char": "H",
-          "favicon_color": "#1CB0F6",
+          "headline": "Использование AI в маркетинговых исследованиях для мобильных приложений",
+          "description": "Изучите, как команды мобильных приложений используют AI для быстрой проверки идей. Это важно для продуктовых дизайнеров, чтобы ускорить фазу валидации и принимать решения, основанные на данных.",
+          "source": "mobileappdaily.com",
+          "favicon_char": "M",
+          "favicon_color": "#6750A4",
           "published_at": "2026-11-26",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oMjNTTlhFMkp0UjJyOTNVQ1Vkd0JneDJVdGxmbUdPMDhvd3VoQkF0Z2w0Z0Q3UWpSMWdqSjBERW16b3I3d093Vk5adUF1QdIBWEFVX3lxTE03NmdVbjA5WTFJZnFXZmVTazl2ZVA1Smg0bjJxajBnalpJT1VPSmgyelRTNnFpWENyWVhJNEs2SE1tS1ViZnFDVENDZnZhTjl2UTBxQlZqcWw?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Ключевые навыки дизайнера на 2027 год, помимо Figma и AI",
-          "description": "Обзор важнейших компетенций для дизайнеров в будущем, выходящих за рамки владения популярными инструментами. Поможет планировать развитие карьеры и навыков.",
-          "source": "news.itmo.ru",
-          "favicon_char": "N",
-          "favicon_color": "#1CB0F6",
-          "published_at": "2026-11-27",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yOEJvZmpuaEVEZTJkZkRaaTZQaUVpMk9HMmF2OW9zMmF6cTdfZEp2Tlo4UlV1ekhsY1pHRzg1NmQ0SzZsUHR4bUJhSzFNR182aERmeVYyOUdfa0o4di1meA?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Рейтинг ведущих компаний по UX-исследованиям в 2027 году",
-          "description": "Список лучших агентств, специализирующихся на UX-исследованиях, дает представление о лидерах рынка и их подходах. Важно для понимания лучших практик и потенциальных партнеров.",
-          "source": "roboticsandautomationnews.com",
-          "favicon_char": "R",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-11-25",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2xYb05yWkZUQm1FQ2RzSkZvUG5kRTBtd0cxRUtIdDFFU2JLOVJUa01rTUpMXzJHSDNLWXRtU2tpcFdBaUh5ZmlBUy10VEp2cTFmV2xOSERhWktoTWFFaUtVNm9Gd1JNRDZSdFd2VElBM2FRdWYzM1puaFJ2dmlvM3lEclBnLWRydTVvZG40aEZ1OXA0?oc=5"
-        },
-        {
-          "id": 4,
-          "headline": "Исследование выявило критические недостатки интерфейсов ЭМК в реанимации",
-          "description": "Кейс-стади юзабилити электронных медицинских карт показал серьезные проблемы интерфейса, влияющие на безопасность. Подчеркивает важность тщательного UX в критических системах.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-11-25",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTdhZU5JZE1ibXNkTlNXenk3cDVQb1NHVXowMU5pY1pCakxEQi1hX2VXaTJaWXB5YTNtMzZndFFocXdqdWdHMXREcFVmVHd5ZkFWUi10TG1NV0xJU054YlFfTDJKUGoxbHRSRHkxdGxZM2c2Wnl2amxfVFRZYnlreHJoWU9BRG9jLXNrTVZFT0FCSmJyMnFEVmtMTzdhTWdOZXJveS1qR3U2OTdBVzNuS1BFaVkxQ204?oc=5"
-        },
-        {
-          "id": 5,
-          "headline": "Юзабилити и поддержка влияют на внедрение AI в образовании",
-          "description": "Исследование показывает, как простота использования и поддержка стимулируют учителей применять генеративный ИИ. Актуально для понимания факторов внедрения новых технологий.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-11-28",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGhJWTFDbWhiTFJOWGJtdjBHQjJKNHdtR0RaSnFYTHo4aXZjMTNEUkt6OFVzTmk2RFhMVGtMMW9FSmlXT0xPbFRLZG1oaFQ4aXNGZlFhN09nZEZBdWxKeVFkV2NRRTV3U1lDWkJqeEdsOHVPVy0wSW5QSEd1SlBEeUFIQk5CT1dualVxcDBVTjVRV3Rhajc3aDlIbWZJVktWb0hnUjNVLVlhLTNwLUdqTzFWMUI?oc=5"
-        },
-        {
-          "id": 6,
-          "headline": "Мини-программа WeChat улучшает знания о саркопении у пожилых",
-          "description": "Пример успешного мобильного решения, направленного на улучшение здоровья пожилых людей. Демонстрирует, как дизайн может влиять на поведение пользователей в специфических группах.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-11-27",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRS1yQmlabklEQjhhcWdKOGdQVlVPSzlnYzBzQWx5eGtSZ1B3RGd3Y1puNGRCdmhXdHNVc0NOMlFHejZRV3M1OTQ1SFlKcWFxSElHMU4tMHh2dTNNUnphZlZ6OFJtdzNWTFdHWk13QXRKblZPWWVCQlZBalhHanZWM3dOYUtDM1QyRldpeVltakgzTk9aUG11eGc3bjc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96MHRnSjRFRU1IVXU1WWZwVVNmTlYybDVrUmtwdk0wTXA5SF9SaUM3LUp5SGszemZvdlBDajdxaE14cnY3NDNEXzlMVzNySnJ0THJXb09CU2RzdEN0N25wajlwM2lncVFRb2tNZjdDcDkwUDk0bkE?oc=5"
         }
       ]
     },
@@ -90,64 +30,40 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 7,
-          "headline": "Новые правила Яндекс Плюс: уровень определяет возможности",
-          "description": "Изменение политики Яндекс Плюс, где уровень пользователя влияет на доступ к сервисам. Показывает эволюцию программ лояльности и их влияние на удержание клиентов.",
-          "source": "banki.ru",
-          "favicon_char": "B",
-          "favicon_color": "#FFCC00",
-          "published_at": "2026-11-28",
-          "read_min": 4,
+          "id": 2,
+          "headline": "Авито Услуги: половина мам ЮФО ищут больше времени для себя",
+          "description": "Исследование показало, что более 50% мам в ЮФО хотели бы делегировать домашние дела. Это важный инсайт для Профи.ру в понимании потребностей целевой аудитории и развитии предложений услуг для родителей.",
+          "source": "novostivolgograda.ru",
+          "favicon_char": "N",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-11-26",
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdzM5Q1pzeFVWUUQzSVFQQklYZ2dFX1ZRUWx6eEVMVVpEalBCOTJOQkc5WThzSW9XWjMzbGVpZVRJN1IxN1lzZUxsVnAzZzZEVUluN19n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUDZ6Z0wxdFRVQnlyeXVhSkVpdlJtbUpDNzE1SDh2VnlULUxUcmM4eWRrRDhIZUNwWVVoUU85MmYzWmEyRFAwOXg3VVgxOTFaOEVSVnFLZUtxSFY4TWNpaGlWNU1yaEVvRlh3dDhUM0dNNFIzN2RnR2JFQzJBMGE1SHNQXzF3aVpWMmhxVVktVEFhMzJhR01sZGVDTU8yZTdRblMzNm9ITUktVkxDZEVsR1QwZFMyWVdkTm5xS3IzNWMzeUpGOUJkZXV4NA?oc=5"
         },
         {
-          "id": 8,
-          "headline": "«Яндекс» планирует доставку человекоподобными роботами",
-          "description": "«Яндекс» анонсировал использование роботов-гуманоидов для доставки. Это демонстрирует амбиции компании в автоматизации логистики и потенциальное влияние на рынок услуг.",
-          "source": "telecomdaily.ru",
-          "favicon_char": "T",
-          "favicon_color": "#FFCC00",
-          "published_at": "2026-11-27",
-          "read_min": 4,
+          "id": 3,
+          "headline": "Сбои в работе Авито 30 ноября: пользователи столкнулись с проблемами",
+          "description": "Масштабные технические сбои привели к недоступности сервисов Авито. Для дизайнера важно видеть, как такие события влияют на пользовательский опыт и доверие к платформе.",
+          "source": "cybersport.metaratings.ru",
+          "favicon_char": "C",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-11-30",
+          "read_min": 2,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlNQUURwUjZ3STFlNFNoRFdRYnVuaDFpUGlNQ0FtRFl0c1hmOEw0Wm0yc0Fvd3dJZHdDeWNyWjlzcUx2VHE2T2xUYTdLajJqVEwxUlJyZmk0SVV5REc3dzFYelVWNUNzZkZkdEJDcmJZUDMxMzFQbkkybWJjSjBYUGhrQV9qMWhIMDlGRnJESnpuNGJ3NWdZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM0FBckNwRk1oODUxVEpta0lpampjWFd2OVc0NW9LSFV2b2pRU1U2TTFtdlNyYWEtTVYyX1gxa3drNWV5OWFFVGtCSWJzM1JlV3lncEF5U21yVnpLYVFDT3NxWjAtb3kwbU9adjBVVGpfS1Z5ZU4zSTh6dE9CX2VhNFlhblBybFVLMWdjVW1qOA?oc=5"
         },
         {
-          "id": 9,
-          "headline": "«Яндекс Фабрика» открыла онлайн-магазины для своих брендов",
-          "description": "Запуск отдельных онлайн-магазинов для брендов «Яндекс Фабрики». Это расширение присутствия на рынке и изменение бизнес-модели, что может повлиять на конкурентную среду.",
+          "id": 4,
+          "headline": "Wildberries запускает «WB Услуги», конкурируя с Профи.ру",
+          "description": "Крупнейший маркетплейс Wildberries расширяет платформу для поиска частных специалистов. Это создает нового сильного конкурента на рынке услуг, требующего внимания к стратегиям роста и удержания.",
           "source": "prospect.com.ru",
           "favicon_char": "P",
           "favicon_color": "#6750A4",
           "published_at": "2026-11-28",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2NCdmx0TnpfRkNJWVVPMVRqWUVXbjlRYmg0N0Z1bzc5ZnpvSENtcEstMEt6Z0dkTEhVaml2allGVFRVY2ZqZ2VHa2FtMnRJZUo4Z25GODBTMzNGcWNLTFV1YkF0emY1UEVaMTRnWjFXLXA2QkNYTzI4dG5DN0JGYVRQNWFlUWpLeE1YRFlfOG03aUUzSjMwYW5RUUZIQjg5V09Pb2RFR2ZWWG1mTExFVkpndGZzdw?oc=5"
-        },
-        {
-          "id": 10,
-          "headline": "Авито вводит платные звонки и сообщения для некоторых категорий",
-          "description": "Авито тестирует платную модель за контакты в определенных категориях, что значительно меняет бизнес-модель. Дизайнерам важно отслеживать, как это отразится на пользовательском пути.",
-          "source": "appleinsider.ru",
-          "favicon_char": "A",
-          "favicon_color": "#FFCC00",
-          "published_at": "2026-11-25",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmZxeGhHWTRXdE5PcmVYOXRabU10NjZScWFjYjdIcDZlRW5yVFZsemotQzZPOG54dHRoSjBveWRUc3RKUnFsSm5RaE9HREdZZ3M3T0M1VTI3TjNxUTVSb0FSMm1FQmxRZ2UxYnNhUWdSTjBGVmFRaC13c0w3dldWdWNkUWpxZkRGdzlGeFNsYU96UER0R2cyX0VHcGROWE1LakRlX1BrY2JCLXVwMGw5LXExT0JUZTQ3WVg1VTFzYXhkMHBZUXd4QWhyWkF1Zm0y?oc=5"
-        },
-        {
-          "id": 11,
-          "headline": "Wildberries расширяет «WB Услуги» для частных специалистов",
-          "description": "Wildberries активно развивает свой сервис «WB Услуги», добавляя новые категории специалистов. Это прямое усиление конкуренции на рынке услуг для Профи.ру.",
-          "source": "prospect.com.ru",
-          "favicon_char": "P",
-          "favicon_color": "#9A1869",
-          "published_at": "2026-11-28",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdTU4UW51NldScW0tSWVnNjdSbGIwYi1fUFFSRXZDYnVzSVpMdnZJY2FiSkhxN1ZldWJkbmJGZUQ3UlhKaFV3SlVmQnBmODRHamIzMUNacUwtYUFVbGRPbjFBcE40bjByT09IeWxWV25OeDh5QmpjSHRKclZ2RDZRc1ZqVWhWUTNJMktnZ0szQnhCVGZuSWdZNm5KS2xGZ0l0d2l3ZFVVRE1HT29JeGNLM0FsRkdZZWpnZGZrdnNaT3N3SXp4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1lQc0tLaE5CTVJzWnRYczJXV3ltX3V5RXlPcTJOTHY1YkpjRWdaQkNaY3lYZWFveU5GSU5DOEpFMzNZMXNnMWV2OGRDTkxCT1NYWjVBUEhTYWw3cW5FYzBmbEMtemhwdFNFbFo0Q045dTBTb1otY3p2cE5JT3UzZmRjZ2xKWno3b2xTQ24zaERfcHlIeUZPem1sR2Y1NXJSOTVfdUVpNTlJOHpMa2pSN2JNbFM4N1VF?oc=5"
         }
       ]
     },
@@ -158,76 +74,76 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 12,
-          "headline": "Лучшие AI-генераторы изображений 2026: обзор достойных инструментов",
-          "description": "Обзор и сравнение лучших AI-инструментов для генерации изображений. Поможет дизайнерам выбрать наиболее эффективные решения для работы с визуальным контентом.",
-          "source": "cnet.com",
-          "favicon_char": "C",
-          "favicon_color": "#1CB0F6",
-          "published_at": "2026-11-25",
-          "read_min": 4,
+          "id": 5,
+          "headline": "Anthropic запускает Claude Design: AI для прототипов и презентаций",
+          "description": "Новый инструмент Claude Design от Anthropic позволяет создавать прототипы и презентации с помощью AI. Это меняет подходы к быстрому прототипированию и генерации идей для дизайнеров.",
+          "source": "iphoneislam.com",
+          "favicon_char": "I",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-11-27",
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZNWxfdUZFQ1lfVF93UUVIYlVucmJoMWRpQUw4Mm1mazFUM24tRVk0S0pfUkg3SDd0T0ZvYjZ1UlJkWGUyNGk5OGJhM2JLNjZENy04OGpoQXVKT1BZbmdVZ3F5c2hIQ1ZNb3VGTnZMRXlTYUREblRfcEc2LWw1QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQjV4YmtqWVZhUFBLVXV2c1dSanUzRG52d2JibnFES05RZzRncWMtOGIwS2dnS0NqTUFQY2pqNnpwLVJVQ09MaXVyemJZN3BJSXowUVotWlpnZURwU0hfQ0pZNEF3a2gwbXloeDMyVXBJeGxjLUhKVlBiNFZ2em9pQTJJengzZ3ptMFJGU3JwMmZlWnBJRHdELTBLTVJocndKNmUtbU9mdWU2TWw2N01CNTlZeDVmc29mZ3BWMU11WmxSSHlhbmhpVUtYRC10VnB2c3JvUExueFRubGxJVjJ5OTUwbi1FaUU0?oc=5"
         },
         {
-          "id": 13,
-          "headline": "Adobe, Figma и Canva нацелены на бизнес с AI-инструментами",
-          "description": "Крупные игроки рынка дизайна активно интегрируют ИИ в свои продукты для корпоративного сектора. Это указывает на тренд в развитии профессиональных дизайн-инструментов.",
+          "id": 6,
+          "headline": "Adobe, Figma и Canva активно внедряют AI в корпоративный дизайн",
+          "description": "Крупные игроки дизайн-индустрии, такие как Adobe, Figma и Canva, фокусируются на AI-инструментах для бизнеса. Это указывает на сдвиг в стратегиях и новые возможности для продуктовых дизайнеров.",
           "source": "biz.chosun.com",
           "favicon_char": "B",
           "favicon_color": "#6750A4",
           "published_at": "2026-11-26",
-          "read_min": 4,
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVQ1cHJFQUdPQjlUdzhvTEhVWGRWcGNNcm9LYmtmeWxjQ1RPcDgwTktpMldLRlhmZlFyUnZkcC1VcmdpNzdpNW95dVVxLWZDSkIwUHZ6S2d0d0RzWl90M21DUG1ZNktCTXoydlgtUHV0dW5JMzN0aXV4NjhueGRIX09xTFUySzZ3aXJxNER30gGOAUFVX3lxTE9xVDVwckVBR09COVR3OG9MSFVYZFZwY01yb0tia2Z5bGNDVE9wODBOS2kyV0tGWGZmUXJSdmRwLVVyZ2k3N2k1b3l1VXEtZkNKQjBQdnpLZ3R3RHNaX3QzbUNQbVk2S0JNejJ2WC1QdXR1bkkzM3RpdXg2OG54ZEhfT3FMVTJLNndpcnE0RHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Rb09JNGN2ZF9vS2ExaVhjWFJvNUY1TkhtcVo1RXZsMzJ1NjRZNzh4UTRMdThrNWlVVGJXUUUzcUFXNnlNMUVBeTc3SVRjSUJ5YU9yN1NBMTRjd282elFHYnRoN3hHa1hSUF9YeUFqQ3JnWGdCZ0xkdW930gGOAUFVX3lxTE9xVDVwckVBR09COVR3OG9MSFVYZFZwY01yb0tia2Z5bGNDVE9wODBOS2kyV0tGWGZmUXJSdmRwLVVyZ2k3N2k1b3l1VXEtZkNKQjBQdnpLZ3R3RHNaX3QzbUNQbVk2S0JNejJ2WC1QdXR1bkkzM3RpdXg2OG54ZEhfT3FMVTJLNndpcnE0RHc?oc=5"
         },
         {
-          "id": 14,
-          "headline": "Важность AI-перевода изображений для глобальных команд в 2026",
-          "description": "Объяснение, почему AI-перевод изображений станет ключевым для международных креативных команд. Поможет дизайнерам понимать новые возможности локализации контента.",
-          "source": "techloy.com",
-          "favicon_char": "T",
+          "id": 7,
+          "headline": "Топ-16 AI-конструкторов сайтов для создания дизайна",
+          "description": "Обзор лучших AI-конструкторов сайтов показывает тренд на генеративный дизайн интерфейсов. Дизайнерам полезно изучить эти инструменты для оптимизации рабочих процессов и быстрого запуска проектов.",
+          "source": "shopify.com",
+          "favicon_char": "S",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-11-26",
+          "read_min": 7,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lSWZmcDR2dzJZbG1zSkxkWFlGRWxlSjJGZ2MyNWxkYTI4NHRSTmNOLUlOd1h1cGlpODdNZTlMOXk3d3B5cHZUcjdRVWswNkh2cjdQVjk5LWxoUQ?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "Обзор Adobe Express: возможности и применение для дизайна",
+          "description": "Adobe Express, усиленный AI, предлагает упрощенные инструменты для создания контента. Это делает мощные функции дизайна доступными для более широкого круга пользователей и может изменить ожидания от других дизайн-инструментов.",
+          "source": "coursera.org",
+          "favicon_char": "C",
           "favicon_color": "#6750A4",
           "published_at": "2026-11-26",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckt5S3B5Y3lnaDZnbHhDUmFHWDFObTQ1WlFtMnhndnN6c2VUSTBnM3hLbVVwdFdUWGxqOUxmNDBPSEptMU9LWmRTMkxWdTRSMVNuc0VHWmFfQ1EtQl92LXExZHdGQ2hNdXdrU0hIeVRTU0pGSGRZekNpOC00VFJMVUN3SV94dzdYZFY3ZEZIa1RiNkxzeVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zeWtLdkZmNkc2R1JlbXZ2U252aWp3bmdsMGRlM0FCQmxXTGMtbzBGaW01QVg0dFFzX2lHNEo4MlpEdC1BRWtBb2ktdTViQnF3XzF3aDJlVC1HeFk?oc=5"
         },
         {
-          "id": 15,
-          "headline": "Canva открывает MCP для разработчиков, добавляя AI-инструменты и API",
-          "description": "Canva расширяет свою платформу для разработчиков, предлагая новые AI-инструменты и API. Это позволит создавать более сложные и автоматизированные дизайн-решения.",
-          "source": "itvoice.in",
-          "favicon_char": "I",
-          "favicon_color": "#00C4CC",
-          "published_at": "2026-11-27",
-          "read_min": 4,
+          "id": 9,
+          "headline": "Кейс: проектирование и аудит AI-агента для финтеха",
+          "description": "Изучение процесса проектирования и проверки AI-агента дает ценные уроки по UX для сложных систем. Это помогает дизайнерам понять этику, функциональность и тестирование AI-продуктов.",
+          "source": "mlq.ai",
+          "favicon_char": "M",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-11-29",
+          "read_min": 6,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVl8wSktybmdRaHJNT1hqckk1TlU1X0MwQnlvLVR5aGMwd3VBRlVYc0VpUWI2ZFN1TlZYdVZFT0ZuUVVJWERkU2oweU4zNE5yc0kzQUx1V2NKV1ZiVVN2UmZOYTJ6SW1teTI1UkRTUk5hVExKZmE4a2lhRU80ajhNVzdNMEg3REF5ZzZVa0diZTZqMGhmSlRkR3ZZb2FZU29UNU14bFF1dUlDQkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xOUVjUlhiZWtoQWZ6TVhKd2swS2F0YTEzNGNuYy16UTlLLTdOOFdlbXRIRWhJNFozY0MzVll4M1FXQmdJZmttazQ5MGxmc2xYY3VUTmlOTldqZS1xbFRVSVNpZjV5S1I3RzhvbTZ0VUpueFpscWRr?oc=5"
         },
         {
-          "id": 16,
-          "headline": "Тест 10 AI-фоторедакторов для iPhone и Android: результаты",
-          "description": "Сравнительный обзор десяти мобильных приложений для редактирования фото с использованием ИИ. Полезно для выбора инструментов для быстрой обработки изображений.",
-          "source": "perfectcorp.com",
-          "favicon_char": "P",
+          "id": 10,
+          "headline": "Расширение использования AI-инструментов для дизайна в мире",
+          "description": "Компания Renesas отмечает рост внедрения AI-инструментов в процесс проектирования. Это подтверждает глобальный тренд на автоматизацию и оптимизацию дизайн-процессов с помощью искусственного интеллекта.",
+          "source": "finance.yahoo.com",
+          "favicon_char": "F",
           "favicon_color": "#6750A4",
           "published_at": "2026-11-27",
-          "read_min": 4,
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPandTcFlnZTA0REZNZkY1ZXBFM0RrNlVBSDhxcVBucU1kbVcwU0RiZDA5dXZocDZnWkV2V1ZfRUFJUUJfM29zMlg4OGFrenlBaThvbUxZRGRVX0kzZFN3N0xMMFBQdFFDSjVuVFN2S3RtTk04RjhpNUYzWFAxdEt5b1JFNlBPSm5VOWZSSUlXQ281b18xSDhhRmdvbw?oc=5"
-        },
-        {
-          "id": 17,
-          "headline": "Дилан Филд (Figma): AI не заменит мышление, вкус дизайнера важнее",
-          "description": "Генеральный директор Figma Дилан Филд подчеркивает, что ИИ — это инструмент, а не замена креативного мышления и вкуса дизайнера. Важное послание для всех продуктовых дизайнеров.",
-          "source": "app.dealroom.co",
-          "favicon_char": "A",
-          "favicon_color": "#0ACF83",
-          "published_at": "2026-11-25",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeEd0Z2FsR2RpRm84SFpuamlDaEJ1emVZVnRmTjhGLWlOVkk1ekh0RmdVSHZ0NkRiUVB1bG9kOWd5Q1IxUVNESVktTnV4N3ljcVVVd0dsWmQyNlhvUVZWc25yMUNGVDFuUzJHTGJaSTlaY2JobDZHbjdTRi1iaHZwbEhDUVI3ZmRVM2ptZjZXY2VSWTZrZ3NzYjNfaEhuRnkxMzFLSTBrcTJjSEhaVldpSzRXVkRGb0dKZTQyM3JUcDVhdnBwQk1FTEtodXhXMjJNaE5hZ1ZPSFotYjh3MHdUd3dpb3BDTnlDZ1pEUkRRRlhETFJjdXcxMWFB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnI1ckQtSXMtM0VqMmJPU2tUUU54S2xaNHA4Mzg1YWV6ZEdYLU1wT29vZGQ5YkRkVmZ4RmJ1RzdlVUs4dzY0MjZwcjg5ZUh1MlB0VnV6WkNwQ0o5R282R2h6UDRPV2pYNVY4elltdEM4TjJBeXB4QjhWMExfMzBMQ3JUNmd2czlXR2VISlR6TFJKVjlFRG1HZ2xn?oc=5"
         }
       ]
     },
