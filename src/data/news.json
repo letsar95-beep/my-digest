@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T05:01:06",
-  "next_issue_at": "2026-12-03T10:00:00",
+  "updated_at": "2026-12-03T05:01:01",
+  "next_issue_at": "2026-12-07T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
     {
@@ -11,39 +11,39 @@
       "items": [
         {
           "id": 1,
-          "headline": "UX Roundup: что устарело в AI и новые тренды интерфейсов",
-          "description": "Якоб Нильсен выпустил новый обзор: анализирует устаревшие паттерны работы с ИИ, развитие видео-генераторов и рост пользовательских ожиданий к продуктам.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#1C355E",
+          "headline": "Тренды веб-дизайна 2027 года: ключевые направления",
+          "description": "Обзор пяти главных тенденций в веб-дизайне на 2027 год. Помогает дизайнерам адаптировать визуальный язык под новые ожидания пользователей.",
+          "source": "coursera.org",
+          "favicon_char": "C",
+          "favicon_color": "#0056D2",
           "published_at": "2026-11-30",
           "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Cb0ZoNHJNWktLT1ZuWE1zM1ZYNzNKaEI3bzZsZlVxc2ZPTEN3QXFVSGUxNEdBXzRSSjJuMU9wYUhIOFJPVWgxWnV0WjUyVWVnQ21SQ0ZhYjBiRTlLUm9SQw?oc=5"
+        },
+        {
+          "id": 2,
+          "headline": "UX-дайджест Якоба Нильсена: актуальность ИИ-исследований",
+          "description": "Новый выпуск разбора трендов от Якоба Нильсена. Обсуждается быстрое устаревание старых ИИ-паттернов и появление новых подходов к проектированию.",
+          "source": "jakobnielsenphd.substack.com",
+          "favicon_char": "J",
+          "favicon_color": "#FF6719",
+          "published_at": "2026-11-30",
+          "read_min": 6,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mU2EwMWJnWmptYk11U3hGa3A5Z25CVzJ0RFFYN25BblRMWm9pTjliMzJON2lPdUdsUjYzMjhzMkhVZThIOGhWQmd6SzB0LURLZXAyd1Y5aWRzU09IVDJtOEc5aFZySU5SYUE?oc=5"
         },
         {
-          "id": 2,
-          "headline": "Интегрированное мобильное приложение Femuna получило 4.2/5",
-          "description": "Опубликовано юзабилити-исследование мобильного приложения на основе опроса 185 женщин. Помогает понять метрики оценки удобства сервисов.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#2E7D32",
-          "published_at": "2026-12-02",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkRqT0dHRExIMzBYY19hY2ppMktZQmlZcGNKT3ZIX200MmE1WEhDU3YtUlQxdWNkWmxkTENmcEN5bWMtVmNZSG1NQXhla0JxNlR0N28xUHpqVUNNb1JjNy1jUVBUYTEzZ0p4T3d5M2Q2QmFtUldWSXI1WE9YUkNhcklrRFJoZTVha19aNG8tVFY5U0tDaTM0dWlGZUJIRmM?oc=5"
-        },
-        {
           "id": 3,
-          "headline": "Новый унифицированный фреймворк для дизайн-лексикона",
-          "description": "Исследователи предложили универсальный язык описания UX-паттернов, улучшающий коммуникацию между продуктовыми дизайнерами и разработчиками.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#2E7D32",
+          "headline": "Как дизайн Spotify реализовал самый амбициозный Wrapped",
+          "description": "Закулисный разбор создания интерактивного и визуального опыта для ежегодных итогов Spotify. Полезный кейс для продуктовых команд о вовлечении.",
+          "source": "fastcompany.com",
+          "favicon_char": "F",
+          "favicon_color": "#000000",
           "published_at": "2026-12-02",
-          "read_min": 4,
+          "read_min": 7,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTFxbkxBaDZhMEkwQVRMVTd1RERkUl90eGMza0NWQVhKbzZoSkQtek9aSHU3NnhzSXNwYWswd2laNWR6NmZwMnZnUG92QW1ER0lPS0NXc3ZPbEh4ZkNWV2ZLNllNQ0hrQmVsQVFaZ052NFdQNmd1LUtfMHd0M2VCdFgxVXlVMmp4NDZpX3dVZW9Ic0NrR2V0bWN0c1BkSGg2Q1JRekpzYmNyMjdUMUJyVmVpR3Nrc1VuU1d3b1NPNUl1YXFGQVVxX0FXYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWFsNHF5RmF6U1FWWTY3ajJFdGtYSmhVU2NpV3Zlem1QWmU1cmk0RlJySjZyV0Q5T3RlQmFiNjZzMm4yeGtZWlNiSnBrS0tlZkVoYUVKejY1WlpzMGplVS1qYjhrMEZndlNUS1ZSd1ZmOThBUEFycFl0UldoVGI5Qg?oc=5"
         }
       ]
     },
@@ -55,27 +55,39 @@
       "items": [
         {
           "id": 4,
-          "headline": "Авито обновил рекламный кабинет и запустил новый таргет",
-          "description": "Маркетплейс услуг и объявлений выкатил обновление кабинета для продвижения, добавив новые инструменты таргетинга. Важно для понимания монетизации конкурента.",
+          "headline": "«Яндекс» открыл доступ к ИИ-агенту «Действуй!» в Алисе",
+          "description": "Пользователи получили возможность делегировать ИИ сложные повторяющиеся задачи. Важный шаг экосистемных ассистентов в сторону автономности.",
+          "source": "computerra.ru",
+          "favicon_char": "C",
+          "favicon_color": "#FFCC00",
+          "published_at": "2026-12-02",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMkpZVUxDWXUwM09ZQnA0QlJGSV8wbDdiVzdHMk9pR1d1RVp3SVRxbDdwOVByQm95Z1RGS1ZUbGIzSzFpUnBCZ1hDTTM0enZEQnQzQi1ma2dSVFNkSV83cHRuQWIyVERrSUs1bkpGVmRVcFdlRTZDTG0yVkxLeG5qRzVsZGlSLWlUd1Z5TlNjc1lNa1ZJcVRSenB5X2QyQ3Rzang4Ui1feWtXeDVwZDF2Y1N1Q3hzV2lXcmc?oc=5"
+        },
+        {
+          "id": 5,
+          "headline": "Обновления рекламных кабинетов Авито и Яндекс РСЯ",
+          "description": "Маркетплейсы и рекламные платформы выкатили новые инструменты таргетинга. Полезно для понимания того, как меняется монетизация услуг и товаров.",
           "source": "adindex.ru",
           "favicon_char": "A",
-          "favicon_color": "#7F00FF",
+          "favicon_color": "#0047FF",
           "published_at": "2026-11-30",
-          "read_min": 3,
+          "read_min": 4,
           "is_ui_update": true,
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1obEtOb3ZaUmgzT0NxNkhjY2UyUDZoTE4yNkVubzhHTWFvWWROTnVMckxPYUp6SXpMX2JtSU9BRzJMUW1RcDE4d19vcmV5aW5Ha1pDdVZuOFI5bm5veVVSdnBGOWh2MXRS?oc=5"
         },
         {
-          "id": 5,
-          "headline": "Яндекс Go расширил интеграцию оплаты в транспорте",
-          "description": "Сервис продолжает экспансию платежных сценариев в регионах (Новосибирск), обновляя привычные паттерны оплаты повседневных услуг в мобильном приложении.",
-          "source": "vn.ru",
-          "favicon_char": "V",
-          "favicon_color": "#FC3F1D",
-          "published_at": "2026-12-01",
+          "id": 6,
+          "headline": "МТС и Ozon Банк объединили связь и финансовые сервисы",
+          "description": "Крупные игроки продолжают развивать суперприложения и бесшовные экосистемные подписки. Влияет на паттерны поведения пользователей в финтехе.",
+          "source": "telecomdaily.ru",
+          "favicon_char": "T",
+          "favicon_color": "#E30611",
+          "published_at": "2026-12-02",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdDJxSzMzc2hlTHVCZm5GMll4ZkdBVGJHdGt6b0JzZTVzWWVvQmtjb2NJUC1IdkI5X1N4aEZMakZ5UGg4RURIdEhITUpnMXFuekhCNXRwZlBvdEIzaVdHMW4zQnVieDB5UGo2aVpFd3ZXV3NJUUY1SlpISnNjaVdLNnBZZkJUZm41emRqeVdweGg2SVBxMExsVEJB0gGiAUFVX3lxTE5xWVNieGI3OU4tb1gtVEFjRXZYaUNzWjcwcWluRnpxMlJQYmhqNkRuSG1zV3FFd3BzSUh4QzRUVy1DRmljQVpWVFIwQ1lWTGx5RDhFU3JEeHVJXzloQzAwcFNHLXpwRVNJbXUxZG9WdU5tUU5sb2ljT1NhSUVvcnB2cHpmR0hvTTVNOExIeS1MZExjeWN6dWZwSGdNcHBmRF94Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG9PUXJCellsU0dxcGJYcC1zOVdSdFB5cnhrVEVaT052TEJVTGRGeVBFQ2V3Sm51cVFfcWcxZXhPS1Ixc25JQXUwVzRjQ3BpS3dYVVhldFJIaEUxdlBRZG56OXdIT1NCYUdTb09jR0JLVTlTQm8wQXZVUFN6eTNqcy1vUE5lRVpFQTVQd3VtV3BIZzNwcmxZ?oc=5"
         }
       ]
     },
@@ -86,36 +98,24 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 6,
-          "headline": "Baidu представила модель Unlimited-SVG для растрово-векторной графики",
-          "description": "Новая нейросеть конвертирует растровые изображения в чистый SVG. Полезный инструмент для ускорения работы с иконками и векторным UI.",
-          "source": "explainx.ai",
-          "favicon_char": "E",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-01",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmlTY0gzZ2lkRFdScXEwRTVrUFFTdTZZR3pyeE9FOVlzLWtOcEhEWDFuTm12X2dTRzlYSkJOOUdUZGxmdjRwYXNsVmtxVmlTZUlXZDVKOHM0bFNZRkxKRGFBWjJXLW1oa19OMXFIUmk1c0EwZFVJNHYyZUlxbjB2WEUwcUdHeVA5dVY3Y3duMWViVG0yb1hjX29kT0hseW1OU3pkYldfTQ?oc=5"
-        },
-        {
           "id": 7,
-          "headline": "Обзор альтернатив Adobe Illustrator в 2026 году",
-          "description": "Подробный разбор современных векторных редакторов с упором на ИИ-функции и новые рабочие процессы для графических и продуктовых дизайнеров.",
-          "source": "learn.g2.com",
-          "favicon_char": "L",
-          "favicon_color": "#FF6D00",
-          "published_at": "2026-12-01",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sdTQzNXRNczdqWWg1NkQxUmtlLUdOdzNleVRkcnlFSnh0UF9rd1l5RmQ1b21QWWZ3OW5PMmhIcWl3cVdsSE1hUkk2NzZFX3hnV1V4dEo2dGFPQWpGSFZhZdIBcEFVX3lxTE5Xc2daUnVxVmhxVWtETUlWRlVwc21TTmVVTTJRRHY5NHQ3a2dhNDAzNkhGUkxKR29EZG9tM2J2elFYOHgwd01pMGdsQ3pZaTE1LU91cHZnVmZrU3FLcUR3bmNXcGdBQXA4bVJheFp0cVM?oc=5"
-        },
-        {
-          "id": 8,
-          "headline": "Разбор Anthropic Claude Design: доступ, цены и кейсы",
-          "description": "Анализ возможностей нового инструмента Claude Design для генерации макетов, слайдов и элементов брендинга силами искусственного интеллекта.",
+          "headline": "Тест лучших ИИ-инструментов для UI-дизайна в 2026 году",
+          "description": "Сравнение пяти современных платформ для генерации интерфейсов по единому брифу. Оценка сильных и слабых сторон нейросетей в прототипировании.",
           "source": "felloai.com",
           "favicon_char": "F",
           "favicon_color": "#6750A4",
+          "published_at": "2026-11-29",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UWEtUFMya0MtNWt5eVdVUkIxclB1OGhpd1EzRVlPX0VscVdzSE1QVW5FRnZQYndST0JiQXZuTjZETFhqZmJTaTdULU5yWDdhMDhfVg?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "Разбор Claude Design: возможности ИИ-инструмента от Anthropic",
+          "description": "Всё о новом инструменте дизайна от команды Claude: принципы работы, ценообразование и сценарии применения для продуктовых дизайнеров.",
+          "source": "felloai.com",
+          "favicon_char": "F",
+          "favicon_color": "#D97706",
           "published_at": "2026-11-29",
           "read_min": 4,
           "is_ui_update": false,
@@ -131,15 +131,15 @@
       "items": [
         {
           "id": 9,
-          "headline": "State of Fashion 2027: тренды роста для платформ и маркетплейсов",
-          "description": "McKinsey выпустил отчет о трансформации электронной коммерции и платформ, задающих новые стандарты покупательского опыта и онбординга.",
-          "source": "mckinsey.com",
-          "favicon_char": "M",
-          "favicon_color": "#002D62",
+          "headline": "Исследование: скрытая цена плохой информации о товаре",
+          "description": "Новые данные показывают, как ошибки в описании и структуре карточек товаров приводят к оттоку пользователей до этапа чекаута на маркетплейсах.",
+          "source": "digitaljournal.com",
+          "favicon_char": "D",
+          "favicon_color": "#6750A4",
           "published_at": "2026-11-30",
-          "read_min": 6,
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWjJqN29fRWwzd05HR1VvbVFyQTNXeTZfX09PUlhsX3ZqVzY0RjZNVU02elh2a1ZmZnFFTlEtQnR1cGdnMmVwZmhibzBGLVo5LXc1elF6VU54WktEQ29BQmJ6aW5RN1poYUstdHpBWFFLeHF6X1BQWHU5cE5acElQLUYySEdyZE1kWVJnMXM0WXM3eVI2UGJFTjJCZlhYVVVCV2c5eUt5cmlic1FFT1ZKN1h4SmNVclVacWxFcGczelZzbS01MXRteHpwVXBKb1pzcHB4MFQycHczUGNrVWJTOHAyb09aZGtWeThZ?oc=5"
         }
       ]
     }
