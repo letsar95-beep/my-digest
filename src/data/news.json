@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:01:01",
+  "updated_at": "2026-12-04T05:01:02",
   "next_issue_at": "2026-12-07T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,8 +11,8 @@
       "items": [
         {
           "id": 1,
-          "headline": "Тренды веб-дизайна 2027 года: ключевые направления",
-          "description": "Обзор пяти главных тенденций в веб-дизайне на 2027 год. Помогает дизайнерам адаптировать визуальный язык под новые ожидания пользователей.",
+          "headline": "Тренды веб-дизайна на 2027 год",
+          "description": "Обзор ключевых визуальных и интерактивных тенденций, которые будут определять развитие интерфейсов в новом году.",
           "source": "coursera.org",
           "favicon_char": "C",
           "favicon_color": "#0056D2",
@@ -23,27 +23,39 @@
         },
         {
           "id": 2,
-          "headline": "UX-дайджест Якоба Нильсена: актуальность ИИ-исследований",
-          "description": "Новый выпуск разбора трендов от Якоба Нильсена. Обсуждается быстрое устаревание старых ИИ-паттернов и появление новых подходов к проектированию.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6719",
-          "published_at": "2026-11-30",
-          "read_min": 6,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mU2EwMWJnWmptYk11U3hGa3A5Z25CVzJ0RFFYN25BblRMWm9pTjliMzJON2lPdUdsUjYzMjhzMkhVZThIOGhWQmd6SzB0LURLZXAyd1Y5aWRzU09IVDJtOEc5aFZySU5SYUE?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Как дизайн Spotify реализовал самый амбициозный Wrapped",
-          "description": "Закулисный разбор создания интерактивного и визуального опыта для ежегодных итогов Spotify. Полезный кейс для продуктовых команд о вовлечении.",
+          "headline": "Дизайн Spotify Wrapped 2026",
+          "description": "Закулисье создания одного из самых масштабных интерактивных релизов года. Полезно для продуктовых дизайнеров.",
           "source": "fastcompany.com",
           "favicon_char": "F",
           "favicon_color": "#000000",
           "published_at": "2026-12-02",
-          "read_min": 7,
+          "read_min": 4,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWFsNHF5RmF6U1FWWTY3ajJFdGtYSmhVU2NpV3Zlem1QWmU1cmk0RlJySjZyV0Q5T3RlQmFiNjZzMm4yeGtZWlNiSnBrS0tlZkVoYUVKejY1WlpzMGplVS1qYjhrMEZndlNUS1ZSd1ZmOThBUEFycFl0UldoVGI5Qg?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Эволюция интерфейсов: обновление YouTube Mobile",
+          "description": "В мобильном приложении YouTube заметили визуальное обновление с полупрозрачными элементами в виде капсул.",
+          "source": "designcompass.org",
+          "favicon_char": "D",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-01",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMEVUWE40Ymh5elhudkV3aFUtQjBpZkFfbmg0OEo1dDBYY0RwUWo4QkxPazVqU19fNWdLVzkyRVI3aWlLaG1hT3VQV1QxeUFFdnVFTFRmYVF0aTU2QnFtN2tfbE9nX0pSWWdiSVNpWXI2N0xQOC10YkNoaw?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "Трансформация UX-исследований в эпоху ИИ",
+          "description": "Microsoft Research делится подходами к перестройке команд UX-исследователей под влиянием генеративных технологий.",
+          "source": "microsoft.design",
+          "favicon_char": "M",
+          "favicon_color": "#00a4ef",
+          "published_at": "2026-12-03",
+          "read_min": 6,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkZXQWxBTlJKdWhoc3Fnc05KNHMzRjg1NGlMaWlrWnhyc2VlZmdyS3FhcnM4VHpsc01rT0thQXVvVWcwdTNEZzY4YXNzZU9SbC1NM2dCM3BSVHkxbTF1MG82THljT0tKYkc3dlNsSzJMVVRFc0lvbDdqSXNzOGlVVnBPeVh0TFdDWUFtS3VKajBkVEVuT1hPZ2lTYkJxa2RPdFdNY3MtbktZZw?oc=5"
         }
       ]
     },
@@ -54,40 +66,16 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 4,
-          "headline": "«Яндекс» открыл доступ к ИИ-агенту «Действуй!» в Алисе",
-          "description": "Пользователи получили возможность делегировать ИИ сложные повторяющиеся задачи. Важный шаг экосистемных ассистентов в сторону автономности.",
-          "source": "computerra.ru",
-          "favicon_char": "C",
+          "id": 5,
+          "headline": "Алиса AI и ИИ-агент «Действуй!» в экосистеме Яндекса",
+          "description": "Яндекс открыл доступ к новому ИИ-агенту для всех пользователей Алисы. Важно для анализа ИИ-сценариев в сервисах.",
+          "source": "bg.ru",
+          "favicon_char": "B",
           "favicon_color": "#FFCC00",
           "published_at": "2026-12-02",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMkpZVUxDWXUwM09ZQnA0QlJGSV8wbDdiVzdHMk9pR1d1RVp3SVRxbDdwOVByQm95Z1RGS1ZUbGIzSzFpUnBCZ1hDTTM0enZEQnQzQi1ma2dSVFNkSV83cHRuQWIyVERrSUs1bkpGVmRVcFdlRTZDTG0yVkxLeG5qRzVsZGlSLWlUd1Z5TlNjc1lNa1ZJcVRSenB5X2QyQ3Rzang4Ui1feWtXeDVwZDF2Y1N1Q3hzV2lXcmc?oc=5"
-        },
-        {
-          "id": 5,
-          "headline": "Обновления рекламных кабинетов Авито и Яндекс РСЯ",
-          "description": "Маркетплейсы и рекламные платформы выкатили новые инструменты таргетинга. Полезно для понимания того, как меняется монетизация услуг и товаров.",
-          "source": "adindex.ru",
-          "favicon_char": "A",
-          "favicon_color": "#0047FF",
-          "published_at": "2026-11-30",
-          "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1obEtOb3ZaUmgzT0NxNkhjY2UyUDZoTE4yNkVubzhHTWFvWWROTnVMckxPYUp6SXpMX2JtSU9BRzJMUW1RcDE4d19vcmV5aW5Ha1pDdVZuOFI5bm5veVVSdnBGOWh2MXRS?oc=5"
-        },
-        {
-          "id": 6,
-          "headline": "МТС и Ozon Банк объединили связь и финансовые сервисы",
-          "description": "Крупные игроки продолжают развивать суперприложения и бесшовные экосистемные подписки. Влияет на паттерны поведения пользователей в финтехе.",
-          "source": "telecomdaily.ru",
-          "favicon_char": "T",
-          "favicon_color": "#E30611",
-          "published_at": "2026-12-02",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG9PUXJCellsU0dxcGJYcC1zOVdSdFB5cnhrVEVaT052TEJVTGRGeVBFQ2V3Sm51cVFfcWcxZXhPS1Ixc25JQXUwVzRjQ3BpS3dYVVhldFJIaEUxdlBRZG56OXdIT1NCYUdTb09jR0JLVTlTQm8wQXZVUFN6eTNqcy1vUE5lRVpFQTVQd3VtV3BIZzNwcmxZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qMlY0MlpKcTMwYjBqakxuZ1p5OHhxazFLaTBra09nbTdUV2VPRUZ2Q2ZjTURJMnZjelpJZWNZOFBXcVB5VFdmMG9nM3F4cVhTQ3FjMXVzZUlEaThpM280Wlp3?oc=5"
         }
       ]
     },
@@ -98,28 +86,16 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 7,
-          "headline": "Тест лучших ИИ-инструментов для UI-дизайна в 2026 году",
-          "description": "Сравнение пяти современных платформ для генерации интерфейсов по единому брифу. Оценка сильных и слабых сторон нейросетей в прототипировании.",
-          "source": "felloai.com",
-          "favicon_char": "F",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-11-29",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UWEtUFMya0MtNWt5eVdVUkIxclB1OGhpd1EzRVlPX0VscVdzSE1QVW5FRnZQYndST0JiQXZuTjZETFhqZmJTaTdULU5yWDdhMDhfVg?oc=5"
-        },
-        {
-          "id": 8,
-          "headline": "Разбор Claude Design: возможности ИИ-инструмента от Anthropic",
-          "description": "Всё о новом инструменте дизайна от команды Claude: принципы работы, ценообразование и сценарии применения для продуктовых дизайнеров.",
-          "source": "felloai.com",
-          "favicon_char": "F",
-          "favicon_color": "#D97706",
-          "published_at": "2026-11-29",
+          "id": 6,
+          "headline": "Создание анимации уровня Awwwards с помощью Claude",
+          "description": "Пошаговый процесс взаимодействия с языковой моделью для генерации сложного мотион-дизайна и интерфейсных эффектов.",
+          "source": "medium.com",
+          "favicon_char": "M",
+          "favicon_color": "#000000",
+          "published_at": "2026-12-01",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fc0tZNDF6a1pOV0dsbGxsUF9pNl9iNlBLd0NncTR4ZjVBYjNJLW9UZl9fRDBQdkJXR2dxclM5LTZHQjJFd3hkZnVhZFJCa096V0hBX1U4cw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHE5Z3UyMXNCdWpseVpXQTh5SUk2R0V3aC0xbFkxZTRJMnFQWFZzb05nSHU0Q09Ld0Nnb0U4M3ZEZW9sVV9GeEdpbGNrQXFUNDRscEwwSjdqektVRlJnLTFHQVFmeGV2dVVwc0hYbkd0QkNSSzN3SnZIWHBGMWFoSy1mUFBhdWxfTXBLYkpqSlZKOU5NR1BqLXVBamQ0bVh1WDZ3OS1YSlM4VWgwUFZsTS1FWQ?oc=5"
         }
       ]
     },
@@ -128,20 +104,7 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 9,
-          "headline": "Исследование: скрытая цена плохой информации о товаре",
-          "description": "Новые данные показывают, как ошибки в описании и структуре карточек товаров приводят к оттоку пользователей до этапа чекаута на маркетплейсах.",
-          "source": "digitaljournal.com",
-          "favicon_char": "D",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-11-30",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWjJqN29fRWwzd05HR1VvbVFyQTNXeTZfX09PUlhsX3ZqVzY0RjZNVU02elh2a1ZmZnFFTlEtQnR1cGdnMmVwZmhibzBGLVo5LXc1elF6VU54WktEQ29BQmJ6aW5RN1poYUstdHpBWFFLeHF6X1BQWHU5cE5acElQLUYySEdyZE1kWVJnMXM0WXM3eVI2UGJFTjJCZlhYVVVCV2c5eUt5cmlic1FFT1ZKN1h4SmNVclVacWxFcGczelZzbS01MXRteHpwVXBKb1pzcHB4MFQycHczUGNrVWJTOHAyb09aZGtWeThZ?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
