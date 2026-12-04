@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:01:02",
+  "updated_at": "2026-12-04T05:45:17",
   "next_issue_at": "2026-12-07T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,51 +11,39 @@
       "items": [
         {
           "id": 1,
-          "headline": "Тренды веб-дизайна на 2027 год",
-          "description": "Обзор ключевых визуальных и интерактивных тенденций, которые будут определять развитие интерфейсов в новом году.",
-          "source": "coursera.org",
-          "favicon_char": "C",
-          "favicon_color": "#0056D2",
-          "published_at": "2026-11-30",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Cb0ZoNHJNWktLT1ZuWE1zM1ZYNzNKaEI3bzZsZlVxc2ZPTEN3QXFVSGUxNEdBXzRSSjJuMU9wYUhIOFJPVWgxWnV0WjUyVWVnQ21SQ0ZhYjBiRTlLUm9SQw?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Дизайн Spotify Wrapped 2026",
-          "description": "Закулисье создания одного из самых масштабных интерактивных релизов года. Полезно для продуктовых дизайнеров.",
-          "source": "fastcompany.com",
-          "favicon_char": "F",
-          "favicon_color": "#000000",
-          "published_at": "2026-12-02",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWFsNHF5RmF6U1FWWTY3ajJFdGtYSmhVU2NpV3Zlem1QWmU1cmk0RlJySjZyV0Q5T3RlQmFiNjZzMm4yeGtZWlNiSnBrS0tlZkVoYUVKejY1WlpzMGplVS1qYjhrMEZndlNUS1ZSd1ZmOThBUEFycFl0UldoVGI5Qg?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Эволюция интерфейсов: обновление YouTube Mobile",
-          "description": "В мобильном приложении YouTube заметили визуальное обновление с полупрозрачными элементами в виде капсул.",
+          "headline": "Редизайн мобильного приложения YouTube: полупрозрачный интерфейс",
+          "description": "YouTube внедрил визуальное обновление с полупрозрачными капсулами элементов управления. Это меняет восприятие привычной навигации.",
           "source": "designcompass.org",
           "favicon_char": "D",
-          "favicon_color": "#6750A4",
+          "favicon_color": "#1CB0F6",
           "published_at": "2026-12-01",
           "read_min": 3,
           "is_ui_update": true,
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMEVUWE40Ymh5elhudkV3aFUtQjBpZkFfbmg0OEo1dDBYY0RwUWo4QkxPazVqU19fNWdLVzkyRVI3aWlLaG1hT3VQV1QxeUFFdnVFTFRmYVF0aTU2QnFtN2tfbE9nX0pSWWdiSVNpWXI2N0xQOC10YkNoaw?oc=5"
         },
         {
-          "id": 4,
-          "headline": "Трансформация UX-исследований в эпоху ИИ",
-          "description": "Microsoft Research делится подходами к перестройке команд UX-исследователей под влиянием генеративных технологий.",
+          "id": 2,
+          "headline": "Как пересобрать команду UX-исследований под эру искусственного интеллекта",
+          "description": "Microsoft поделился опытом адаптации процессов продуктовых исследований в условиях повсеместного внедрения AI-инструментов.",
           "source": "microsoft.design",
           "favicon_char": "M",
-          "favicon_color": "#00a4ef",
+          "favicon_color": "#00A4EF",
           "published_at": "2026-12-03",
           "read_min": 6,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkZXQWxBTlJKdWhoc3Fnc05KNHMzRjg1NGlMaWlrWnhyc2VlZmdyS3FhcnM4VHpsc01rT0thQXVvVWcwdTNEZzY4YXNzZU9SbC1NM2dCM3BSVHkxbTF1MG82THljT0tKYkc3dlNsSzJMVVRFc0lvbDdqSXNzOGlVVnBPeVh0TFdDWUFtS3VKajBkVEVuT1hPZ2lTYkJxa2RPdFdNY3MtbktZZw?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Секреты анимации интерфейсов: метод создания моушена через Claude",
+          "description": "Практический гайд по использованию ИИ для генерации качественной микровзаимодействующей анимации в духе сайтов-победителей Awwwards.",
+          "source": "medium.com",
+          "favicon_char": "M",
+          "favicon_color": "#000000",
+          "published_at": "2026-12-01",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHE5Z3UyMXNCdWpseVpXQTh5SUk2R0V3aC0xbFkxZTRJMnFQWFZzb05nSHU0Q09Ld0Nnb0U4M3ZEZW9sVV9GeEdpbGNrQXFUNDRscEwwSjdqektVRlJnLTFHQVFmeGV2dVVwc0hYbkd0QkNSSzN3SnZIWHBGMWFoSy1mUFBhdWxfTXBLYkpqSlZKOU5NR1BqLXVBamQ0bVh1WDZ3OS1YSlM4VWgwUFZsTS1FWQ?oc=5"
         }
       ]
     },
@@ -66,16 +54,28 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 5,
-          "headline": "Алиса AI и ИИ-агент «Действуй!» в экосистеме Яндекса",
-          "description": "Яндекс открыл доступ к новому ИИ-агенту для всех пользователей Алисы. Важно для анализа ИИ-сценариев в сервисах.",
-          "source": "bg.ru",
-          "favicon_char": "B",
+          "id": 4,
+          "headline": "Яндекс интегрировал приложение для таксистов прямо в автомобили",
+          "description": "Новое решение позволяет водителям работать со встроенным софтом без использования отдельного смартфона, упрощая интерфейс.",
+          "source": "techora.ru",
+          "favicon_char": "T",
           "favicon_color": "#FFCC00",
-          "published_at": "2026-12-02",
+          "published_at": "2026-12-03",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qMlY0MlpKcTMwYjBqakxuZ1p5OHhxazFLaTBra09nbTdUV2VPRUZ2Q2ZjTURJMnZjelpJZWNZOFBXcVB5VFdmMG9nM3F4cVhTQ3FjMXVzZUlEaThpM280Wlp3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3BhcjZlc09DMURGNHJxRU1QTFVsMHl2MTAzMEMyUE9GZlpGb3lIak5PTEhQNnlLaGotUE9CUFg5Zzd1M28zTGlBRUZ5V0lJalNEMmIwYjZMSFBBSHE0ZURDbjdHNkpLV2tRSy14Z3Uybld2am9uNEdJUW1BR252dWM3bHFnbW9INGc?oc=5"
+        },
+        {
+          "id": 5,
+          "headline": "Яндекс запустил ИИ-агент «Действуй!» для всех пользователей Алисы",
+          "description": "Инструмент для автономного выполнения сложных многошаговых задач теперь доступен массовой аудитории в экосистеме сервисов.",
+          "source": "computerra.ru",
+          "favicon_char": "C",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-02",
+          "read_min": 4,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXIxVkZvalhFd2g1SHJFNmllOTgtcFE0YW5mbGctRDdqbGljSXZ6WkZNQ2lQVVZadzVyeHJEWlRwYm9ZendrVTc5bngzS3NzRWhITHQ4OS1IdlZnaDVuOEtsVmVMemprNHowTVhSb3pYTUJLVTBqZlNmRWhvOVBIS2FKMGVEWGhMWFJDcEM0U1ZoNVRTUTlN?oc=5"
         }
       ]
     },
@@ -87,15 +87,15 @@
       "items": [
         {
           "id": 6,
-          "headline": "Создание анимации уровня Awwwards с помощью Claude",
-          "description": "Пошаговый процесс взаимодействия с языковой моделью для генерации сложного мотион-дизайна и интерфейсных эффектов.",
-          "source": "medium.com",
-          "favicon_char": "M",
-          "favicon_color": "#000000",
-          "published_at": "2026-12-01",
+          "headline": "Платформа Outset привлекла $80 млн для развития ИИ-исследований",
+          "description": "Сервис автоматизированного общения с клиентами и симуляции пользовательского опыта получил крупное финансирование серии C.",
+          "source": "finsmes.com",
+          "favicon_char": "F",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-02",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHE5Z3UyMXNCdWpseVpXQTh5SUk2R0V3aC0xbFkxZTRJMnFQWFZzb05nSHU0Q09Ld0Nnb0U4M3ZEZW9sVV9GeEdpbGNrQXFUNDRscEwwSjdqektVRlJnLTFHQVFmeGV2dVVwc0hYbkd0QkNSSzN3SnZIWHBGMWFoSy1mUFBhdWxfTXBLYkpqSlZKOU5NR1BqLXVBamQ0bVh1WDZ3OS1YSlM4VWgwUFZsTS1FWQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MaE5XUU5DSWJnZTFRTEx4aEVaRXdjYm5BQVB0cTFkZUxhLUNoSXZRZG5xUEw2QkxUTHFGSDV0OWVoX3N6UjM4ckxyUEVYY1M2RUdZYTFUaV9DQ05zZEdoS1Zxb2dHNDhEcXc5UFdMdUNzZ0JSaGRVdjRzTGIwd0U?oc=5"
         }
       ]
     },
