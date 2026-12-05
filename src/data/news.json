@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:45:17",
+  "updated_at": "2026-12-05T05:01:02",
   "next_issue_at": "2026-12-07T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,39 +11,51 @@
       "items": [
         {
           "id": 1,
-          "headline": "Редизайн мобильного приложения YouTube: полупрозрачный интерфейс",
-          "description": "YouTube внедрил визуальное обновление с полупрозрачными капсулами элементов управления. Это меняет восприятие привычной навигации.",
-          "source": "designcompass.org",
-          "favicon_char": "D",
-          "favicon_color": "#1CB0F6",
-          "published_at": "2026-12-01",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EMEVUWE40Ymh5elhudkV3aFUtQjBpZkFfbmg0OEo1dDBYY0RwUWo4QkxPazVqU19fNWdLVzkyRVI3aWlLaG1hT3VQV1QxeUFFdnVFTFRmYVF0aTU2QnFtN2tfbE9nX0pSWWdiSVNpWXI2N0xQOC10YkNoaw?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Как пересобрать команду UX-исследований под эру искусственного интеллекта",
-          "description": "Microsoft поделился опытом адаптации процессов продуктовых исследований в условиях повсеместного внедрения AI-инструментов.",
+          "headline": "Microsoft выпустила исследование по редизайну UX-исследований для эры ИИ",
+          "description": "Компания переосмысливает процессы UX-исследований под влиянием искусственного интеллекта. Полезно для понимания того, как меняются подходы к сбору данных.",
           "source": "microsoft.design",
           "favicon_char": "M",
           "favicon_color": "#00A4EF",
           "published_at": "2026-12-03",
-          "read_min": 6,
+          "read_min": 5,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkZXQWxBTlJKdWhoc3Fnc05KNHMzRjg1NGlMaWlrWnhyc2VlZmdyS3FhcnM4VHpsc01rT0thQXVvVWcwdTNEZzY4YXNzZU9SbC1NM2dCM3BSVHkxbTF1MG82THljT0tKYkc3dlNsSzJMVVRFc0lvbDdqSXNzOGlVVnBPeVh0TFdDWUFtS3VKajBkVEVuT1hPZ2lTYkJxa2RPdFdNY3MtbktZZw?oc=5"
         },
         {
-          "id": 3,
-          "headline": "Секреты анимации интерфейсов: метод создания моушена через Claude",
-          "description": "Практический гайд по использованию ИИ для генерации качественной микровзаимодействующей анимации в духе сайтов-победителей Awwwards.",
-          "source": "medium.com",
-          "favicon_char": "M",
-          "favicon_color": "#000000",
-          "published_at": "2026-12-01",
-          "read_min": 5,
+          "id": 2,
+          "headline": "Интеграция MCP с дизайн-системами предприятия",
+          "description": "Разбор того, как Model Context Protocol помогает связать ИИ-ассистентов с корпоративными дизайн-системами. Помогает ускорить разработку интерфейсов.",
+          "source": "hackernoon.com",
+          "favicon_char": "H",
+          "favicon_color": "#FF5722",
+          "published_at": "2026-12-04",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHE5Z3UyMXNCdWpseVpXQTh5SUk2R0V3aC0xbFkxZTRJMnFQWFZzb05nSHU0Q09Ld0Nnb0U4M3ZEZW9sVV9GeEdpbGNrQXFUNDRscEwwSjdqektVRlJnLTFHQVFmeGV2dVVwc0hYbkd0QkNSSzN3SnZIWHBGMWFoSy1mUFBhdWxfTXBLYkpqSlZKOU5NR1BqLXVBamQ0bVh1WDZ3OS1YSlM4VWgwUFZsTS1FWQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MTXJ2cnhCeXRLc053X0lhUTd4NDVkMmhSemxwZC1GanBiZzhFcEU0UHFjZzQtVUNUNE5nY1c2ejBlZlkwWWF3Y01IMFBLcjhBRGlSeFBwX3RMcXpNZk5MTWwtdURHT1cwQUc2UFJxcWdDX2dRcXhF?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Итоги App Store Awards 2026: лучшие приложения и игры",
+          "description": "Apple назвала приложения, задающие стандарты интерфейсов и пользовательского опыта в этом году. Отличный источник бенчмарков для мобильных дизайнеров.",
+          "source": "tech.hindustantimes.com",
+          "favicon_char": "T",
+          "favicon_color": "#4A148C",
+          "published_at": "2026-12-04",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObEJtcmdoUjdzR0I2aDlWNEtZY2tYaFlMUXl5Y1B4R0w1aFMyOFI3WWRZWUhtOWtWS2tlVGtNWWZmd1JRZU85amNjMldzdlptSFpPM3R6bzdqSzlRSGFHcTl2Um0xNnhfVGMyMmktcnFNZGN3Rjg0VEc2YWVNZTdxOWViejFlcWZfVVVJeHFySFlPNUNNSmJsdmNXY2dDVlh4QVFZNTBobVNWQ0YwUnZSaEJhamZTanFFUU1LR290YmlCQnJ4V0VKclhMT1pQU1pXRENaR3FqV1ZFYkVIdDBrZUNJWmVZQ3RnSm02WEE5d1liZ2RMWVJtdGRmVFI5QQ?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "Userlytics внедрила MCP для связи UX-данных с ИИ",
+          "description": "Платформа запустила инструмент, подключающий результаты пользовательских исследований напрямую к популярным ИИ-ассистентам.",
+          "source": "streetinsider.com",
+          "favicon_char": "S",
+          "favicon_color": "#D32F2F",
+          "published_at": "2026-12-04",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN1VzTlhYYl9Jd3NwYVRpb0lVcHlPd0VUTUdxbVB4clhDNXQyZHlhYjB1ZkJLSTd5Ni16WFpsS0tFdVphV1R0YVZ2WlhTNk13WXQ3MjJsei1heVRpVHRJejI2aXZvVFVPZmlaTG91NmFreExuUUR4MHFTM1Z4QlBOeVkwcHB2T0FHT3hSQVEtSms0WENmOXY3d0Q1cC16dVNjdHFHNjZyUEZKazcyYXRmNzNnalFNVE1rdzQ4aTJoQVJDVDNNby1kTHllU2oxVXliMXpBTS1DX2lzMXh0RWdvdmQ5WXhkVmFHSUdXRA?oc=5"
         }
       ]
     },
@@ -54,28 +66,28 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 4,
-          "headline": "Яндекс интегрировал приложение для таксистов прямо в автомобили",
-          "description": "Новое решение позволяет водителям работать со встроенным софтом без использования отдельного смартфона, упрощая интерфейс.",
-          "source": "techora.ru",
-          "favicon_char": "T",
+          "id": 5,
+          "headline": "Яндекс 360 обновил ИИ-конспекты встреч и интерфейс документов",
+          "description": "В сервисе появились улучшенные оглавления и новые возможности генеративного ИИ. Важно для отслеживания продуктовых фич конкурентов в B2B.",
+          "source": "seonews.ru",
+          "favicon_char": "S",
           "favicon_color": "#FFCC00",
-          "published_at": "2026-12-03",
+          "published_at": "2026-12-04",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3BhcjZlc09DMURGNHJxRU1QTFVsMHl2MTAzMEMyUE9GZlpGb3lIak5PTEhQNnlLaGotUE9CUFg5Zzd1M28zTGlBRUZ5V0lJalNEMmIwYjZMSFBBSHE0ZURDbjdHNkpLV2tRSy14Z3Uybld2am9uNEdJUW1BR252dWM3bHFnbW9INGc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWVucHBKVnhhUEY4M0ZZc3JsYmVYV2J2eVJtRlI3SnltMkhCQmdqLU5veGJhQjB6Z1NnRlB5cU9wZ1dUVFNMVmNnd29wZnhBbkRmR25tUnhzUzlMVk9oa1RUZXhVbDRpLVZOcnFJZ0ZITGJvS3pWbXhJLVMzYUdEb2xwTV9rRFNLTHNVejk5M0dJZHJxN0UyQ0RjSWE4eV9Cby1zcFJ6dFlZOUxIM3VlR3FnRFZGYVBxRnFLX0EwdV9iZUHSAcYBQVVfeXFMTTBXWDBrQThtQWo2WlZ5bWVxaGxmS0ZyMFRIXzNFaUhXSENYQWlJTGJuOS1BcEJvZTY5U0xhczVybWJuZ05fOGJ1UXlnVDdsWUpjMzF0dHFERUgtU09VdHVTQ193ZTQzWXBhcGV6U0hFc2JyMGQ3WWM2a0NCdXNFNTA2STVTMlFuV1RjejVKYXY5RUo5bUpldXUzS3hmbmd1VlB3X2l6cWk5N2lTZkwxMVE2Y3Y0TXczQ0hwbXQybmFwX3BnZ3F3?oc=5"
         },
         {
-          "id": 5,
-          "headline": "Яндекс запустил ИИ-агент «Действуй!» для всех пользователей Алисы",
-          "description": "Инструмент для автономного выполнения сложных многошаговых задач теперь доступен массовой аудитории в экосистеме сервисов.",
-          "source": "computerra.ru",
-          "favicon_char": "C",
-          "favicon_color": "#6750A4",
+          "id": 6,
+          "headline": "«Яндекс» открыл доступ к ИИ-агенту «Действуй!» для всех в Алисе AI",
+          "description": "Пользователи получили доступ к автономному агенту, способному выполнять сложные задачи. Новый шаг в развитии голосовых и текстовых интерфейсов ассистента.",
+          "source": "bg.ru",
+          "favicon_char": "B",
+          "favicon_color": "#000000",
           "published_at": "2026-12-02",
-          "read_min": 4,
+          "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXIxVkZvalhFd2g1SHJFNmllOTgtcFE0YW5mbGctRDdqbGljSXZ6WkZNQ2lQVVZadzVyeHJEWlRwYm9ZendrVTc5bngzS3NzRWhITHQ4OS1IdlZnaDVuOEtsVmVMemprNHowTVhSb3pYTUJLVTBqZlNmRWhvOVBIS2FKMGVEWGhMWFJDcEM0U1ZoNVRTUTlN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qMlY0MlpKcTMwYjBqakxuZ1p5OHhxazFLaTBra09nbTdUV2VPRUZ2Q2ZjTURJMnZjelpJZWNZOFBXcVB5VFdmMG9nM3F4cVhTQ3FjMXVzZUlEaThpM280Wlp3?oc=5"
         }
       ]
     },
@@ -86,16 +98,40 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 6,
-          "headline": "Платформа Outset привлекла $80 млн для развития ИИ-исследований",
-          "description": "Сервис автоматизированного общения с клиентами и симуляции пользовательского опыта получил крупное финансирование серии C.",
-          "source": "finsmes.com",
-          "favicon_char": "F",
+          "id": 7,
+          "headline": "Automattic купила ИИ-инструмент Miles для создания сайтов",
+          "description": "Компания приобрела ИИ-агент, который помогает проектировать редактируемые сайты на WordPress с помощью текстовых промптов.",
+          "source": "techcrunch.com",
+          "favicon_char": "T",
+          "favicon_color": "#00A97F",
+          "published_at": "2026-12-03",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeXJKSWUxR2Y2ajRlci1zUWsxeTZCXzZURHRJeU1NeHVERzdqV1ZjZG4zbFdndHY1ZWczYkJQanZ0MXRNcm1FVUJPNThXSlJ1dFk4c1pJYVhjSWFBRU1ScUJQMlVDR2EyWVZkZHdFWngxVXZZd25vTUNsQ3FDYkhBZnpsUHlPUVVNdlA3NkFEOHFROFQtbWh1NmZDWWtNTVUwRjQ3ag?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "SpeLL AI превращает текстовые промпты в редактируемые 3D-эффекты",
+          "description": "Новый ИИ-фреймворк позволяет генерировать визуальные трехмерные эффекты и редактировать их прямо на лету.",
+          "source": "bioengineer.org",
+          "favicon_char": "B",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-02",
+          "published_at": "2026-12-04",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOay1qY2xORjY0NGo1R0U3cE9CQ1RPY3lWNmNLQldIRHdRR3RqX2NULTh5VmwzbXRRY01JZU9hb3NWa1I3VEZWeHFBZVBpMkQyY211dTU4bUp1cGZmc0pQSDJXQkd1N3lobVVJWFhPakd6NXp5QVJjV2taczAxNk9sSVF4Um9BS1VXaUpfSWF4SUJvSUtlNUQ3em1pZjRzeHBkbkEyREUtQ1E?oc=5"
+        },
+        {
+          "id": 9,
+          "headline": "Исследование: как проектировать более доступный и инклюзивный ИИ",
+          "description": "Ученые из Georgia Tech показали подходы к созданию интерфейсов ИИ-систем, доступных для пользователей с ограниченными возможностями.",
+          "source": "news.research.gatech.edu",
+          "favicon_char": "N",
+          "favicon_color": "#B3A369",
+          "published_at": "2026-12-03",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MaE5XUU5DSWJnZTFRTEx4aEVaRXdjYm5BQVB0cTFkZUxhLUNoSXZRZG5xUEw2QkxUTHFGSDV0OWVoX3N6UjM4ckxyUEVYY1M2RUdZYTFUaV9DQ05zZEdoS1Zxb2dHNDhEcXc5UFdMdUNzZ0JSaGRVdjRzTGIwd0U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnpHMzdCODBKMUZDMTRkSDVHLVBQaGw1UUlVa2JKai1aX09iWEg0ZDd6a2NqLUgwNjFjRUZ1RmRjWTFmQ3ZMOC10d3pUejlVRy1EZTZjekxjRFVETmtNQmpCRG1wa0FYalNxU3BzXzVDNlRXYjFySEZ1aG9vdjBRN0R1ZlZSRkVzRS1qd3JGelBtMl90MGRueXFLUWJXY09XaDBlRnlR?oc=5"
         }
       ]
     },
