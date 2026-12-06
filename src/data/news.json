@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:01:02",
+  "updated_at": "2026-12-06T05:00:59",
   "next_issue_at": "2026-12-07T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,8 +11,8 @@
       "items": [
         {
           "id": 1,
-          "headline": "Microsoft выпустила исследование по редизайну UX-исследований для эры ИИ",
-          "description": "Компания переосмысливает процессы UX-исследований под влиянием искусственного интеллекта. Полезно для понимания того, как меняются подходы к сбору данных.",
+          "headline": "Редизайн исследовательской оргу структуры Microsoft для эпохи AI",
+          "description": "Microsoft поделился опытом перестройки команды UX-исследований под вызовы искусственного интеллекта.",
           "source": "microsoft.design",
           "favicon_char": "M",
           "favicon_color": "#00A4EF",
@@ -23,39 +23,15 @@
         },
         {
           "id": 2,
-          "headline": "Интеграция MCP с дизайн-системами предприятия",
-          "description": "Разбор того, как Model Context Protocol помогает связать ИИ-ассистентов с корпоративными дизайн-системами. Помогает ускорить разработку интерфейсов.",
-          "source": "hackernoon.com",
-          "favicon_char": "H",
-          "favicon_color": "#FF5722",
+          "headline": "Итоги года от Якоба Нильсена: AI-паттерны и гайдлайны интервью",
+          "description": "Свежий дайджест Нильсена охватывает проблемы путаницы с AI-моделями и новые принципы проведения UX-интервью.",
+          "source": "jakobnielsenphd.substack.com",
+          "favicon_char": "J",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-04",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MTXJ2cnhCeXRLc053X0lhUTd4NDVkMmhSemxwZC1GanBiZzhFcEU0UHFjZzQtVUNUNE5nY1c2ejBlZlkwWWF3Y01IMFBLcjhBRGlSeFBwX3RMcXpNZk5MTWwtdURHT1cwQUc2UFJxcWdDX2dRcXhF?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Итоги App Store Awards 2026: лучшие приложения и игры",
-          "description": "Apple назвала приложения, задающие стандарты интерфейсов и пользовательского опыта в этом году. Отличный источник бенчмарков для мобильных дизайнеров.",
-          "source": "tech.hindustantimes.com",
-          "favicon_char": "T",
-          "favicon_color": "#4A148C",
-          "published_at": "2026-12-04",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObEJtcmdoUjdzR0I2aDlWNEtZY2tYaFlMUXl5Y1B4R0w1aFMyOFI3WWRZWUhtOWtWS2tlVGtNWWZmd1JRZU85amNjMldzdlptSFpPM3R6bzdqSzlRSGFHcTl2Um0xNnhfVGMyMmktcnFNZGN3Rjg0VEc2YWVNZTdxOWViejFlcWZfVVVJeHFySFlPNUNNSmJsdmNXY2dDVlh4QVFZNTBobVNWQ0YwUnZSaEJhamZTanFFUU1LR290YmlCQnJ4V0VKclhMT1pQU1pXRENaR3FqV1ZFYkVIdDBrZUNJWmVZQ3RnSm02WEE5d1liZ2RMWVJtdGRmVFI5QQ?oc=5"
-        },
-        {
-          "id": 4,
-          "headline": "Userlytics внедрила MCP для связи UX-данных с ИИ",
-          "description": "Платформа запустила инструмент, подключающий результаты пользовательских исследований напрямую к популярным ИИ-ассистентам.",
-          "source": "streetinsider.com",
-          "favicon_char": "S",
-          "favicon_color": "#D32F2F",
-          "published_at": "2026-12-04",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN1VzTlhYYl9Jd3NwYVRpb0lVcHlPd0VUTUdxbVB4clhDNXQyZHlhYjB1ZkJLSTd5Ni16WFpsS0tFdVphV1R0YVZ2WlhTNk13WXQ3MjJsei1heVRpVHRJejI2aXZvVFVPZmlaTG91NmFreExuUUR4MHFTM1Z4QlBOeVkwcHB2T0FHT3hSQVEtSms0WENmOXY3d0Q1cC16dVNjdHFHNjZyUEZKazcyYXRmNzNnalFNVE1rdzQ4aTJoQVJDVDNNby1kTHllU2oxVXliMXpBTS1DX2lzMXh0RWdvdmQ5WXhkVmFHSUdXRA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54SmZHNHRHVnJkLTdxTXZBdWNCc0pfRGdyVG5LUHAtQ0xkWWZiVHF5cERsLW52X3p4bFBPXzNoUV9nTmpUZ2FHYm1nQnZGeE93M1Q2QjhTYzh0cXFaMVFrV3hMT3hvTkZmaVE?oc=5"
         }
       ]
     },
@@ -63,27 +39,27 @@
       "id": "comp",
       "title": "Конкуренты",
       "chip_label": "Конкуренты",
-      "subtitle": "что меняют конкуренты",
+      "subtitle": "что меняют YouDo, Яндекс, Авито",
       "items": [
         {
-          "id": 5,
-          "headline": "Яндекс 360 обновил ИИ-конспекты встреч и интерфейс документов",
-          "description": "В сервисе появились улучшенные оглавления и новые возможности генеративного ИИ. Важно для отслеживания продуктовых фич конкурентов в B2B.",
+          "id": 3,
+          "headline": "В Яндекс 360 обновился UI ИИ-конспектов встреч и оглавлений",
+          "description": "Яндекс выкатил обновление интерфейса для рабочих инструментов с улучшенной структуризацией текста.",
           "source": "seonews.ru",
           "favicon_char": "S",
-          "favicon_color": "#FFCC00",
+          "favicon_color": "#FC3F1D",
           "published_at": "2026-12-04",
           "read_min": 3,
           "is_ui_update": true,
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWVucHBKVnhhUEY4M0ZZc3JsYmVYV2J2eVJtRlI3SnltMkhCQmdqLU5veGJhQjB6Z1NnRlB5cU9wZ1dUVFNMVmNnd29wZnhBbkRmR25tUnhzUzlMVk9oa1RUZXhVbDRpLVZOcnFJZ0ZITGJvS3pWbXhJLVMzYUdEb2xwTV9rRFNLTHNVejk5M0dJZHJxN0UyQ0RjSWE4eV9Cby1zcFJ6dFlZOUxIM3VlR3FnRFZGYVBxRnFLX0EwdV9iZUHSAcYBQVVfeXFMTTBXWDBrQThtQWo2WlZ5bWVxaGxmS0ZyMFRIXzNFaUhXSENYQWlJTGJuOS1BcEJvZTY5U0xhczVybWJuZ05fOGJ1UXlnVDdsWUpjMzF0dHFERUgtU09VdHVTQ193ZTQzWXBhcGV6U0hFc2JyMGQ3WWM2a0NCdXNFNTA2STVTMlFuV1RjejVKYXY5RUo5bUpldXUzS3hmbmd1VlB3X2l6cWk5N2lTZkwxMVE2Y3Y0TXczQ0hwbXQybmFwX3BnZ3F3?oc=5"
         },
         {
-          "id": 6,
-          "headline": "«Яндекс» открыл доступ к ИИ-агенту «Действуй!» для всех в Алисе AI",
-          "description": "Пользователи получили доступ к автономному агенту, способному выполнять сложные задачи. Новый шаг в развитии голосовых и текстовых интерфейсов ассистента.",
+          "id": 4,
+          "headline": "Яндекс открыл доступ к ИИ-агенту «Действуй!» для всех в Алисе AI",
+          "description": "Пользователи экосистемы получили новый интерфейс взаимодействия с автономным помощником прямо в приложении.",
           "source": "bg.ru",
           "favicon_char": "B",
-          "favicon_color": "#000000",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-02",
           "read_min": 3,
           "is_ui_update": true,
@@ -98,40 +74,28 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 7,
-          "headline": "Automattic купила ИИ-инструмент Miles для создания сайтов",
-          "description": "Компания приобрела ИИ-агент, который помогает проектировать редактируемые сайты на WordPress с помощью текстовых промптов.",
-          "source": "techcrunch.com",
-          "favicon_char": "T",
-          "favicon_color": "#00A97F",
-          "published_at": "2026-12-03",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeXJKSWUxR2Y2ajRlci1zUWsxeTZCXzZURHRJeU1NeHVERzdqV1ZjZG4zbFdndHY1ZWczYkJQanZ0MXRNcm1FVUJPNThXSlJ1dFk4c1pJYVhjSWFBRU1ScUJQMlVDR2EyWVZkZHdFWngxVXZZd25vTUNsQ3FDYkhBZnpsUHlPUVVNdlA3NkFEOHFROFQtbWh1NmZDWWtNTVUwRjQ3ag?oc=5"
-        },
-        {
-          "id": 8,
-          "headline": "SpeLL AI превращает текстовые промпты в редактируемые 3D-эффекты",
-          "description": "Новый ИИ-фреймворк позволяет генерировать визуальные трехмерные эффекты и редактировать их прямо на лету.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
+          "id": 5,
+          "headline": "MagicPath выпустила Juice-1 — первую модель оценки дизайн-вкуса",
+          "description": "Новый инструмент призван помочь дизайнерам и алгоритмам точнее оценивать эстетику и качество интерфейсов.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-04",
+          "published_at": "2026-12-05",
           "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOay1qY2xORjY0NGo1R0U3cE9CQ1RPY3lWNmNLQldIRHdRR3RqX2NULTh5VmwzbXRRY01JZU9hb3NWa1I3VEZWeHFBZVBpMkQyY211dTU4bUp1cGZmc0pQSDJXQkd1N3lobVVJWFhPakd6NXp5QVJjV2taczAxNk9sSVF4Um9BS1VXaUpfSWF4SUJvSUtlNUQ3em1pZjRzeHBkbkEyREUtQ1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNei1UdmVkbWRDcVctWHdlWEg3SF9TWTdIQ01zQ2gyUXNwenFfdllnUGtqSm12MW04X0dsYXV5WUZzZ2dQZWU5dUwxcUxiX3VhSVJHeEpqQjRXRERuMWNPQUdmcE1CRTBEbDR1dXdxYld2QjhtVkVpQlVYMm9RTVlTWHc2Z2UyRlhzRWtZOXVMWGtqNkxIWHFucS1faw?oc=5"
         },
         {
-          "id": 9,
-          "headline": "Исследование: как проектировать более доступный и инклюзивный ИИ",
-          "description": "Ученые из Georgia Tech показали подходы к созданию интерфейсов ИИ-систем, доступных для пользователей с ограниченными возможностями.",
-          "source": "news.research.gatech.edu",
-          "favicon_char": "N",
-          "favicon_color": "#B3A369",
-          "published_at": "2026-12-03",
+          "id": 6,
+          "headline": "Lightsage запустила юзабилити-тестирование для ИИ-агентов",
+          "description": "Сервис анализирует поведение агентов в продуктах и фиксирует титры отказов при пользовательских сценариях.",
+          "source": "digg.com",
+          "favicon_char": "D",
+          "favicon_color": "#000000",
+          "published_at": "2026-12-02",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnpHMzdCODBKMUZDMTRkSDVHLVBQaGw1UUlVa2JKai1aX09iWEg0ZDd6a2NqLUgwNjFjRUZ1RmRjWTFmQ3ZMOC10d3pUejlVRy1EZTZjekxjRFVETmtNQmpCRG1wa0FYalNxU3BzXzVDNlRXYjFySEZ1aG9vdjBRN0R1ZlZSRkVzRS1qd3JGelBtMl90MGRueXFLUWJXY09XaDBlRnlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rOWFTeGxHeEVndE42cWNMUUQxd3RGaW5RRUxEX3lyeUVyeDIxSWVhb1Q1bUVYTG1WM3NYRVFDQ1FjUQ?oc=5"
         }
       ]
     },
@@ -140,7 +104,32 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": []
+      "items": [
+        {
+          "id": 7,
+          "headline": "Новые правила Яндекс Плюс: уровни подписки определяют всё",
+          "description": "Экосистема перестроила пользовательский опыт геймификации и бонусов на основе персональных достижений.",
+          "source": "banki.ru",
+          "favicon_char": "B",
+          "favicon_color": "#2196F3",
+          "published_at": "2026-12-04",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdzM5Q1pzeFVWUUQzSVFQQklYZ2dFX1ZRUWx6eEVMVVpEalBCOTJOQkc5WThzSW9XWjMzbGVpZVRJN1IxN1lzZUxsVnAzZzZEVUluN19n?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "Яндекс Go расширил оплату проезда в транспорте на 40 городов",
+          "description": "Масштабное обновление мобильного приложения упрощает сценарии ежедневных поездок для пользователей.",
+          "source": "tadviser.ru",
+          "favicon_char": "T",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-02",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNWk80ZlNZUVdpRkZlcklnTVdtMi1WTGNXTFhiOGdHWHVPUzFEaGFsLW5mTzdxRXhTdVR5bDFUUDl2eFRwbjNGZDRaNFU0VzRNckl3emt5d3pDZjNZTk9ERlBJYm1fR3pYckhod2h1MWZiak1URWRhUnlRcWxfR3lVcW5kZDU4b2xlZXJpdlY2OVRVV2FKRnlka2tQdnFyTlM2TzVxZjNoY1NxVVN6NVRmYldfNTYzeVhUMjc0U0x0TDlXNDFHSUo0eUNGV3A2M25rVG9mX0ZWVzlkMXJwRlhiMXotNGlTZVZ1QzFhRlRNclQyR2JXaUo4dlJnb2ItX3NKeUFwUXNocDBTaXJHdGlmQzVGbGZWcUstZkRRSXhBU0JjSEtuYzVENWlTaWkzUEdxSWRqWXJOWndiZDhkQWxLSnpDMnZyTGdPYjRtLUEtR0VCUWdXX1hfZ2tXalVOOEZwNThLN3JXWGNVZGhtQ21ncXJPSmNuYXJ4Nk5vb21MMDY2NUlXS1dEaGlJS3ZOd2M?oc=5"
+        }
+      ]
     }
   ]
 }
