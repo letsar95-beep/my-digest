@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:01:03",
+  "updated_at": "2026-12-07T16:43:33",
   "next_issue_at": "2026-12-10T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,8 +11,8 @@
       "items": [
         {
           "id": 1,
-          "headline": "Главные тренды веб-дизайна 2027",
-          "description": "Разбор ключевых направлений в веб-дизайне на грядущий год. Важно для понимания вектора развития интерфейсов.",
+          "headline": "Тренды веб-дизайна на 2027 год",
+          "description": "Обзор ключевых направлений в UX и вебе. Помогает адаптировать интерфейсы под будущие ожидания пользователей.",
           "source": "coursera.org",
           "favicon_char": "C",
           "favicon_color": "#0056D2",
@@ -23,20 +23,8 @@
         },
         {
           "id": 2,
-          "headline": "Тренды маркетинга и цифрового опыта 2027",
-          "description": "Обзор топ-9 маркетинговых трендов, влияющих на пользовательский опыт и продуктовые воронки.",
-          "source": "coursera.org",
-          "favicon_char": "C",
-          "favicon_color": "#0056D2",
-          "published_at": "2026-12-04",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kaWVqd3NtQndNcXNZNGdSVF9lUWdfZmJ6RHQ4VXhmc1F1V05qSDR1UUEweXc3V1V1VV9KSDI4dFplRWNaVDY5aDh1b05Wa3NMZWpiTUJuMzh0bHpTdUJZ?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Редизайн UX-исследований для эры ИИ",
-          "description": "Опыт Microsoft по перестройке команды UX-исследователей под работу с искусственным интеллектом.",
+          "headline": "Реорганизация UX-исследований в эпоху ИИ",
+          "description": "Опыт Microsoft по перестройке команды исследователей под задачи работы с искусственным интеллектом.",
           "source": "microsoft.design",
           "favicon_char": "M",
           "favicon_color": "#00A4EF",
@@ -46,16 +34,16 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkZXQWxBTlJKdWhoc3Fnc05KNHMzRjg1NGlMaWlrWnhyc2VlZmdyS3FhcnM4VHpsc01rT0thQXVvVWcwdTNEZzY4YXNzZU9SbC1NM2dCM3BSVHkxbTF1MG82THljT0tKYkc3dlNsSzJMVVRFc0lvbDdqSXNzOGlVVnBPeVh0TFdDWUFtS3VKajBkVEVuT1hPZ2lTYkJxa2RPdFdNY3MtbktZZw?oc=5"
         },
         {
-          "id": 4,
+          "id": 3,
           "headline": "UX Roundup: гайдлайны интервью и ИИ-помощники",
-          "description": "Свежий дайджест от Нильсена: правила интервью, поведение ИИ-покупателей и борьба с путаницей в моделях.",
+          "description": "Свежая подборка Якоба Нильсена с разбором паттернов поведения пользователей при взаимодействии с ИИ.",
           "source": "jakobnielsenphd.substack.com",
           "favicon_char": "J",
-          "favicon_color": "#FF6719",
-          "published_at": "2026-12-04",
-          "read_min": 7,
+          "favicon_color": "#FF6700",
+          "published_at": "2026-12-07",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54SmZHNHRHVnJkLTdxTXZBdWNCc0pfRGdyVG5LUHAtQ0xkWWZiVHF5cERsLW52X3p4bFBPXzNoUV9nTmpUZ2FHYm1nQnZGeE93M1Q2QjhTYzh0cXFaMVFrV3hMT3hvTkZmaVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwMERCZC1WWnNCbjRpaU9ZQWNfb1FYVVRSQ1NQd0hfQWN6S1g0OUhRckFyWVJ2bnBiTFRoQUQ4a0owd09teDdsM3RhYzhNeGQ4YUNoRkNDdjdDSzdscmtvQnZ1aGRuVnNCNGc?oc=5"
         }
       ]
     },
@@ -64,20 +52,7 @@
       "title": "Конкуренты",
       "chip_label": "Конкуренты",
       "subtitle": "что меняют конкуренты",
-      "items": [
-        {
-          "id": 5,
-          "headline": "Яндекс 360 обновил ИИ-конспекты встреч и документы",
-          "description": "Появились улучшенные конспекты встреч, оглавления в Документах и новые API. Полезный бенчмарк для интеграции ИИ в рабочие инструменты.",
-          "source": "seonews.ru",
-          "favicon_char": "S",
-          "favicon_color": "#232323",
-          "published_at": "2026-12-04",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWVucHBKVnhhUEY4M0ZZc3JsYmVYV2J2eVJtRlI3SnltMkhCQmdqLU5veGJhQjB6Z1NnRlB5cU9wZ1dUVFNMVmNnd29wZnhBbkRmR25tUnhzUzlMVk9oa1RUZXhVbDRpLVZOcnFJZ0ZITGJvS3pWbXhJLVMzYUdEb2xwTV9rRFNLTHNVejk5M0dJZHJxN0UyQ0RjSWE4eV9Cby1zcFJ6dFlZOUxIM3VlR3FnRFZGYVBxRnFLX0EwdV9iZUHSAcYBQVVfeXFMTTBXWDBrQThtQWo2WlZ5bWVxaGxmS0ZyMFRIXzNFaUhXSENYQWlJTGJuOS1BcEJvZTY5U0xhczVybWJuZ05fOGJ1UXlnVDdsWUpjMzF0dHFERUgtU09VdHVTQ193ZTQzWXBhcGV6U0hFc2JyMGQ3WWM2a0NCdXNFNTA2STVTMlFuV1RjejVKYXY5RUo5bUpldXUzS3hmbmd1VlB3X2l6cWk5N2lTZkwxMVE2Y3Y0TXczQ0hwbXQybmFwX3BnZ3F3?oc=5"
-        }
-      ]
+      "items": []
     },
     {
       "id": "ai",
@@ -86,40 +61,28 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 6,
-          "headline": "MagicPath заложила основу модели вкуса Juice-1",
-          "description": "Запуск первой модели оценки дизайнерского вкуса. Помогает алгоритмически оценивать эстетику интерфейсов.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-05",
+          "id": 4,
+          "headline": "Agentic AI в дизайн-инструментах",
+          "description": "Обзор недельных трендов: агентные нейросети начинают активно внедряться в рабочие процессы дизайнеров.",
+          "source": "tradingview.com",
+          "favicon_char": "T",
+          "favicon_color": "#2962FF",
+          "published_at": "2026-12-07",
           "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSmgwSHo2eFRQeTY3SHBGOFpaR3ZZZHQ1djFfZVJKclZneFJUMHJRcWdCeWlWQkYxU2pFeWE1dlRRVjkyWnJpREhWN3BFWmFIUjlaQlJtS3lSN3FUdjVBNDJhanZmTXJteW1ueGNTTWg3WFNFRmRzRTIxX3NuZXBMM2llckEwNTYybGVjZXdXWHN3QkMxdG1V?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmUzbG9Ta2g2WHNxaXdSMndGaUxXMTNaNWlrbzNZYU5xa2xhZTQtY0NMSnM1Zi1RV1MyaUhaSkZDT3FKQ2ZsMU9CX1UzcHcyQ1JMU0VOT2x4b0Z1Sl9OM29pX1pSNmhqWHpCSFYtWHplb1gwbmg3Y3VLQTFUX002bTNMNGtNMVV0dVJXTmhhNGxEblVWNUIyWk9FOFNjY19zMy02a1RocUJJMXFXbTN1UnItNkpCdUVGZXFfQkFLdGhSY2dQdjgtN1pmbWNGS3RUNXp3Vg?oc=5"
         },
         {
-          "id": 7,
-          "headline": "Gen Z выбирает ИИ, но 45% бросают плохие бренды",
-          "description": "Исследование взаимодействия молодой аудитории с ИИ-сервисами. Важные инсайты для проектирования ИИ-фич.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
+          "id": 5,
+          "headline": "Концепт ИИ-нативного продукта: 7 открытых вопросов",
+          "description": "Разбор вызовов проектирования интерфейсов, изначально построенных вокруг возможностей языковых моделей.",
+          "source": "shattered.io",
+          "favicon_char": "S",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-05",
-          "read_min": 4,
+          "published_at": "2026-12-07",
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0IzZzVCU0dtamxXZ3VxS1MzWGdmQWt0R093LVdDLXJ6OFZCVG1QMnk5WXNjVkM0VGUxTjF5WmJrYVlTQ25qTmpUakxveVNJMHZOVWNHd1AtdWRhVzZvRXliOXlGQ0NlS2tMekNoN3ViZm9mQXdkTC0xV3dnTk0yLUptNVJjWm5EMG16X0h5SnFPN0hOV0pWamdn?oc=5"
-        },
-        {
-          "id": 8,
-          "headline": "Microsoft выпустила Sico-GUI для интеграции Android-агентов",
-          "description": "Новый инструмент для взаимодействия мобильных ИИ-агентов с десктопными средами и интерфейсами.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-04",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnNMX0wtNklnMWFPcEpvUlctNlo3Q3NSTGljcmZEQWtwblZxckk0bkV0ZTF4Q1BpUG0wTHJsNlBKVmVNS19Jb3RCXzRCQ1htcTZuV0toU0gwWGZtNVdGTGJiUjJJZDQtME1ObFFNNUZmOHRFb3hRWUdraFVCRDh6aUVwR3RzMFpNbE9WbnlvUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczNJN1Jza0pveXJsQzJQV090VXlSWThDM2xLT2FaWGo2MVlBQnZTUFlqSEIxa2o5cDQxaTVDOGRYZEsyc2RON2paVTJ0QUtUMzVHb0ZBZk5jRF9fV3ZRWVdYWExzbXY0VWx0c2ZuM1JESzVyUFFQN3lEWndyVzV2S1ZvZjg2V1o5OEE?oc=5"
         }
       ]
     },
@@ -128,32 +91,7 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 9,
-          "headline": "Обзор и тренды онлайн-тревел рынка до 2035 года",
-          "description": "Анализ роста и ключевых продуктовых метрик в сфере онлайн-бронирования и путешествий.",
-          "source": "imarcgroup.com",
-          "favicon_char": "I",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-03",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YVWpHMXBYQnhOQ05qYlNIOTF4dzc5M1p4SUV1amtaMGNhTl9WTDU5OVVzZGpQWXUtOXJsREItNlpFTlZEVVkzbzBuaU1uUGgydnBwSkVxSHRMcms?oc=5"
-        },
-        {
-          "id": 10,
-          "headline": "Многосторонние платформы в цифровых сервисах",
-          "description": "Обзор особенностей проектирования двух- и многосторонних платформ для различных пользовательских сегментов.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-07",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWkx4a2dhTGk2eFlSLVNBMG9ub0RDZjQtbS1PaW9yY09oYWVPazd2enlucllXUU5hejdHd0gtaTZad01QNnp5Nms0SU9YZVpJUmRwWHFrUUZaYTFCaFNDOUFZSGQ0dDJRRkJ2b0pzODY4OHR6MGVQNEl3UUVIV2VUNVlUVnVqVUs2dm5jdU1JRDFXMGF6VmpsSnhZbWFmMjBlQXUzTHZYVlBSSEsybXZKcXViYzZpcFNKUmhN?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
