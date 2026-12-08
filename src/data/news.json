@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:43:33",
+  "updated_at": "2026-12-08T05:02:44",
   "next_issue_at": "2026-12-10T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,37 +11,49 @@
       "items": [
         {
           "id": 1,
-          "headline": "Тренды веб-дизайна на 2027 год",
-          "description": "Обзор ключевых направлений в UX и вебе. Помогает адаптировать интерфейсы под будущие ожидания пользователей.",
-          "source": "coursera.org",
-          "favicon_char": "C",
-          "favicon_color": "#0056D2",
-          "published_at": "2026-12-04",
-          "read_min": 5,
+          "headline": "MagicPath представила Juice-1 — первую модель оценки вкуса в дизайне",
+          "description": "Нейросеть оценивает визуальный стиль интерфейсов с точки зрения эстетики. Помогает автоматизировать первичный контроль качества макетов.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-05",
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Cb0ZoNHJNWktLT1ZuWE1zM1ZYNzNKaEI3bzZsZlVxc2ZPTEN3QXFVSGUxNEdBXzRSSjJuMU9wYUhIOFJPVWgxWnV0WjUyVWVnQ21SQ0ZhYjBiRTlLUm9SQw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYmZyQzMxN1pQUHZNbEd4RXA5N2pXV3BTdE83QWt5bWl2ZTIzMFZYbW1XS3JZTmFZUmg3ZXBBRVNmRVZBdDVZSS1OclNGMzBub2FzZEFldEVxaDNPb0VIcFk4Rk5sUGtlc0dUUDVnckxrdnFpU29aVnRjbVI2Q2tyYi1jdExsU3VDZ3lfTWxoRGNLSlYz?oc=5"
         },
         {
           "id": 2,
-          "headline": "Реорганизация UX-исследований в эпоху ИИ",
-          "description": "Опыт Microsoft по перестройке команды исследователей под задачи работы с искусственным интеллектом.",
-          "source": "microsoft.design",
-          "favicon_char": "M",
-          "favicon_color": "#00A4EF",
-          "published_at": "2026-12-03",
-          "read_min": 6,
+          "headline": "Outset привлек $80M: AI-интервью и цифровые двойники в UX-исследованиях",
+          "description": "Платформа автоматизирует пользовательские интервью с помощью ИИ. Позволяет быстрее синтезировать инсайты для продуктовых команд.",
+          "source": "opentools.ai",
+          "favicon_char": "O",
+          "favicon_color": "#FF5722",
+          "published_at": "2026-12-07",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkZXQWxBTlJKdWhoc3Fnc05KNHMzRjg1NGlMaWlrWnhyc2VlZmdyS3FhcnM4VHpsc01rT0thQXVvVWcwdTNEZzY4YXNzZU9SbC1NM2dCM3BSVHkxbTF1MG82THljT0tKYkc3dlNsSzJMVVRFc0lvbDdqSXNzOGlVVnBPeVh0TFdDWUFtS3VKajBkVEVuT1hPZ2lTYkJxa2RPdFdNY3MtbktZZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelY4YUdQSHZzV2wwYi1naU5YR2ZvelJORGhxTlV3XzY3VFY1WlJaV0UyMmxRUW1ub3JTTmpRdklRcjl6UHZONW4ybjZzZm1kY3VSMjllNEt2UlhLbU5XODdfN1R3WnhuOGhmZUNVanVxeElnWGVVdVBDTVJrYUtQeVJXemxfRWFIYktz?oc=5"
         },
         {
           "id": 3,
-          "headline": "UX Roundup: гайдлайны интервью и ИИ-помощники",
-          "description": "Свежая подборка Якоба Нильсена с разбором паттернов поведения пользователей при взаимодействии с ИИ.",
+          "headline": "Как использовать Model Context Protocol (MCP) с дизайн-системами",
+          "description": "Интеграция протокола контекста с корпоративными дизайн-системами ускоряет проектирование и генерацию кодовых компонентов.",
+          "source": "hackernoon.com",
+          "favicon_char": "H",
+          "favicon_color": "#000000",
+          "published_at": "2026-12-04",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MTXJ2cnhCeXRLc053X0lhUTd4NDVkMmhSemxwZC1GanBiZzhFcEU0UHFjZzQtVUNUNE5nY1c2ejBlZlkwWWF3Y01IMFBLcjhBRGlSeFBwX3RMcXpNZk5MTWwtdURHT1cwQUc2UFJxcWdDX2dRcXhF?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "Свежий UX Roundup от Якоба Нильсена: тренды, ИИ и коучинг",
+          "description": "Обзор ключевых методологий оценки интерфейсов, принципов ИИ-убеждения и эволюции прототипирования с помощью искусственного интеллекта.",
           "source": "jakobnielsenphd.substack.com",
           "favicon_char": "J",
           "favicon_color": "#FF6700",
           "published_at": "2026-12-07",
-          "read_min": 4,
+          "read_min": 6,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwMERCZC1WWnNCbjRpaU9ZQWNfb1FYVVRSQ1NQd0hfQWN6S1g0OUhRckFyWVJ2bnBiTFRoQUQ4a0owd09teDdsM3RhYzhNeGQ4YUNoRkNDdjdDSzdscmtvQnZ1aGRuVnNCNGc?oc=5"
         }
@@ -52,7 +64,20 @@
       "title": "Конкуренты",
       "chip_label": "Конкуренты",
       "subtitle": "что меняют конкуренты",
-      "items": []
+      "items": [
+        {
+          "id": 5,
+          "headline": "Dikidi вышел на рынок решений для сетевого бизнеса в сфере услуг",
+          "description": "Платформа запустила инструменты для управления сетью точек оказания услуг. Обновление расширяет возможности B2B-функционала.",
+          "source": "cnews.ru",
+          "favicon_char": "C",
+          "favicon_color": "#005B99",
+          "published_at": "2026-12-07",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WUVFsMFJZazk1YUdEMmxkQlhGVDRNS2N4UDNsSWpBZW1sd3Y3RGdadXpreXAxRjJWemNmUklqNlNsdmROZGZsUHA2WkdRV0k3V1prX3VFSkJrR1g1T0wxOFRFRmxXeW9Ma0pSSVJ5NXFYMV9DTVE0ZWpyakZLNlk?oc=5"
+        }
+      ]
     },
     {
       "id": "ai",
@@ -61,28 +86,40 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 4,
-          "headline": "Agentic AI в дизайн-инструментах",
-          "description": "Обзор недельных трендов: агентные нейросети начинают активно внедряться в рабочие процессы дизайнеров.",
-          "source": "tradingview.com",
-          "favicon_char": "T",
-          "favicon_color": "#2962FF",
-          "published_at": "2026-12-07",
-          "read_min": 3,
+          "id": 6,
+          "headline": "Qwen4 35B с открытыми весами запускается локально на 24 ГБ VRAM",
+          "description": "Новая языковая модель с открытым исходным кодом позволяет дизайнерам запускать мощные локальные ассистенты без отправки данных в облако.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-04",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmUzbG9Ta2g2WHNxaXdSMndGaUxXMTNaNWlrbzNZYU5xa2xhZTQtY0NMSnM1Zi1RV1MyaUhaSkZDT3FKQ2ZsMU9CX1UzcHcyQ1JMU0VOT2x4b0Z1Sl9OM29pX1pSNmhqWHpCSFYtWHplb1gwbmg3Y3VLQTFUX002bTNMNGtNMVV0dVJXTmhhNGxEblVWNUIyWk9FOFNjY19zMy02a1RocUJJMXFXbTN1UnItNkpCdUVGZXFfQkFLdGhSY2dQdjgtN1pmbWNGS3RUNXp3Vg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGZWdUZDTzdWREt2UlFhMHJjX1NDRHdTeXR2emVQbVloVGpsS2ZFcWt3WGRFMmZFak1aVTQxM29iRHlxS2tVTVEybnBEamNDcEFxTzYyc0pzQUtrNFdjVjdneFdYLTMtVE9nMTN0Z21CNEtFRHN2dzc5VUNFMDA3ckRPN2FOYWlZUVhGb2dkMnJUb09K?oc=5"
         },
         {
-          "id": 5,
-          "headline": "Концепт ИИ-нативного продукта: 7 открытых вопросов",
-          "description": "Разбор вызовов проектирования интерфейсов, изначально построенных вокруг возможностей языковых моделей.",
-          "source": "shattered.io",
-          "favicon_char": "S",
+          "id": 7,
+          "headline": "Microsoft выпустила инструмент Sico-GUI для автоматизации на ПК",
+          "description": "ИИ-агент для управления интерфейсами операционной системы помогает автоматизировать рутинные задачи в рабочих процессах дизайнера.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-07",
-          "read_min": 5,
+          "published_at": "2026-12-04",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1JZSDFzWTlCRHE5SmVlWk5MYm92am45SGZDTnQ2bGFDRllRbl9peWV0Tk1xTTgwckJ6U3R0bzVEQUhSaGlwc1NzV0VxNGhndzFtYzVrZUY1aWxhbkw3NVNEeXNOSHZsRXZRVWF6NlpsSFFYczU2dUVIYVUycmtWSA?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "Black Forest Labs представила свой первый текстовый модуль FLUNG 8B",
+          "description": "Создатели генеративных моделей расширяют линейку продуктов, предлагая новые текстовые решения для генерации контента и прототипов.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-05",
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczNJN1Jza0pveXJsQzJQV090VXlSWThDM2xLT2FaWGo2MVlBQnZTUFlqSEIxa2o5cDQxaTVDOGRYZEsyc2RON2paVTJ0QUtUMzVHb0ZBZk5jRF9fV3ZRWVdYWExzbXY0VWx0c2ZuM1JESzVyUFFQN3lEWndyVzV2S1ZvZjg2V1o5OEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaGxFbGdwSVN1akJKRWxqZlRpZVBrZk1yS3hsdmVuWmZONlcyU3lkb2UzOUxPRXJoRGxrQW12d0dHeXBKNHl2d3R2X3VGRkY5bzFUVFZvM1FpTVRYU2tNNjJlbmdZSE40eUtxRDdLQm9manU5TV9iX0NNVEVKUXR2Sjk3UFZqVXdkcU1uVEZOQ1pWbDVCMnp3d2MwMWo?oc=5"
         }
       ]
     },
@@ -91,7 +128,20 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": []
+      "items": [
+        {
+          "id": 9,
+          "headline": "Исследование: многосторонние платформы в цифровых сервисах",
+          "description": "Анализ паттернов взаимодействия в двухсторонних маркетплейсах. Важные выводы для проектирования доверия и онбординга пользователей.",
+          "source": "bioengineer.org",
+          "favicon_char": "B",
+          "favicon_color": "#2E7D32",
+          "published_at": "2026-12-07",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVprQ2ZCNVR6Ni05YnJXVUxLNU9VcDRJaHprTFBOZXYyQ2NOaFBLS25ELUpSRkZLTy1FZ2JSUS1FbkJVaXRvM1pSTHdxYk9PZ0FOSTdpN1ktMml1TGRQa2RoQVJ5bnVrbE1HcmpteHhjOWJMTDBRWlNwOFh5WXFwOWFrVk83T2FCTk1DeEZrY2RWazVwZjdxZkc0RHpzR1hnY2FJVUFRM1RQSWt4TVVNbWpB?oc=5"
+        }
+      ]
     }
   ]
 }
