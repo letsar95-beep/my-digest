@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:02:44",
+  "updated_at": "2026-12-09T05:01:46",
   "next_issue_at": "2026-12-10T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,51 +11,27 @@
       "items": [
         {
           "id": 1,
-          "headline": "MagicPath представила Juice-1 — первую модель оценки вкуса в дизайне",
-          "description": "Нейросеть оценивает визуальный стиль интерфейсов с точки зрения эстетики. Помогает автоматизировать первичный контроль качества макетов.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
+          "headline": "Typeform добавил AI-тестирование юзабилити для поиска продуктовых барьеров",
+          "description": "Новый инструмент на базе искусственного интеллекта помогает быстрее находить скрытые проблемы в интерфейсе и анализировать поведение пользователей.",
+          "source": "manilatimes.net",
+          "favicon_char": "M",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-05",
+          "published_at": "2026-12-08",
           "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYmZyQzMxN1pQUHZNbEd4RXA5N2pXV3BTdE83QWt5bWl2ZTIzMFZYbW1XS3JZTmFZUmg3ZXBBRVNmRVZBdDVZSS1OclNGMzBub2FzZEFldEVxaDNPb0VIcFk4Rk5sUGtlc0dUUDVnckxrdnFpU29aVnRjbVI2Q2tyYi1jdExsU3VDZ3lfTWxoRGNLSlYz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSTFkT0xuQUxlR20xb1AxVngxU0FzbGVoU0JhaW9vZkl3cHBtZTN5LTh3dGxkNWIzejVkNzRhMjJTUXNOdFU2Y1U4c2V5REFuaThEQkdiV0NDNllwc2xZbUF4UTRnb1JEa3ZTX0wzQXgxcVhfbm9NNVNxYnZqS1hES0k0Tk94NWtFeThuQVZ3ZHZpZWxSckNsaTlUa2RTVmRURk1oRm9Zem9Fc0E1ajkydjg5YjZXcXJIVjd3RUtWb1pDbTYtYTl4Vl8yR2pWVzVfZWNGemdlS0R5VXl6ZVotS2lfcUhoQ1BWdVU40gHwAUFVX3lxTE1lb05reUdqYm1NRnI2dmJwYlg4RXJsbHNPanRrVVlBLS0zQkM1T0RQUnljaUdFS3hsenZoYmJuVFY1WnE5VDVRTXVSeGZENlJOSG1YNTFUdU1fbU42MXJwMFp0aXc1S2ZsOFFmeXd4ZC0ycWNTNU15cG80bHMyak13S3pXUWxiTThaLXlaTTh1aUVnaTNFV3FnaGhXOWNSZU80SDZvenJZRTV2bmJjMTZqYkZkRFBzVjNuM29vY1ROVGFiTlJUTkFJVkJHRl9EbFdnN3piUTZCdmJnOVo3MDd0bjJyMmRKN190cFhrNXg2NA?oc=5"
         },
         {
           "id": 2,
-          "headline": "Outset привлек $80M: AI-интервью и цифровые двойники в UX-исследованиях",
-          "description": "Платформа автоматизирует пользовательские интервью с помощью ИИ. Позволяет быстрее синтезировать инсайты для продуктовых команд.",
+          "headline": "Outset привлек $80 млн: что ИИ-интервью значат для UX-исследователей",
+          "description": "Платформа развивает концепцию модерируемых ИИ интервью и цифровых двойников, что меняет подход к качественным исследованиям.",
           "source": "opentools.ai",
           "favicon_char": "O",
-          "favicon_color": "#FF5722",
+          "favicon_color": "#FF5A5F",
           "published_at": "2026-12-07",
           "read_min": 4,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelY4YUdQSHZzV2wwYi1naU5YR2ZvelJORGhxTlV3XzY3VFY1WlJaV0UyMmxRUW1ub3JTTmpRdklRcjl6UHZONW4ybjZzZm1kY3VSMjllNEt2UlhLbU5XODdfN1R3WnhuOGhmZUNVanVxeElnWGVVdVBDTVJrYUtQeVJXemxfRWFIYktz?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Как использовать Model Context Protocol (MCP) с дизайн-системами",
-          "description": "Интеграция протокола контекста с корпоративными дизайн-системами ускоряет проектирование и генерацию кодовых компонентов.",
-          "source": "hackernoon.com",
-          "favicon_char": "H",
-          "favicon_color": "#000000",
-          "published_at": "2026-12-04",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MTXJ2cnhCeXRLc053X0lhUTd4NDVkMmhSemxwZC1GanBiZzhFcEU0UHFjZzQtVUNUNE5nY1c2ejBlZlkwWWF3Y01IMFBLcjhBRGlSeFBwX3RMcXpNZk5MTWwtdURHT1cwQUc2UFJxcWdDX2dRcXhF?oc=5"
-        },
-        {
-          "id": 4,
-          "headline": "Свежий UX Roundup от Якоба Нильсена: тренды, ИИ и коучинг",
-          "description": "Обзор ключевых методологий оценки интерфейсов, принципов ИИ-убеждения и эволюции прототипирования с помощью искусственного интеллекта.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6700",
-          "published_at": "2026-12-07",
-          "read_min": 6,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwMERCZC1WWnNCbjRpaU9ZQWNfb1FYVVRSQ1NQd0hfQWN6S1g0OUhRckFyWVJ2bnBiTFRoQUQ4a0owd09teDdsM3RhYzhNeGQ4YUNoRkNDdjdDSzdscmtvQnZ1aGRuVnNCNGc?oc=5"
         }
       ]
     },
@@ -66,16 +42,28 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 5,
-          "headline": "Dikidi вышел на рынок решений для сетевого бизнеса в сфере услуг",
-          "description": "Платформа запустила инструменты для управления сетью точек оказания услуг. Обновление расширяет возможности B2B-функционала.",
+          "id": 3,
+          "headline": "DIKIDI вышел на рынок решений для сетевого бизнеса в сфере услуг",
+          "description": "Платформа расширяет влияние на рынке услуг, предлагая специализированные инструменты для управления сетью точек.",
           "source": "cnews.ru",
           "favicon_char": "C",
-          "favicon_color": "#005B99",
+          "favicon_color": "#1254FF",
           "published_at": "2026-12-07",
           "read_min": 3,
-          "is_ui_update": true,
+          "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WUVFsMFJZazk1YUdEMmxkQlhGVDRNS2N4UDNsSWpBZW1sd3Y3RGdadXpreXAxRjJWemNmUklqNlNsdmROZGZsUHA2WkdRV0k3V1prX3VFSkJrR1g1T0wxOFRFRmxXeW9Ma0pSSVJ5NXFYMV9DTVE0ZWpyakZLNlk?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "Яндекс дополняет рекламные форматы Поиска Панорамами",
+          "description": "Инструмент охватного продвижения интегрируется в рекламные продукты компании, расширяя визуальный опыт взаимодействия.",
+          "source": "prospect.com.ru",
+          "favicon_char": "P",
+          "favicon_color": "#FC3F1D",
+          "published_at": "2026-12-08",
+          "read_min": 2,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbzVUbGR5YVpwSmVQSm9kQ2NSUUxEa2lJU3R4aVlaZXB3cTJKWTQzZDZkSVNoRE02YWxpbkg3UnlwSHdyNWJmazhqTHNYQnVVNG03aVo2akptbE9qdDQ4WWdMeS1Xb1ZYYk9zZ05TamE4MENFUl91b2p0UHJuOHFEYTdRWXg3ckM5Ni0tN2pZZ2pua1c3cWhiUnYzRVBiSlJhWFhhTktoRVRYdTYwZ3NGdmRRZmpZR1M0U2lGTC1weEstWjdCeUNHc01wZTBVbkRn?oc=5"
         }
       ]
     },
@@ -86,40 +74,16 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 6,
-          "headline": "Qwen4 35B с открытыми весами запускается локально на 24 ГБ VRAM",
-          "description": "Новая языковая модель с открытым исходным кодом позволяет дизайнерам запускать мощные локальные ассистенты без отправки данных в облако.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-04",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGZWdUZDTzdWREt2UlFhMHJjX1NDRHdTeXR2emVQbVloVGpsS2ZFcWt3WGRFMmZFak1aVTQxM29iRHlxS2tVTVEybnBEamNDcEFxTzYyc0pzQUtrNFdjVjdneFdYLTMtVE9nMTN0Z21CNEtFRHN2dzc5VUNFMDA3ckRPN2FOYWlZUVhGb2dkMnJUb09K?oc=5"
-        },
-        {
-          "id": 7,
-          "headline": "Microsoft выпустила инструмент Sico-GUI для автоматизации на ПК",
-          "description": "ИИ-агент для управления интерфейсами операционной системы помогает автоматизировать рутинные задачи в рабочих процессах дизайнера.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-04",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1JZSDFzWTlCRHE5SmVlWk5MYm92am45SGZDTnQ2bGFDRllRbl9peWV0Tk1xTTgwckJ6U3R0bzVEQUhSaGlwc1NzV0VxNGhndzFtYzVrZUY1aWxhbkw3NVNEeXNOSHZsRXZRVWF6NlpsSFFYczU2dUVIYVUycmtWSA?oc=5"
-        },
-        {
-          "id": 8,
-          "headline": "Black Forest Labs представила свой первый текстовый модуль FLUNG 8B",
-          "description": "Создатели генеративных моделей расширяют линейку продуктов, предлагая новые текстовые решения для генерации контента и прототипов.",
+          "id": 5,
+          "headline": "MagicPath запустила Juice-1 — первую модель оценки эстетического вкуса",
+          "description": "Модель создана для оценки качества визуального дизайна, помогая автоматизировать первичный отбор макетов.",
           "source": "pasqualepillitteri.it",
           "favicon_char": "P",
           "favicon_color": "#6750A4",
           "published_at": "2026-12-05",
-          "read_min": 3,
+          "read_min": 2,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaGxFbGdwSVN1akJKRWxqZlRpZVBrZk1yS3hsdmVuWmZONlcyU3lkb2UzOUxPRXJoRGxrQW12d0dHeXBKNHl2d3R2X3VGRkY5bzFUVFZvM1FpTVRYU2tNNjJlbmdZSE40eUtxRDdLQm9manU5TV9iX0NNVEVKUXR2Sjk3UFZqVXdkcU1uVEZOQ1pWbDVCMnp3d2MwMWo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYmZyQzMxN1pQUHZNbEd4RXA5N2pXV3BTdE83QWt5bWl2ZTIzMFZYbW1XS3JZTmFZUmg3ZXBBRVNmRVZBdDVZSS1OclNGMzBub2FzZEFldEVxaDNPb0VIcFk4Rk5sUGtlc0dUUDVnckxrdnFpU29aVnRjbVI2Q2tyYi1jdExsU3VDZ3lfTWxoRGNLSlYz?oc=5"
         }
       ]
     },
@@ -128,20 +92,7 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 9,
-          "headline": "Исследование: многосторонние платформы в цифровых сервисах",
-          "description": "Анализ паттернов взаимодействия в двухсторонних маркетплейсах. Важные выводы для проектирования доверия и онбординга пользователей.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#2E7D32",
-          "published_at": "2026-12-07",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVprQ2ZCNVR6Ni05YnJXVUxLNU9VcDRJaHprTFBOZXYyQ2NOaFBLS25ELUpSRkZLTy1FZ2JSUS1FbkJVaXRvM1pSTHdxYk9PZ0FOSTdpN1ktMml1TGRQa2RoQVJ5bnVrbE1HcmpteHhjOWJMTDBRWlNwOFh5WXFwOWFrVk83T2FCTk1DeEZrY2RWazVwZjdxZkc0RHpzR1hnY2FJVUFRM1RQSWt4TVVNbWpB?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
