@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:01:02",
+  "updated_at": "2026-12-10T20:39:03",
   "next_issue_at": "2026-12-14T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,39 +11,63 @@
       "items": [
         {
           "id": 1,
-          "headline": "Typeform добавил ИИ-тестирование юзабилити",
-          "description": "Инструмент автоматически выявляет барьеры в пользовательском опыте интерфейса. Помогает быстрее находить точки трения без ручного анализа сессий.",
-          "source": "manilatimes.net",
-          "favicon_char": "M",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-08",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSTFkT0xuQUxlR20xb1AxVngxU0FzbGVoU0JhaW9vZkl3cHBtZTN5LTh3dGxkNWIzejVkNzRhMjJTUXNOdFU2Y1U4c2V5REFuaThEQkdiV0NDNllwc2xZbUF4UTRnb1JEa3ZTX0wzQXgxcVhfbm9NNVNxYnZqS1hES0k0Tk94NWtFeThuQVZ3ZHZpZWxSckNsaTlUa2RTVmRURk1oRm9Zem9Fc0E1ajkydjg5YjZXcXJIVjd3RUtWb1pDbTYtYTl4Vl8yR2pWVzVfZWNGemdlS0R5VXl6ZVotS2lfcUhoQ1BWdVU40gHwAUFVX3lxTE1lb05reUdqYm1NRnI2dmJwYlg4RXJsbHNPanRrVVlBLS0zQkM1T0RQUnljaUdFS3hsenZoYmJuVFY1WnE5VDVRTXVSeGZENlJOSG1YNTFUdU1fbU42MXJwMFp0aXc1S2ZsOFFmeXd4ZC0ycWNTNU15cG80bHMyak13S3pXUWxiTThaLXlaTTh1aUVnaTNFV3FnaGhXOWNSZU80SDZvenJZRTV2bmJjMTZqYkZkRFBzVjNuM29vY1ROVGFiTlJUTkFJVkJHRl9EbFdnN3piUTZCdmJnOVo3MDd0bjJyMmRKN190cFhrNXg2NA?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Семь востребованных UX/UI-навыков на 2027 год",
-          "description": "Обзор ключевых компетенций для продуктовых дизайнеров с фокусом на ИИ и сложные системы. Важно для планирования профессионального роста.",
+          "headline": "Семь UX/UI навыков, которые стоит освоить в 2027 году",
+          "description": "Обзор востребованных компетенций для продуктовых дизайнеров в эпоху развития генеративного софта.",
           "source": "medium.com",
           "favicon_char": "M",
           "favicon_color": "#000000",
           "published_at": "2026-12-07",
-          "read_min": 5,
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX01VRXVBTFVnLVBua1N3SEswRTZBVFpTZEQ1anRkVTF3SnlQakl2OGRmX2NBTFZmV1pHa2ZVc0c4Y1JsVEk5RHF2Nzg1VThXRUx4QmV2VXNUNXowZDQyZ1RMRlh6VkRCMXZwUlB0N2V4YUZkU3dkR2lfVzBDaEJKVUNfc25oSmxtc0Nn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGRkdEZtNTBhMDJiLW9LMkZ1dWM2ZnJudkgxQ0xRMHl3cFRobFFrTnNlR3RYZjJ0dE5GX2RFM3lQT2lpQzFZTmtjczk3STNKaGpzT2paaEh0cnFaMkF0YkxaLUQ2VU1WcHJ3TEhZMnlLUFNTOGNwc0ZNT0JZcFdHd1JyZEtfM29zMWxOU2h4SHg?oc=5"
+        },
+        {
+          "id": 2,
+          "headline": "Типографика Atkinson Hyperlegible теперь доступна на Kindle",
+          "description": "Шрифт с повышенной разборчивостью символов улучшает читаемость текста для пользователей с особенностями зрения.",
+          "source": "lbbonline.com",
+          "favicon_char": "L",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-08",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjhwam5NMmZETUdrbGhuRGlJVGQ4VmIxTy1hSXc4c2h3a1dyZXBDNlRWM2NrTU1XZ3lyMnpqRlQwMHl1UGhod3hNbDR1Qk1YdXpaSDJyQnZ0ak5jNWFsbTgzckpHWUotZ0dRT3AxTXo4ckVIU0RPYWIxcTVmWjdpam5KM1QwNllKMEt1WkRiVWs?oc=5"
         },
         {
           "id": 3,
-          "headline": "Якоб Нильсен выпустил новый UX-дайджест",
-          "description": "Разбор истории графических интерфейсов, эвристических оценок и скрытых паттернов убеждения. Полезно для пересмотра подходов к проектированию.",
+          "headline": "Typeform запускает юзабилити-тестирование на базе ИИ",
+          "description": "Новый инструмент автоматического анализа помогает быстро находить критические барьеры в пользовательских сценариях.",
+          "source": "manilatimes.net",
+          "favicon_char": "M",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-08",
+          "read_min": 4,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSTFkT0xuQUxlR20xb1AxVngxU0FzbGVoU0JhaW9vZkl3cHBtZTN5LTh3dGxkNWIzejVkNzRhMjJTUXNOdFU2Y1U4c2V5REFuaThEQkdiV0NDNllwc2xZbUF4UTRnb1JEa3ZTX0wzQXgxcVhfbm9NNVNxYnZqS1hES0k0Tk94NWtFeThuQVZ3ZHZpZWxSckNsaTlUa2RTVmRURk1oRm9Zem9Fc0E1ajkydjg5YjZXcXJIVjd3RUtWb1pDbTYtYTl4Vl8yR2pWVzVfZWNGemdlS0R5VXl6ZVotS2lfcUhoQ1BWdVU40gHwAUFVX3lxTE1lb05reUdqYm1NRnI2dmJwYlg4RXJsbHNPanRrVVlBLS0zQkM1T0RQUnljaUdFS3hsenZoYmJuVFY1WnE5VDVRTXVSeGZENlJOSG1YNTFUdU1fbU42MXJwMFp0aXc1S2ZsOFFmeXd4ZC0ycWNTNU15cG80bHMyak13S3pXUWxiTThaLXlaTTh1aUVnaTNFV3FnaGhXOWNSZU80SDZvenJZRTV2bmJjMTZqYkZkRFBzVjNuM29vY1ROVGFiTlJUTkFJVkJHRl9EbFdnN3piUTZCdmJnOVo3MDd0bjJyMmRKN190cFhrNXg2NA?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "Дайджест UX от Якоба Нильсена: тренды GUI и ИИ-покупки",
+          "description": "Разбор свежих эвристик, эволюции графических интерфейсов и скрытых паттернов убеждения в цифровых продуктах.",
           "source": "jakobnielsenphd.substack.com",
           "favicon_char": "J",
           "favicon_color": "#FF6700",
           "published_at": "2026-12-07",
-          "read_min": 6,
+          "read_min": 5,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwMERCZC1WWnNCbjRpaU9ZQWNfb1FYVVRSQ1NQd0hfQWN6S1g0OUhRckFyWVJ2bnBiTFRoQUQ4a0owd09teDdsM3RhYzhNeGQ4YUNoRkNDdjdDSzdscmtvQnZ1aGRuVnNCNGc?oc=5"
+        },
+        {
+          "id": 5,
+          "headline": "Как знакомство с продуктом влияет на восприятие UX",
+          "description": "Новое исследование показывает, как меняются оценки интерфейса в зависимости от типа сервиса и опыта пользователя.",
+          "source": "bioengineer.org",
+          "favicon_char": "B",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-07",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVprQ2ZCNVR6Ni05YnJXVUxLNU9VcDRJaHprTFBOZXYyQ2NOaFBLS25ELUpSRkZLTy1FZ2JSUS1FbkJVaXRvM1pSTHdxYk9PZ0FOSTdpN1ktMml1TGRQa2RoQVJ5bnVrbE1HcmpteHhjOWJMTDBRWlNwOFh5WXFwOWFrVk83T2FCTk1DeEZrY2RWazVwZjdxZkc0RHpzR1hnY2FJVUFRM1RQSWt4TVVNbWpB?oc=5"
         }
       ]
     },
@@ -52,32 +76,7 @@
       "title": "Конкуренты",
       "chip_label": "Конкуренты",
       "subtitle": "что меняют конкуренты",
-      "items": [
-        {
-          "id": 4,
-          "headline": "Яндекс Услуги: ИИ помог пользователям экономить",
-          "description": "В интерфейсе сервиса улучшен поиск нужных функций, что избавило пользователей от лишних трат. Полезный кейс оптимизации пользовательских сценариев.",
-          "source": "sostav.ru",
-          "favicon_char": "S",
-          "favicon_color": "#FC3F1D",
-          "published_at": "2026-12-09",
-          "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nSWJlUXBYZGNWd0JxRkdjSW5Va2tVNDNvczhlWkZtd0ctcmxRb2p3eHlkMDlVZFd2OG92YzRJUkVfYmY2Zkw2M2JHTzZVNW9DQnA4?oc=5"
-        },
-        {
-          "id": 5,
-          "headline": "Yandex B2B Tech выделила ИИ-бизнес в отдельное направление AI2B",
-          "description": "Компания объединила корпоративные ИИ-решения в единую структуру. Это повлияет на скорость интеграции умных помощников в сервисы экосистемы.",
-          "source": "cnews.ru",
-          "favicon_char": "C",
-          "favicon_color": "#004B87",
-          "published_at": "2026-12-09",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWRKWlhacjQwNXJtXzBJNjAwMThRSnY4UzBNT0NwNU1FVlluNWtKZ2ducjlZWmZPOU12elY2YWtSM1EyeVFZNGkwOUwyVGIzQkFlVF9QcU5OMF9CNzVQWUNLZFNxSnd6UThUenNuSjhxU2wwQmRUUTAzU1RWQld2cQ?oc=5"
-        }
-      ]
+      "items": []
     },
     {
       "id": "ai",
@@ -87,27 +86,39 @@
       "items": [
         {
           "id": 6,
-          "headline": "Canva представила ИИ-агента Cora",
-          "description": "Новый агент работает со сниженными на 90% затратами вычислительных ресурсов. Демонстрирует тренд на экономичные локальные ИИ-инструменты для креатива.",
+          "headline": "Canva представила ИИ-агента Cora с оптимизированными затратами",
+          "description": "Инструмент автоматизирует рутинные задачи в дизайне интерфейсов и графики со значительно меньшей стоимостью запросов.",
           "source": "pasqualepillitteri.it",
           "favicon_char": "P",
           "favicon_color": "#6750A4",
           "published_at": "2026-12-09",
           "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU1RsTnI4M2hvMXFqZkNOSEhiWWtuQkZsYWFZb3lTemY3dUlmcTk2N0JfZFo1eElJTlJqTXJMa1E1Vi0wQmZjaU1kT3o1N0xPUVp3dk8wUVV0bC04OTFfTllDMHlfSjRhU1V3R0gzcmo3QUNyM190aFV0Y1cwMjdkSEVkWkxiQzBIMll4NEN2TVY5T1I4Vlh1TGo1X1l4LWhtQ044?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3p6RnFaS2traE5nbXFJU0c1UGJrMEpfMktjelB0U0UwM0dUa2xnRFFlY0NmZVJFMi1jWnVLVzYxZF9UQThQTmFiN2NDeGgybkJ6OGpRWkdodHNHNS1aOXptOEN0aWxuNW1WVVAzR1BKcE9iNU5aeWNnemNja1YwdGhSR1kta1VnY3JmUlZnSXVJN003Qnc?oc=5"
         },
         {
           "id": 7,
-          "headline": "Cohere выпустила Transcribe 2 для локальной работы",
-          "description": "Открытая модель распознавания речи с возможностью запуска на устройстве. Полезно для автоматизации исследований и интервью без передачи данных в облако.",
+          "headline": "Ideogram 4.6 Dev: генерация графики с открытыми весами",
+          "description": "Новая модель генерации изображений оптимизирована для запуска на локальных рабочих станциях дизайнеров.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-10",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZVVGWEN4VnVQYUV2RkFKYUVQRFVZWTlTWk44NTM3bU1hdjRubng0cFNyUVVJMC1KaV9LOWRTelpyZ1VDcXg1S2lhY0RqWFFtVW5QU3BBcXZSbGh1VVQyWk95THB5QmVWYm9fdTRDMnpvYU5RdWc5eEVoOGVvMEJWSEs0WXZVM2pzOTc1M19aM2E?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "Cohere выпустила локальную модель распознавания речи Transcribe 2",
+          "description": "Полезный open-source инструмент для быстрой транскрипции интервью при проведении качественных UX-исследований.",
           "source": "pasqualepillitteri.it",
           "favicon_char": "P",
           "favicon_color": "#6750A4",
           "published_at": "2026-12-08",
-          "read_min": 2,
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHYzcDJEazMyQ2R3bGQ3Ql95Q29iYzlPWjdPWkt5VTNsVENReGRvMDZDM0NxTVc4SGRvaURDWi05WFNKaXp1bVlUeHZMdFVyNnA4WV9hbWdOQzRpOC1BNXByNUx0OXVLeFYzem5pbzNmaUlCc3BqV0ZDRDFxT3NOWFhOc1RvdGZlc1RIMnhiWVA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU1RsTnI4M2hvMXFqZkNOSEhiWWtuQkZsYWFZb3lTemY3dUlmcTk2N0JfZFo1eElJTlJqTXJMa1E1Vi0wQmZjaU1kT3o1N0xPUVp3dk8wUVV0bC04OTFfTllDMHlfSjRhU1V3R0gzcmo3QUNyM190aFV0Y1cwMjdkSEVkWkxiQzBIMll4NEN2TVY5T1I4Vlh1TGo1X1l4LWhtQ044?oc=5"
         }
       ]
     },
@@ -118,16 +129,28 @@
       "subtitle": "решения из больших платформ",
       "items": [
         {
-          "id": 8,
-          "headline": "Вопросы безопасности Airbnb и Cursor с китайским ИИ",
-          "description": "Использование внешних ИИ-моделей крупными платформами привлекло внимание регуляторов. Важный прецедент для проектирования систем с элементами ИИ.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
+          "id": 9,
+          "headline": "Бенчмарки e-commerce для оптимизации онлайн-продаж",
+          "description": "Свежие аналитические показатели конверсий и метрик вовлечения для проектирования эффективных воронкок.",
+          "source": "shopify.com",
+          "favicon_char": "S",
+          "favicon_color": "#96BF48",
           "published_at": "2026-12-08",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmp5OU00MGRQejNtWWlWbWNKM0Rlb0p3RER1MU13emxLMUZpUFAzUjlJajZDbEVRcUhkVk5XX0RwallOTHdLcm1OSUxTYjlNNUZpZ1I0MGV1OTN4eXJ5b0NDOF9mS1lJOERXbmMzZE5PQXE1VV83VFJYR1I3REs5U1ZGQkFMVGRGNUowSGJyOUw1TmtTQmcwelc3ZGg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGeTJTNG9hM214eTlVQkF4QTZ5T2I4NmNUbEM1N2FzZlNHWV9mTGY0Q29tNDEyYUhRSVgweUtBeWhKT1RwcXFSVkpab0ViZlVjNml5YWR3aXBhYThUSjluSEtB?oc=5"
+        },
+        {
+          "id": 10,
+          "headline": "Новая европейская платформа цифрового мэтчинга кадров",
+          "description": "Кейс двухстороннего маркетплейса, соединяющего бизнес, таланты и учебные заведения через алгоритмы подбора.",
+          "source": "airlinergs.com",
+          "favicon_char": "A",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-10",
+          "read_min": 4,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYzBUR1NVZlo3S0luTVF3eWV0YmFhblNHNmJ3MHdOYWdBelE5Skgyd1dQcVhPZkMyczR5MkQ3eFFGd21ueC1OcU5pbVAzR1plRDNNN2J0M3FULVJFOUtUTmptTlA4UTlncmM0WkcyeV91Vi1ua0tFaXRmX0F0eXByYUhsclA0UlA3bnhBZ0FlRk0ydGVqWkxyWXdLR3A5cXRKd2NlT0hCcXgtYzI3RmRCTmRtejNqRGZ3WkZIakF1eXpPVjFETGpFWkd0dFhYZw?oc=5"
         }
       ]
     }
