@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T05:01:46",
-  "next_issue_at": "2026-12-10T10:00:00",
+  "updated_at": "2026-12-10T05:01:02",
+  "next_issue_at": "2026-12-14T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
     {
@@ -11,8 +11,8 @@
       "items": [
         {
           "id": 1,
-          "headline": "Typeform добавил AI-тестирование юзабилити для поиска продуктовых барьеров",
-          "description": "Новый инструмент на базе искусственного интеллекта помогает быстрее находить скрытые проблемы в интерфейсе и анализировать поведение пользователей.",
+          "headline": "Typeform добавил ИИ-тестирование юзабилити",
+          "description": "Инструмент автоматически выявляет барьеры в пользовательском опыте интерфейса. Помогает быстрее находить точки трения без ручного анализа сессий.",
           "source": "manilatimes.net",
           "favicon_char": "M",
           "favicon_color": "#6750A4",
@@ -23,15 +23,27 @@
         },
         {
           "id": 2,
-          "headline": "Outset привлек $80 млн: что ИИ-интервью значат для UX-исследователей",
-          "description": "Платформа развивает концепцию модерируемых ИИ интервью и цифровых двойников, что меняет подход к качественным исследованиям.",
-          "source": "opentools.ai",
-          "favicon_char": "O",
-          "favicon_color": "#FF5A5F",
+          "headline": "Семь востребованных UX/UI-навыков на 2027 год",
+          "description": "Обзор ключевых компетенций для продуктовых дизайнеров с фокусом на ИИ и сложные системы. Важно для планирования профессионального роста.",
+          "source": "medium.com",
+          "favicon_char": "M",
+          "favicon_color": "#000000",
           "published_at": "2026-12-07",
-          "read_min": 4,
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelY4YUdQSHZzV2wwYi1naU5YR2ZvelJORGhxTlV3XzY3VFY1WlJaV0UyMmxRUW1ub3JTTmpRdklRcjl6UHZONW4ybjZzZm1kY3VSMjllNEt2UlhLbU5XODdfN1R3WnhuOGhmZUNVanVxeElnWGVVdVBDTVJrYUtQeVJXemxfRWFIYktz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX01VRXVBTFVnLVBua1N3SEswRTZBVFpTZEQ1anRkVTF3SnlQakl2OGRmX2NBTFZmV1pHa2ZVc0c4Y1JsVEk5RHF2Nzg1VThXRUx4QmV2VXNUNXowZDQyZ1RMRlh6VkRCMXZwUlB0N2V4YUZkU3dkR2lfVzBDaEJKVUNfc25oSmxtc0Nn?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Якоб Нильсен выпустил новый UX-дайджест",
+          "description": "Разбор истории графических интерфейсов, эвристических оценок и скрытых паттернов убеждения. Полезно для пересмотра подходов к проектированию.",
+          "source": "jakobnielsenphd.substack.com",
+          "favicon_char": "J",
+          "favicon_color": "#FF6700",
+          "published_at": "2026-12-07",
+          "read_min": 6,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwMERCZC1WWnNCbjRpaU9ZQWNfb1FYVVRSQ1NQd0hfQWN6S1g0OUhRckFyWVJ2bnBiTFRoQUQ4a0owd09teDdsM3RhYzhNeGQ4YUNoRkNDdjdDSzdscmtvQnZ1aGRuVnNCNGc?oc=5"
         }
       ]
     },
@@ -42,28 +54,28 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 3,
-          "headline": "DIKIDI вышел на рынок решений для сетевого бизнеса в сфере услуг",
-          "description": "Платформа расширяет влияние на рынке услуг, предлагая специализированные инструменты для управления сетью точек.",
-          "source": "cnews.ru",
-          "favicon_char": "C",
-          "favicon_color": "#1254FF",
-          "published_at": "2026-12-07",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WUVFsMFJZazk1YUdEMmxkQlhGVDRNS2N4UDNsSWpBZW1sd3Y3RGdadXpreXAxRjJWemNmUklqNlNsdmROZGZsUHA2WkdRV0k3V1prX3VFSkJrR1g1T0wxOFRFRmxXeW9Ma0pSSVJ5NXFYMV9DTVE0ZWpyakZLNlk?oc=5"
+          "id": 4,
+          "headline": "Яндекс Услуги: ИИ помог пользователям экономить",
+          "description": "В интерфейсе сервиса улучшен поиск нужных функций, что избавило пользователей от лишних трат. Полезный кейс оптимизации пользовательских сценариев.",
+          "source": "sostav.ru",
+          "favicon_char": "S",
+          "favicon_color": "#FC3F1D",
+          "published_at": "2026-12-09",
+          "read_min": 4,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nSWJlUXBYZGNWd0JxRkdjSW5Va2tVNDNvczhlWkZtd0ctcmxRb2p3eHlkMDlVZFd2OG92YzRJUkVfYmY2Zkw2M2JHTzZVNW9DQnA4?oc=5"
         },
         {
-          "id": 4,
-          "headline": "Яндекс дополняет рекламные форматы Поиска Панорамами",
-          "description": "Инструмент охватного продвижения интегрируется в рекламные продукты компании, расширяя визуальный опыт взаимодействия.",
-          "source": "prospect.com.ru",
-          "favicon_char": "P",
-          "favicon_color": "#FC3F1D",
-          "published_at": "2026-12-08",
-          "read_min": 2,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbzVUbGR5YVpwSmVQSm9kQ2NSUUxEa2lJU3R4aVlaZXB3cTJKWTQzZDZkSVNoRE02YWxpbkg3UnlwSHdyNWJmazhqTHNYQnVVNG03aVo2akptbE9qdDQ4WWdMeS1Xb1ZYYk9zZ05TamE4MENFUl91b2p0UHJuOHFEYTdRWXg3ckM5Ni0tN2pZZ2pua1c3cWhiUnYzRVBiSlJhWFhhTktoRVRYdTYwZ3NGdmRRZmpZR1M0U2lGTC1weEstWjdCeUNHc01wZTBVbkRn?oc=5"
+          "id": 5,
+          "headline": "Yandex B2B Tech выделила ИИ-бизнес в отдельное направление AI2B",
+          "description": "Компания объединила корпоративные ИИ-решения в единую структуру. Это повлияет на скорость интеграции умных помощников в сервисы экосистемы.",
+          "source": "cnews.ru",
+          "favicon_char": "C",
+          "favicon_color": "#004B87",
+          "published_at": "2026-12-09",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWRKWlhacjQwNXJtXzBJNjAwMThRSnY4UzBNT0NwNU1FVlluNWtKZ2ducjlZWmZPOU12elY2YWtSM1EyeVFZNGkwOUwyVGIzQkFlVF9QcU5OMF9CNzVQWUNLZFNxSnd6UThUenNuSjhxU2wwQmRUUTAzU1RWQld2cQ?oc=5"
         }
       ]
     },
@@ -74,16 +86,28 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 5,
-          "headline": "MagicPath запустила Juice-1 — первую модель оценки эстетического вкуса",
-          "description": "Модель создана для оценки качества визуального дизайна, помогая автоматизировать первичный отбор макетов.",
+          "id": 6,
+          "headline": "Canva представила ИИ-агента Cora",
+          "description": "Новый агент работает со сниженными на 90% затратами вычислительных ресурсов. Демонстрирует тренд на экономичные локальные ИИ-инструменты для креатива.",
           "source": "pasqualepillitteri.it",
           "favicon_char": "P",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-05",
+          "published_at": "2026-12-09",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU1RsTnI4M2hvMXFqZkNOSEhiWWtuQkZsYWFZb3lTemY3dUlmcTk2N0JfZFo1eElJTlJqTXJMa1E1Vi0wQmZjaU1kT3o1N0xPUVp3dk8wUVV0bC04OTFfTllDMHlfSjRhU1V3R0gzcmo3QUNyM190aFV0Y1cwMjdkSEVkWkxiQzBIMll4NEN2TVY5T1I4Vlh1TGo1X1l4LWhtQ044?oc=5"
+        },
+        {
+          "id": 7,
+          "headline": "Cohere выпустила Transcribe 2 для локальной работы",
+          "description": "Открытая модель распознавания речи с возможностью запуска на устройстве. Полезно для автоматизации исследований и интервью без передачи данных в облако.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-08",
           "read_min": 2,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYmZyQzMxN1pQUHZNbEd4RXA5N2pXV3BTdE83QWt5bWl2ZTIzMFZYbW1XS3JZTmFZUmg3ZXBBRVNmRVZBdDVZSS1OclNGMzBub2FzZEFldEVxaDNPb0VIcFk4Rk5sUGtlc0dUUDVnckxrdnFpU29aVnRjbVI2Q2tyYi1jdExsU3VDZ3lfTWxoRGNLSlYz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHYzcDJEazMyQ2R3bGQ3Ql95Q29iYzlPWjdPWkt5VTNsVENReGRvMDZDM0NxTVc4SGRvaURDWi05WFNKaXp1bVlUeHZMdFVyNnA4WV9hbWdOQzRpOC1BNXByNUx0OXVLeFYzem5pbzNmaUlCc3BqV0ZDRDFxT3NOWFhOc1RvdGZlc1RIMnhiWVA?oc=5"
         }
       ]
     },
@@ -92,7 +116,20 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": []
+      "items": [
+        {
+          "id": 8,
+          "headline": "Вопросы безопасности Airbnb и Cursor с китайским ИИ",
+          "description": "Использование внешних ИИ-моделей крупными платформами привлекло внимание регуляторов. Важный прецедент для проектирования систем с элементами ИИ.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-08",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmp5OU00MGRQejNtWWlWbWNKM0Rlb0p3RER1MU13emxLMUZpUFAzUjlJajZDbEVRcUhkVk5XX0RwallOTHdLcm1OSUxTYjlNNUZpZ1I0MGV1OTN4eXJ5b0NDOF9mS1lJOERXbmMzZE5PQXE1VV83VFJYR1I3REs5U1ZGQkFMVGRGNUowSGJyOUw1TmtTQmcwelc3ZGg?oc=5"
+        }
+      ]
     }
   ]
 }
