@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:01:07",
+  "updated_at": "2026-12-12T05:01:03",
   "next_issue_at": "2026-12-14T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,51 +11,39 @@
       "items": [
         {
           "id": 1,
-          "headline": "Типографика Atkinson Hyperlegible теперь доступна на устройствах Kindle",
-          "description": "Шрифт улучшает читаемость для пользователей с нарушениями зрения. Важный шаг к инклюзивному дизайну ридеров.",
+          "headline": "Типографика Atkinson Hyperlegible теперь доступна на Kindle",
+          "description": "Повышение доступности интерфейсов для слабовидящих пользователей на устройствах для чтения. Важный пример инклюзивного дизайна.",
           "source": "lbbonline.com",
           "favicon_char": "L",
-          "favicon_color": "#E53935",
+          "favicon_color": "#FF5722",
           "published_at": "2026-12-08",
           "read_min": 3,
-          "is_ui_update": true,
+          "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjhwam5NMmZETUdrbGhuRGlJVGQ4VmIxTy1hSXc4c2h3a1dyZXBDNlRWM2NrTU1XZ3lyMnpqRlQwMHl1UGhod3hNbDR1Qk1YdXpaSDJyQnZ0ak5jNWFsbTgzckpHWUotZ0dRT3AxTXo4ckVIU0RPYWIxcTVmWjdpam5KM1QwNllKMEt1WkRiVWs?oc=5"
         },
         {
           "id": 2,
-          "headline": "Typeform запустил юзабилити-тестирование на базе искусственного интеллекта",
-          "description": "Инструмент автоматически выявляет скрытые проблемы интерфейса и трение в пользовательском пути.",
+          "headline": "Тренды дизайна чекаутов в электронной коммерции на 2027 год",
+          "description": "Новые подходы к снижению когнитивной нагрузки и упрощению шагов оплаты. Полезные паттерны для проектирования воронок.",
+          "source": "shopify.com",
+          "favicon_char": "S",
+          "favicon_color": "#7AB55C",
+          "published_at": "2026-12-09",
+          "read_min": 5,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aSkJPamY1alBTS2w2bFVXR1Y0S3AtTGNzQ1lPQ29ZUVpTT1UxcnYxYklOSFdEQUhjbVJYWHU5NWVraEl6eVg4YnNqMDV0c1Fjc1NPMDlkUWFBSU1GXzlkdUJWbWFaMGVYTEpiVA?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Typeform запустил юзабилити-тестирование на базе AI",
+          "description": "Инструмент автоматически выявляет скрытые барьеры и точки трения в продукте. Помогает быстрее обрабатывать качественные исследования.",
           "source": "manilatimes.net",
           "favicon_char": "M",
-          "favicon_color": "#2E7D32",
+          "favicon_color": "#263238",
           "published_at": "2026-12-08",
           "read_min": 4,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSTFkT0xuQUxlR20xb1AxVngxU0FzbGVoU0JhaW9vZkl3cHBtZTN5LTh3dGxkNWIzejVkNzRhMjJTUXNOdFU2Y1U4c2V5REFuaThEQkdiV0NDNllwc2xZbUF4UTRnb1JEa3ZTX0wzQXgxcVhfbm9NNVNxYnZqS1hES0k0Tk94NWtFeThuQVZ3ZHZpZWxSckNsaTlUa2RTVmRURk1oRm9Zem9Fc0E1ajkydjg5YjZXcXJIVjd3RUtWb1pDbTYtYTl4Vl8yR2pWVzVfZWNGemdlS0R5VXl6ZVotS2lfcUhoQ1BWdVU40gHwAUFVX3lxTE1lb05reUdqYm1NRnI2dmJwYlg4RXJsbHNPanRrVVlBLS0zQkM1T0RQUnljaUdFS3hsenZoYmJuVFY1WnE5VDVRTXVSeGZENlJOSG1YNTFUdU1fbU42MXJwMFp0aXc1S2ZsOFFmeXd4ZC0ycWNTNU15cG80bHMyak13S3pXUWxiTThaLXlaTTh1aUVnaTNFV3FnaGhXOWNSZU80SDZvenJZRTV2bmJjMTZqYkZkRFBzVjNuM29vY1ROVGFiTlJUTkFJVkJHRl9EbFdnN3piUTZCdmJnOVo3MDd0bjJyMmRKN190cFhrNXg2NA?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Семь UX/UI навыков, которые стоит освоить продуктовым дизайнерам в 2027 году",
-          "description": "Обзор ключевых компетенций на стыке генеративного интерфейса и привычного продуктового дизайна.",
-          "source": "medium.com",
-          "favicon_char": "M",
-          "favicon_color": "#000000",
-          "published_at": "2026-12-07",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGRkdEZtNTBhMDJiLW9LMkZ1dWM2ZnJudkgxQ0xRMHl3cFRobFFrTnNlR3RYZjJ0dE5GX2RFM3lQT2lpQzFZTmtjczk3STNKaGpzT2paaEh0cnFaMkF0YkxaLUQ2VU1WcHJ3TEhZMnlLUFNTOGNwc0ZNT0JZcFdHd1JyZEtfM29zMWxOU2h4SHg?oc=5"
-        },
-        {
-          "id": 4,
-          "headline": "UX Roundup Якоба Нильсена: история GUI и скрытое AI-убеждение",
-          "description": "Новый дайджест от эксперта по юзабилити анализирует этику ИИ в интерфейсах и эволюцию оконных систем.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6700",
-          "published_at": "2026-12-07",
-          "read_min": 6,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwMERCZC1WWnNCbjRpaU9ZQWNfb1FYVVRSQ1NQd0hfQWN6S1g0OUhRckFyWVJ2bnBiTFRoQUQ4a0owd09teDdsM3RhYzhNeGQ4YUNoRkNDdjdDSzdscmtvQnZ1aGRuVnNCNGc?oc=5"
         }
       ]
     },
@@ -73,28 +61,40 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 5,
-          "headline": "Canva анонсировала ИИ-агента Cora с сокращенными на 90% затратами",
-          "description": "Эффективный агент для генерации макетов и рутинных задач автоматизации внутри графического редактора.",
+          "id": 4,
+          "headline": "Claude добавил профили с именами и раздел Explore для артефактов",
+          "description": "Улучшение шеринга и совместной работы с контентом прямо в интерфейсе ассистента. Удобно для дизайн-команд.",
           "source": "pasqualepillitteri.it",
           "favicon_char": "P",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-09",
+          "published_at": "2026-12-10",
           "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTByY0hwR21Yb1dBbVJDTXgycVRNMDc5UGx1a0FBLVI3WDBHMVQ5dmVpcGpaR3BhRlJMaGJOczdSMk5fTUhWZXBVbXhneEw0ZUVGTVB6N2FfVWRWa2pLeGRySkpLN1R0WC1LMkRIZXVIaXZYRzhOZm9JLTBrVDg1QV9iUEV4TU5fUU00MTJEOGlPeG8?oc=5"
+        },
+        {
+          "id": 5,
+          "headline": "Canva представила AI-агента Cora с более низкой стоимостью работы",
+          "description": "Новый подход к автоматизации рутинных задач генерации контента. Снижение издержек на работу с ИИ-генерацией.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#00C4CC",
+          "published_at": "2026-12-09",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3p6RnFaS2traE5nbXFJU0c1UGJrMEpfMktjelB0U0UwM0dUa2xnRFFlY0NmZVJFMi1jWnVLVzYxZF9UQThQTmFiN2NDeGgybkJ6OGpRWkdodHNHNS1aOXptOEN0aWxuNW1WVVAzR1BKcE9iNU5aeWNnemNja1YwdGhSR1kta1VnY3JmUlZnSXVJN003Qnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczk0enFRcFp1WHhURWRxTkYydDdFUFBWVlZYbmtZbFVnVnVsbFQ0cTdQeVA3bmhhMTlhMko2LVN3SjUyak9zcHF4ZzFwWmhtc2w0d0FOcFhlcFZPc3lyZ3kwOEcteW93TF9sLTI5TnNBcjlkX2NVNl9EUlRzaEVZYVNfRXFnVkJBU3Ezb196dF9sS203?oc=5"
         },
         {
           "id": 6,
-          "headline": "Ideogram 4.6 Dev: генерация изображений с открытыми весами для локальных GPU",
-          "description": "Новая модель помещается на видеокарту с 24 ГБ памяти, упрощая локальное прототипирование для дизайнеров.",
+          "headline": "Вышел Ideogram 4.6 Dev с открытыми весами для локального запуска",
+          "description": "Генерация изображений стала доступнее для локальных машин дизайнеров. Позволяет быстрее прототипировать концепты визуала.",
           "source": "pasqualepillitteri.it",
           "favicon_char": "P",
           "favicon_color": "#6750A4",
           "published_at": "2026-12-10",
           "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZVVGWEN4VnVQYUV2RkFKYUVQRFVZWTlTWk44NTM3bU1hdjRubng0cFNyUVVJMC1KaV9LOWRTelpyZ1VDcXg1S2lhY0RqWFFtVW5QU3BBcXZSbGh1VVQyWk95THB5QmVWYm9fdTRDMnpvYU5RdWc5eEVoOGVvMEJWSEs0WXZVM2pzOTc1M19aM2E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDk5N2pFYWxZNDVZQWZEWW9xNHpGcnZsRkpyRFVSMDNIMlZjSllJYzI0amhqOVQ2MmU3LUdPWHBUNmNPcXFKVFhHdlZsaUNmZTVxOXFNdkUxOWlMOVJERkJCelpheXExMjFkMElxb3NYSHdvVF9sZDd1c1J0X1otd2VvMHd0eGxGUWVCVURB?oc=5"
         }
       ]
     },
@@ -106,14 +106,14 @@
       "items": [
         {
           "id": 7,
-          "headline": "В Европе запустили цифровую платформу матчинга талантов и бизнеса",
-          "description": "Новый сервис автоматизирует подбор специалистов под проектные задачи с помощью алгоритмов фильтрации.",
+          "headline": "В Европе запустили цифровую платформу для онбординга талантов",
+          "description": "Новый кейс двустороннего маркетплейса для связки специалистов, бизнеса и университетов. Интересный опыт матчмейкинга.",
           "source": "airlinergs.com",
           "favicon_char": "A",
-          "favicon_color": "#0277BD",
+          "favicon_color": "#1A73E8",
           "published_at": "2026-12-10",
           "read_min": 4,
-          "is_ui_update": true,
+          "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYzBUR1NVZlo3S0luTVF3eWV0YmFhblNHNmJ3MHdOYWdBelE5Skgyd1dQcVhPZkMyczR5MkQ3eFFGd21ueC1OcU5pbVAzR1plRDNNN2J0M3FULVJFOUtUTmptTlA4UTlncmM0WkcyeV91Vi1ua0tFaXRmX0F0eXByYUhsclA0UlA3bnhBZ0FlRk0ydGVqWkxyWXdLR3A5cXRKd2NlT0hCcXgtYzI3RmRCTmRtejNqRGZ3WkZIakF1eXpPVjFETGpFWkd0dFhYZw?oc=5"
         }
       ]
