@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:01:03",
+  "updated_at": "2026-12-13T05:01:02",
   "next_issue_at": "2026-12-14T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,39 +11,39 @@
       "items": [
         {
           "id": 1,
-          "headline": "Типографика Atkinson Hyperlegible теперь доступна на Kindle",
-          "description": "Повышение доступности интерфейсов для слабовидящих пользователей на устройствах для чтения. Важный пример инклюзивного дизайна.",
-          "source": "lbbonline.com",
-          "favicon_char": "L",
-          "favicon_color": "#FF5722",
-          "published_at": "2026-12-08",
-          "read_min": 3,
+          "headline": "Советы и примеры дизайна страниц чекаута в e-commerce на 2027 год",
+          "description": "Разбор актуальных паттернов оптимизации оформления заказа. Помогает снизить брошенные корзины и улучшить UX.",
+          "source": "shopify.com",
+          "favicon_char": "S",
+          "favicon_color": "#96BF48",
+          "published_at": "2026-12-09",
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjhwam5NMmZETUdrbGhuRGlJVGQ4VmIxTy1hSXc4c2h3a1dyZXBDNlRWM2NrTU1XZ3lyMnpqRlQwMHl1UGhod3hNbDR1Qk1YdXpaSDJyQnZ0ak5jNWFsbTgzckpHWUotZ0dRT3AxTXo4ckVIU0RPYWIxcTVmWjdpam5KM1QwNllKMEt1WkRiVWs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPTXQ5YU9fYWZDUzlNeGZ1bGVsVWFjbUtoZkxFSFNxYnBsTTVUZXVIVEU2QklCV2VYMzNkT2tNS3B1VUEyNmRYdWo2SjdoRy1EcGc?oc=5"
         },
         {
           "id": 2,
-          "headline": "Тренды дизайна чекаутов в электронной коммерции на 2027 год",
-          "description": "Новые подходы к снижению когнитивной нагрузки и упрощению шагов оплаты. Полезные паттерны для проектирования воронок.",
-          "source": "shopify.com",
-          "favicon_char": "S",
-          "favicon_color": "#7AB55C",
-          "published_at": "2026-12-09",
-          "read_min": 5,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aSkJPamY1alBTS2w2bFVXR1Y0S3AtTGNzQ1lPQ29ZUVpTT1UxcnYxYklOSFdEQUhjbVJYWHU5NWVraEl6eVg4YnNqMDV0c1Fjc1NPMDlkUWFBSU1GXzlkdUJWbWFaMGVYTEpiVA?oc=5"
+          "headline": "Как дизайн-лаборатория d-mix lab переосмысливает цифровые интерфейсы",
+          "description": "Инсайты из практики дизайн-лаборатории: новые подходы к проектированию сложных систем и физических взаимодействий.",
+          "source": "designwanted.com",
+          "favicon_char": "D",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-11",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XaktVUlBEODl5azV2Z1U3RGVOXzZFRjN5dzBWTEE3ZFo3a0RGRXhZTTBUZDNyOE5xTm5ldjdyQjBFWWYzdUhXcTZSQThfTXdVVEkxVTk3YWZXdlN2UzJnQTBFN0tZRFJHY0JpNlA2eEluUW8?oc=5"
         },
         {
           "id": 3,
-          "headline": "Typeform запустил юзабилити-тестирование на базе AI",
-          "description": "Инструмент автоматически выявляет скрытые барьеры и точки трения в продукте. Помогает быстрее обрабатывать качественные исследования.",
-          "source": "manilatimes.net",
-          "favicon_char": "M",
-          "favicon_color": "#263238",
-          "published_at": "2026-12-08",
+          "headline": "Концептуальный интерфейс датчиков подводной лодки",
+          "description": "Опыт проведения экспертных воркшопов по проектированию интерфейсов для экстремальных и критических условий.",
+          "source": "bioengineer.org",
+          "favicon_char": "B",
+          "favicon_color": "#00539F",
+          "published_at": "2026-12-11",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSTFkT0xuQUxlR20xb1AxVngxU0FzbGVoU0JhaW9vZkl3cHBtZTN5LTh3dGxkNWIzejVkNzRhMjJTUXNOdFU2Y1U4c2V5REFuaThEQkdiV0NDNllwc2xZbUF4UTRnb1JEa3ZTX0wzQXgxcVhfbm9NNVNxYnZqS1hES0k0Tk94NWtFeThuQVZ3ZHZpZWxSckNsaTlUa2RTVmRURk1oRm9Zem9Fc0E1ajkydjg5YjZXcXJIVjd3RUtWb1pDbTYtYTl4Vl8yR2pWVzVfZWNGemdlS0R5VXl6ZVotS2lfcUhoQ1BWdVU40gHwAUFVX3lxTE1lb05reUdqYm1NRnI2dmJwYlg4RXJsbHNPanRrVVlBLS0zQkM1T0RQUnljaUdFS3hsenZoYmJuVFY1WnE5VDVRTXVSeGZENlJOSG1YNTFUdU1fbU42MXJwMFp0aXc1S2ZsOFFmeXd4ZC0ycWNTNU15cG80bHMyak13S3pXUWxiTThaLXlaTTh1aUVnaTNFV3FnaGhXOWNSZU80SDZvenJZRTV2bmJjMTZqYkZkRFBzVjNuM29vY1ROVGFiTlJUTkFJVkJHRl9EbFdnN3piUTZCdmJnOVo3MDd0bjJyMmRKN190cFhrNXg2NA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzZpRUY1b1E0TkpTZGhXQmZMbmZZajhmY3l6ZFN2b2RvUWRiUTdTZ0NwOE9VMGFSV2dITzVCaUJlWmZUd05Mdlk2QmpGV0ljWERsMVZSZzNrcWNwRzYtMDEwc3AwWkpHWWpCSnFtQXNLNFN5Qk42VXh1eVA3RzB1VThEWmx0RnUxSGJTZHRud3ZUMkFWY09qWnJaM2w0VUItSEM1ZEllVQ?oc=5"
         }
       ]
     },
@@ -52,71 +52,58 @@
       "title": "Конкуренты",
       "chip_label": "Конкуренты",
       "subtitle": "что меняют конкуренты",
-      "items": []
+      "items": [
+        {
+          "id": 4,
+          "headline": "Яндекс объединил B2B ИИ-сервисы в единое направление AI2B",
+          "description": "Компания структурировала линейку корпоративных продуктов для бизнеса под новым брендом.",
+          "source": "servernews.ru",
+          "favicon_char": "S",
+          "favicon_color": "#FC3F1D",
+          "published_at": "2026-12-09",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8xV2VMcHZoc20yWFB4NDlvS01pM0lIcENsQXJtcGdqd29KOVhZYVJnTnJiWXcyVnp6SERQNi1VUkFvbUE?oc=5"
+        },
+        {
+          "id": 5,
+          "headline": "Алиса AI научилась самостоятельно звонить людям и компаниям",
+          "description": "Яндекс тестирует новую функцию голосового помощника, способного совершать звонки по поручению пользователя.",
+          "source": "3dnews.ru",
+          "favicon_char": "3",
+          "favicon_color": "#0099FF",
+          "published_at": "2026-12-11",
+          "read_min": 4,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWtkMUh4M0xUV1p5RGhmcnBlZjRhem9ZNnlsX3dNY2I3XzBTSnpXTEROU3NKeVY4b0Q2VUcwckpPU0dfX1JSRnlyOFNGZjY2XzIzMkpyYkVmQ2hOTmhGanZFQlZpeDFDZjhOX1dDaWJxOFVXRHZnaC0zU0RxRnplaGU1aFRJNHo0aWRHU3RfMFpleEx1UlJEOTZwcmJqMXNJRWdRcVBXQTI2c1piSmlkQWdMU29rZkVvaXh4SXFXeFJGQkJ1UU1lRmNoUnN1UTVScF9yRWtYc9IB3AFBVV95cUxQNmNJa3ZMNmV2UFdVSjlac2haV3RiTEVjTXk0YlFhUWtBTk8yQkFUNFdDaGVfdGZtcjFzdjdXOHllM1VOeFBBcXhlVHVSaVZtVzMxaHpfX1JxM2czMjZ2YWphbDg1TXdHV05mTkk1RnlZYUpMTzliSGg2T1dlN1dJRmVlVmRRVHR2T2t4d3V1UWRVa2x5ZHZPM19FMlN0aG9jSFFlWU5yZG8tcDZkSi15NzI3RnBOYXg5UkNUNEJmdEQxRVExWUMxWW42dmRtRS15aXh0NFdnZHhURmIz?oc=5"
+        },
+        {
+          "id": 6,
+          "headline": "Яндекс добавил ИИ-ассистента в приложение Переводчика",
+          "description": "Интерфейс сервиса пополнился встроенными возможностями нейросетей для помощи пользователям.",
+          "source": "startpack.ru",
+          "favicon_char": "S",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-10",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VdlNPaVFtLUNpbTEzazRtVDJ1ZUh5dHdTWkVxQ1JPNGZZUEkyZDdsTHlQNFQxYkItLWV4eGFweGMzbUQxUHJ0cXpVZnQ2Q3BHYl9pRElSbHdHYTVtTzNlZFh6N3Iyc3c3QlE?oc=5"
+        }
+      ]
     },
     {
       "id": "ai",
       "title": "AI для дизайнера",
       "chip_label": "AI-инструменты",
       "subtitle": "инструменты, релизы, бета",
-      "items": [
-        {
-          "id": 4,
-          "headline": "Claude добавил профили с именами и раздел Explore для артефактов",
-          "description": "Улучшение шеринга и совместной работы с контентом прямо в интерфейсе ассистента. Удобно для дизайн-команд.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-10",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTByY0hwR21Yb1dBbVJDTXgycVRNMDc5UGx1a0FBLVI3WDBHMVQ5dmVpcGpaR3BhRlJMaGJOczdSMk5fTUhWZXBVbXhneEw0ZUVGTVB6N2FfVWRWa2pLeGRySkpLN1R0WC1LMkRIZXVIaXZYRzhOZm9JLTBrVDg1QV9iUEV4TU5fUU00MTJEOGlPeG8?oc=5"
-        },
-        {
-          "id": 5,
-          "headline": "Canva представила AI-агента Cora с более низкой стоимостью работы",
-          "description": "Новый подход к автоматизации рутинных задач генерации контента. Снижение издержек на работу с ИИ-генерацией.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#00C4CC",
-          "published_at": "2026-12-09",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczk0enFRcFp1WHhURWRxTkYydDdFUFBWVlZYbmtZbFVnVnVsbFQ0cTdQeVA3bmhhMTlhMko2LVN3SjUyak9zcHF4ZzFwWmhtc2w0d0FOcFhlcFZPc3lyZ3kwOEcteW93TF9sLTI5TnNBcjlkX2NVNl9EUlRzaEVZYVNfRXFnVkJBU3Ezb196dF9sS203?oc=5"
-        },
-        {
-          "id": 6,
-          "headline": "Вышел Ideogram 4.6 Dev с открытыми весами для локального запуска",
-          "description": "Генерация изображений стала доступнее для локальных машин дизайнеров. Позволяет быстрее прототипировать концепты визуала.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-10",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDk5N2pFYWxZNDVZQWZEWW9xNHpGcnZsRkpyRFVSMDNIMlZjSllJYzI0amhqOVQ2MmU3LUdPWHBUNmNPcXFKVFhHdlZsaUNmZTVxOXFNdkUxOWlMOVJERkJCelpheXExMjFkMElxb3NYSHdvVF9sZDd1c1J0X1otd2VvMHd0eGxGUWVCVURB?oc=5"
-        }
-      ]
+      "items": []
     },
     {
       "id": "mp",
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 7,
-          "headline": "В Европе запустили цифровую платформу для онбординга талантов",
-          "description": "Новый кейс двустороннего маркетплейса для связки специалистов, бизнеса и университетов. Интересный опыт матчмейкинга.",
-          "source": "airlinergs.com",
-          "favicon_char": "A",
-          "favicon_color": "#1A73E8",
-          "published_at": "2026-12-10",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYzBUR1NVZlo3S0luTVF3eWV0YmFhblNHNmJ3MHdOYWdBelE5Skgyd1dQcVhPZkMyczR5MkQ3eFFGd21ueC1OcU5pbVAzR1plRDNNN2J0M3FULVJFOUtUTmptTlA4UTlncmM0WkcyeV91Vi1ua0tFaXRmX0F0eXByYUhsclA0UlA3bnhBZ0FlRk0ydGVqWkxyWXdLR3A5cXRKd2NlT0hCcXgtYzI3RmRCTmRtejNqRGZ3WkZIakF1eXpPVjFETGpFWkd0dFhYZw?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
