@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T05:01:02",
-  "next_issue_at": "2026-12-14T10:00:00",
+  "updated_at": "2026-12-14T05:01:12",
+  "next_issue_at": "2026-12-17T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
     {
@@ -11,39 +11,27 @@
       "items": [
         {
           "id": 1,
-          "headline": "Советы и примеры дизайна страниц чекаута в e-commerce на 2027 год",
-          "description": "Разбор актуальных паттернов оптимизации оформления заказа. Помогает снизить брошенные корзины и улучшить UX.",
-          "source": "shopify.com",
-          "favicon_char": "S",
-          "favicon_color": "#96BF48",
-          "published_at": "2026-12-09",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPTXQ5YU9fYWZDUzlNeGZ1bGVsVWFjbUtoZkxFSFNxYnBsTTVUZXVIVEU2QklCV2VYMzNkT2tNS3B1VUEyNmRYdWo2SjdoRy1EcGc?oc=5"
+          "headline": "Год в поиске Google 2026: фокус на AI-режим",
+          "description": "Google перенаправляет пользователей трендовых запросов в AI-мод. Важно учитывать интеграцию генеративных интерфейсов в поисковые сценарии.",
+          "source": "news.designrush.com",
+          "favicon_char": "N",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-10",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT3llMXZNeWZhQndOWWtReDd3RktzR18xRmxyeVVmdnk4TXY1eHF5QW9vdU1sVEU5aHpCWGhRS0o3eUx2VHNLU1VpMUQ0RHlhSHdpU0RUSnBzZWNtSjJVemZQUEJ3dVpPWXRJdGNoMkx0OHNhV1BiQThfUU8yR1U?oc=5"
         },
         {
           "id": 2,
-          "headline": "Как дизайн-лаборатория d-mix lab переосмысливает цифровые интерфейсы",
-          "description": "Инсайты из практики дизайн-лаборатории: новые подходы к проектированию сложных систем и физических взаимодействий.",
-          "source": "designwanted.com",
-          "favicon_char": "D",
+          "headline": "Claude добавляет профили и вкладку Explore для артефактов",
+          "description": "Интерфейс сервиса пополнился именами пользователей и хабом для готовых артефактов. Полезный референс для организации интерактивного контента.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-11",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XaktVUlBEODl5azV2Z1U3RGVOXzZFRjN5dzBWTEE3ZFo3a0RGRXhZTTBUZDNyOE5xTm5ldjdyQjBFWWYzdUhXcTZSQThfTXdVVEkxVTk3YWZXdlN2UzJnQTBFN0tZRFJHY0JpNlA2eEluUW8?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Концептуальный интерфейс датчиков подводной лодки",
-          "description": "Опыт проведения экспертных воркшопов по проектированию интерфейсов для экстремальных и критических условий.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#00539F",
-          "published_at": "2026-12-11",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzZpRUY1b1E0TkpTZGhXQmZMbmZZajhmY3l6ZFN2b2RvUWRiUTdTZ0NwOE9VMGFSV2dITzVCaUJlWmZUd05Mdlk2QmpGV0ljWERsMVZSZzNrcWNwRzYtMDEwc3AwWkpHWWpCSnFtQXNLNFN5Qk42VXh1eVA3RzB1VThEWmx0RnUxSGJTZHRud3ZUMkFWY09qWnJaM2w0VUItSEM1ZEllVQ?oc=5"
+          "published_at": "2026-12-10",
+          "read_min": 2,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXpsVkRTc0RLTTRsX1RIa0ZrVHBobkVROGFnVW1tM21Sc2Q3RldILUxaeGt1MVkybXBkOTlHRUVrMHdPbERmMGdfZUkwZlJwcERidTFETENIc1hxOVlDaWc3VEhmQ0FuZlFoZ1ZqQzI4MzdtYm0wSENEcjEzYnptN19IUXFIYVV1UVJ5TjZR?oc=5"
         }
       ]
     },
@@ -52,51 +40,39 @@
       "title": "Конкуренты",
       "chip_label": "Конкуренты",
       "subtitle": "что меняют конкуренты",
-      "items": [
-        {
-          "id": 4,
-          "headline": "Яндекс объединил B2B ИИ-сервисы в единое направление AI2B",
-          "description": "Компания структурировала линейку корпоративных продуктов для бизнеса под новым брендом.",
-          "source": "servernews.ru",
-          "favicon_char": "S",
-          "favicon_color": "#FC3F1D",
-          "published_at": "2026-12-09",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8xV2VMcHZoc20yWFB4NDlvS01pM0lIcENsQXJtcGdqd29KOVhZYVJnTnJiWXcyVnp6SERQNi1VUkFvbUE?oc=5"
-        },
-        {
-          "id": 5,
-          "headline": "Алиса AI научилась самостоятельно звонить людям и компаниям",
-          "description": "Яндекс тестирует новую функцию голосового помощника, способного совершать звонки по поручению пользователя.",
-          "source": "3dnews.ru",
-          "favicon_char": "3",
-          "favicon_color": "#0099FF",
-          "published_at": "2026-12-11",
-          "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWtkMUh4M0xUV1p5RGhmcnBlZjRhem9ZNnlsX3dNY2I3XzBTSnpXTEROU3NKeVY4b0Q2VUcwckpPU0dfX1JSRnlyOFNGZjY2XzIzMkpyYkVmQ2hOTmhGanZFQlZpeDFDZjhOX1dDaWJxOFVXRHZnaC0zU0RxRnplaGU1aFRJNHo0aWRHU3RfMFpleEx1UlJEOTZwcmJqMXNJRWdRcVBXQTI2c1piSmlkQWdMU29rZkVvaXh4SXFXeFJGQkJ1UU1lRmNoUnN1UTVScF9yRWtYc9IB3AFBVV95cUxQNmNJa3ZMNmV2UFdVSjlac2haV3RiTEVjTXk0YlFhUWtBTk8yQkFUNFdDaGVfdGZtcjFzdjdXOHllM1VOeFBBcXhlVHVSaVZtVzMxaHpfX1JxM2czMjZ2YWphbDg1TXdHV05mTkk1RnlZYUpMTzliSGg2T1dlN1dJRmVlVmRRVHR2T2t4d3V1UWRVa2x5ZHZPM19FMlN0aG9jSFFlWU5yZG8tcDZkSi15NzI3RnBOYXg5UkNUNEJmdEQxRVExWUMxWW42dmRtRS15aXh0NFdnZHhURmIz?oc=5"
-        },
-        {
-          "id": 6,
-          "headline": "Яндекс добавил ИИ-ассистента в приложение Переводчика",
-          "description": "Интерфейс сервиса пополнился встроенными возможностями нейросетей для помощи пользователям.",
-          "source": "startpack.ru",
-          "favicon_char": "S",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-10",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VdlNPaVFtLUNpbTEzazRtVDJ1ZUh5dHdTWkVxQ1JPNGZZUEkyZDdsTHlQNFQxYkItLWV4eGFweGMzbUQxUHJ0cXpVZnQ2Q3BHYl9pRElSbHdHYTVtTzNlZFh6N3Iyc3c3QlE?oc=5"
-        }
-      ]
+      "items": []
     },
     {
       "id": "ai",
       "title": "AI для дизайнера",
       "chip_label": "AI-инструменты",
       "subtitle": "инструменты, релизы, бета",
-      "items": []
+      "items": [
+        {
+          "id": 3,
+          "headline": "UX/UI-дизайн в эпоху искусственного интеллекта",
+          "description": "Обзор практики применения ИИ в продуктовых командах. Помогает понять трансформацию роли дизайнера при создании интерфейсов.",
+          "source": "techmahindra.com",
+          "favicon_char": "T",
+          "favicon_color": "#002D62",
+          "published_at": "2026-12-10",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVotY1RGWkZhcWN4UU1yMlRCR0lMcU15YUhGOXlRdlo4RlZzazZuazBTVlktSUhvV2hUa2owVnN1SFJhTHdLc0ZiVVRMQUFpYXhTeUlYTnBCSTJZUWZPbVNLTklmcGFNSTE4eW1ta1QzTkYtRi03cXpvX2UyYlZ5MC1POTJabS1kdzl4clgyTzdzRkhiUm81cDl6dUdmeWpxS0VKWQ?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "От «нулевого» прототипа к практическому AI-инструменту",
+          "description": "Кейс создания ИИ-помощника для работы с документами. Демонстрирует подход к проектированию кастомных утилит для сложных процессов.",
+          "source": "shionogi.com",
+          "favicon_char": "S",
+          "favicon_color": "#DA291C",
+          "published_at": "2026-12-11",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmLUtYY1lHU29FbWQ0ZGYyc25uak04cEZTdHFkM0ttc0dkdlloM2M0S0ZjdGYyZW9QX28tNkozOTR4SWlKdTA0eXFIenIyb3dsMVlvcFJaVkIyTlJIUE5JU2VITl90cm8?oc=5"
+        }
+      ]
     },
     {
       "id": "mp",
