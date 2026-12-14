@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T05:01:12",
+  "updated_at": "2026-12-14T21:59:58",
   "next_issue_at": "2026-12-17T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,27 +11,27 @@
       "items": [
         {
           "id": 1,
-          "headline": "Год в поиске Google 2026: фокус на AI-режим",
-          "description": "Google перенаправляет пользователей трендовых запросов в AI-мод. Важно учитывать интеграцию генеративных интерфейсов в поисковые сценарии.",
-          "source": "news.designrush.com",
-          "favicon_char": "N",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-10",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfT3llMXZNeWZhQndOWWtReDd3RktzR18xRmxyeVVmdnk4TXY1eHF5QW9vdU1sVEU5aHpCWGhRS0o3eUx2VHNLU1VpMUQ0RHlhSHdpU0RUSnBzZWNtSjJVemZQUEJ3dVpPWXRJdGNoMkx0OHNhV1BiQThfUU8yR1U?oc=5"
+          "headline": "Якоб Нильсен выпустил новый UX-дайджест с разбором AI-эвристик",
+          "description": "Эксперт поделился свежими наблюдениями об интерфейсах с искусственным интеллектом и поведением пользователей.",
+          "source": "jakobnielsenphd.substack.com",
+          "favicon_char": "J",
+          "favicon_color": "#FF6700",
+          "published_at": "2026-12-14",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTmF1dGhId0JCMDdJMjZoMF9XUjhyRDd4TVNrel90OXRCMGNTVk1rbTlxazN4RktHY083MmtOUVB5OGFiclczaE9YQUhTdGdqSGkyUzF6N3hJd25iWmhtenNhSkhmLWFFVmc?oc=5"
         },
         {
           "id": 2,
-          "headline": "Claude добавляет профили и вкладку Explore для артефактов",
-          "description": "Интерфейс сервиса пополнился именами пользователей и хабом для готовых артефактов. Полезный референс для организации интерактивного контента.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-10",
-          "read_min": 2,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXpsVkRTc0RLTTRsX1RIa0ZrVHBobkVROGFnVW1tM21Sc2Q3RldILUxaeGt1MVkybXBkOTlHRUVrMHdPbERmMGdfZUkwZlJwcERidTFETENIc1hxOVlDaWc3VEhmQ0FuZlFoZ1ZqQzI4MzdtYm0wSENEcjEzYnptN19IUXFIYVV1UVJ5TjZR?oc=5"
+          "headline": "Курсера рассказала, какие навыки важны для карьеры UX-дизайнера",
+          "description": "Обзор актуальных требований рынка к портфолио и базовой подготовке специалистов.",
+          "source": "coursera.org",
+          "favicon_char": "C",
+          "favicon_color": "#0056D2",
+          "published_at": "2026-12-12",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0V3bGVjV3pIZEFqenJkMVN6TnRPcXNNWFBwQVVrb0xTT0VGNkFWRlNuVjc4czRVTDE2RExzcFhCVWdiN2V4NGRsdlRtdVFQb01McVhSWm5Mcjd2c092cEJ0cy1kbllqUHFxV3pmOHZpYWJmWUFsS1ZERjFkeXdXSFR2SlNzZw?oc=5"
         }
       ]
     },
@@ -40,7 +40,32 @@
       "title": "Конкуренты",
       "chip_label": "Конкуренты",
       "subtitle": "что меняют конкуренты",
-      "items": []
+      "items": [
+        {
+          "id": 3,
+          "headline": "Яндекс Переводчик обновился: ИИ объясняет контекст и фразы",
+          "description": "Сервис получил языковые модели нового поколения для более точного перевода и интерактивных подсказок.",
+          "source": "iphones.ru",
+          "favicon_char": "I",
+          "favicon_color": "#222222",
+          "published_at": "2026-12-11",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkd0d3IzSmhpNEU1eWktSXdYTXhtajhWMmtDTkZvVFhIMzN6MjU5UXNrRnBGYXlmY05YbFZzazVudzk5NENHRnBJVG1ncmtodEtVZHprcXFFZjU1Zk5sOVo3X3FydWk0d0ExZDR3WXN5QUN2dXA5cTN4ZlM4SlJqbDJLOXY1QmNxZmdpUzdHR2NDMXliQTRyQi1FeWVvSmhrZmZhS2xqbVNrTUdicmhhM1BTcFU2TU5EVWtlTWRyRVVwaGdUUFE?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "Авито Работа обновила раздел Откликов",
+          "description": "Интерфейс стал эффективнее: приглашения на собеседования теперь приходят соискателям в 1,5 раза чаще.",
+          "source": "volga.news",
+          "favicon_char": "V",
+          "favicon_color": "#00AAFF",
+          "published_at": "2026-12-11",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XT0FCSDUtM05VOHRqWHkyRFhmMHhPRUYteU0xLXA4ekxhTW42SzFsWUFXRV9QSDY1OVFhQjJLaDNPYkxKWEkxbjZ4T0xzZEE?oc=5"
+        }
+      ]
     },
     {
       "id": "ai",
@@ -49,28 +74,28 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 3,
-          "headline": "UX/UI-дизайн в эпоху искусственного интеллекта",
-          "description": "Обзор практики применения ИИ в продуктовых командах. Помогает понять трансформацию роли дизайнера при создании интерфейсов.",
-          "source": "techmahindra.com",
-          "favicon_char": "T",
-          "favicon_color": "#002D62",
-          "published_at": "2026-12-10",
+          "id": 5,
+          "headline": "OpenAI выпустила GPT-6.3 Astra с поддержкой аудио и видео",
+          "description": "Мультимодальная модель доступна по прежней цене API, открывая новые возможности для интерактивных прототипов.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-11",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVotY1RGWkZhcWN4UU1yMlRCR0lMcU15YUhGOXlRdlo4RlZzazZuazBTVlktSUhvV2hUa2owVnN1SFJhTHdLc0ZiVVRMQUFpYXhTeUlYTnBCSTJZUWZPbVNLTklmcGFNSTE4eW1ta1QzTkYtRi03cXpvX2UyYlZ5MC1POTJabS1kdzl4clgyTzdzRkhiUm81cDl6dUdmeWpxS0VKWQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2FXbjlSZGFzMnliNW9fa3lob3dUU2djcjg4dDRxY2ZtVkZLaGhwRFJpdHRIcTBtay1HdWltdi1fY1c5MDdVRW41RzN4elZJYmlQdVdjRndFQ05qeGJfUHcwT0ZabWdsUjdqWklFOUNMSG9Fa21GYVFqanh0VUY5QlVhU3BkYTlHbkJzeWFRNi1yaUhURUE?oc=5"
         },
         {
-          "id": 4,
-          "headline": "От «нулевого» прототипа к практическому AI-инструменту",
-          "description": "Кейс создания ИИ-помощника для работы с документами. Демонстрирует подход к проектированию кастомных утилит для сложных процессов.",
-          "source": "shionogi.com",
-          "favicon_char": "S",
-          "favicon_color": "#DA291C",
-          "published_at": "2026-12-11",
-          "read_min": 5,
+          "id": 6,
+          "headline": "Cloudflare представила открытую модель Clef 2 на базе Qwen4",
+          "description": "Инструмент предназначен для построения автономных решений и оптимизации рабочих процессов на Workers AI.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-12",
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmLUtYY1lHU29FbWQ0ZGYyc25uak04cEZTdHFkM0ttc0dkdlloM2M0S0ZjdGYyZW9QX28tNkozOTR4SWlKdTA0eXFIenIyb3dsMVlvcFJaVkIyTlJIUE5JU2VITl90cm8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3N5YjdaT3NQbW5TcVpfOTVDYUtlRDdLS3U0RlhORU5wUU04cjFHWnRRNnRuMzI2LUF4NlRkRjVWWGJ0NkR4Q3BUY2FXUS12QV8wandRV1U3dWFEN0VsRllaX2ZCV09WTVhZdVJxTTNUbEdrdWlqQWdUTGlkRldmWndYWm9xSW5sN2tPUnJaODRFcEJpM21UZ1dPTGoySkRs?oc=5"
         }
       ]
     },
