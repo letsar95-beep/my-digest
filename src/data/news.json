@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:02:48",
+  "updated_at": "2026-12-16T05:01:12",
   "next_issue_at": "2026-12-17T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,8 +11,8 @@
       "items": [
         {
           "id": 1,
-          "headline": "Якоб Нильсен выпустил новый UX-дайджест про эвристики для AI",
-          "description": "Разбор новых принципов проектирования интерфейсов для систем искусственного интеллекта и оценка их зрелости.",
+          "headline": "Якоб Нильсен выпустил новый UX-дайджест",
+          "description": "Обзор свежих трендов: новые ИИ-эвристики, симуляция пользователей для практики и анализ ожиданий от ИИ.",
           "source": "jakobnielsenphd.substack.com",
           "favicon_char": "J",
           "favicon_color": "#FF6700",
@@ -23,15 +23,27 @@
         },
         {
           "id": 2,
-          "headline": "Обзор рынка софта для ин-апп подсказок и онбординга",
-          "description": "Анализ инструментов Whatfix, Pendo и Appcues. Полезно для проектирования онбординга на маркетплейсах.",
-          "source": "openpr.com",
-          "favicon_char": "O",
-          "favicon_color": "#002B49",
-          "published_at": "2026-12-14",
+          "headline": "Как UX-командам использовать ИИ и сохранять фокус на людях",
+          "description": "Практические советы о балансировании автоматизации на базе нейросетей и привычных качественных исследованиях.",
+          "source": "syncni.com",
+          "favicon_char": "S",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-15",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaHc5dGtJcHRiMHRaSldoS2w0eVktTWtDUGRxNVVIc3dQQnZCOXVvMGNyT2FZenQtRWRfckhYTlZnODY2Nnl3QjZTbmhfV3lEVXYxSzNCQ0lYdUw0UDlsNDB1RVFnUFYyZV9JYjVXUlZUSTZpcnRzQ09uME1lTGY3YXRBUDlLeTBVUm5fMkVoZS1vaEU4eUwxakl4aw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcThucU1yVFdEZ3A2SDlORnl5eFFCdFVWdlhSWFBKb1JJRnRHcGY3OW50TWdIR0l0c2F1RUJoZ2toektqWUpmcy1CVXVGMUV4NzF2cVBaODRrLXhkWDJVNFpKdVczaTJRLTc0LWIwNzRadHZJWW8xNjRIU0xrRTJTbDNrZ1d0RDY0V0taM1RkUQ?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Виджеты главного экрана Claude выходят в бета-версию",
+          "description": "Новый формат быстрых сценариев взаимодействия для мобильных интерфейсов. Полезно для изучения паттернов.",
+          "source": "remio.ai",
+          "favicon_char": "R",
+          "favicon_color": "#D32F2F",
+          "published_at": "2026-12-15",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2V1NLdmtmM3hPNHNLODV0UUtnalFTNF9Ld0FqQ01QTFhTZW40SHJ4d21YMDJUZVBiM3hTM3RUVWd4SHpKR19lcU5WR3pyZm12QWF0YjVCazlnNVpnX2Uza2NLZHpuMXh3TFZrbTk0TzlyZGRMR0thcUpBcw?oc=5"
         }
       ]
     },
@@ -42,28 +54,40 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 3,
-          "headline": "Авито Работа обновила раздел «Отклики»",
-          "description": "Интерфейсные доработки ускорили процесс приглашения на собеседования, увеличив конверсию в 1,5 раза.",
-          "source": "volga.news",
-          "favicon_char": "V",
-          "favicon_color": "#7F00FF",
-          "published_at": "2026-12-11",
+          "id": 4,
+          "headline": "Яндекс Почта добавила ИИ-редактор писем",
+          "description": "В мобильном приложении появилась функция создания и корректировки текстов с помощью искусственного интеллекта.",
+          "source": "cnews.ru",
+          "favicon_char": "C",
+          "favicon_color": "#FC3F1D",
+          "published_at": "2026-12-15",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XT0FCSDUtM05VOHRqWHkyRFhmMHhPRUYteU0xLXA4ekxhTW42SzFsWUFXRV9QSDY1OVFhQjJLaDNPYkxKWEkxbjZ4T0xzZEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMb0wwVTBwaFg3VVpOcXp3NGNkamVDaDRnQWhVeFowdGZreExDYW9CU3g1cEJZeTlrcjlkNEsyZmFhV0Fpc3YtR2padERXblB0emlTMWVLNmNYSmpyMVN5MXdzZmF2VndjRW1MWmJacjRqZ0hzRTRwV0ln?oc=5"
         },
         {
-          "id": 4,
-          "headline": "Яндекс Go запустил оплату проезда новым способом в Саратове",
-          "description": "Интеграция новых платежных сценариев в транспортном интерфейсе сервиса.",
-          "source": "reporter64.ru",
-          "favicon_char": "R",
-          "favicon_color": "#FFCC00",
-          "published_at": "2026-12-14",
-          "read_min": 2,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVURqVGsybEhWOUlTZVBpTXpBaEVUUDM3NnFoQ1FKallpbmk5TmVpVzJ6N1U0UTFObXp2SWU3a1p0X1JOal80ZGJxWk9pcWFEM0xrdi0temtFQjQtU1ZaMFBlTVBQbktMSUtsQ3lfN0Mwei00S2FiQ29sV1oxQTdkNWp0ZEV4WTdwczlOWWl6TDlvRGRxMVBzdzZxM09MZWdfWWJKRU9lWC1JcEo4ZDRvVNIBtgFBVV95cUxPdzdkdnJ1N2dVV2lfeE1UUXhma29aQjc2UkFDODlnS2xZdXRfQXU4b0pkeUNKNHR1Yk82cV9NWUhvemRpTnQ1UHZoUTlFZDEzTkQ0Qm0yTFNrT2RrdVJTR3I2WmkzTFJSQ1djYlVXWkUxeU5UdTlvZW1tQTk0WHM0U3NCbHJYUHVxQmhINlBlRFJDTU5jRHNobXVXbTJhT0FwMnJiVlZ2cGJlcm1kVkJRVmdBeE9WUQ?oc=5"
+          "id": 5,
+          "headline": "Авито Услуги подвели итоги премии «Знак мастерства»",
+          "description": "Платформа отметила лучших специалистов сферы услуг, повышая доверие пользователей к рейтингам.",
+          "source": "sakhalinmedia.ru",
+          "favicon_char": "S",
+          "favicon_color": "#7F22FF",
+          "published_at": "2026-12-15",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNk5uUjB5dlc3TXBjcERxa1Ffb1kzbVYta1V5a0ZWdXB3RmZTT2o0NjhSVkRNUnlxbGFUbnAxQTBfQmEySVZvRk45czdzSms?oc=5"
+        },
+        {
+          "id": 6,
+          "headline": "Авито обучит школьников безопасной выборке услуг",
+          "description": "Новая инициатива по безопасности и шерингу доступа к профилю для молодой аудитории маркетплейса.",
+          "source": "primamedia.ru",
+          "favicon_char": "P",
+          "favicon_color": "#7F22FF",
+          "published_at": "2026-12-16",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4TzJESWpBeU1hdkhpRU9oNERyNlJjOFB1VFJxUUR1WDdNMmk1eVVUUlV2d2NiNFZVWVpKazdJVGFybEk5OHNvLXowZw?oc=5"
         }
       ]
     },
@@ -74,28 +98,16 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 5,
-          "headline": "Figma интегрировала GPT-6.3 Astra в инструмент Make",
-          "description": "Обновление расширяет возможности генеративного прототипирования и автоматизации задач внутри редактора.",
-          "source": "cryptobriefing.com",
-          "favicon_char": "C",
-          "favicon_color": "#1E1E1E",
+          "id": 7,
+          "headline": "Midjourney V9 вышел с режимом Thinking и 4K-апскейлером",
+          "description": "Крупное обновление генеративного инструмента включает режим рассуждений и улучшенный предварительный просмотр.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-14",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fenp1Rzl1MzN6dEd0OEtxVkszMWNaU1lmeWxsZzd4aC02TGdkS3FPd3NQZ19BUnduZmdMY2ZRU00xYjZHNnhKdzQycWxOekV2WlhyUWVLQ1Ffc0pGbTlZbVd0azhvRGhV?oc=5"
-        },
-        {
-          "id": 6,
-          "headline": "Canva представила дизайн-ассистента Cora",
-          "description": "Сервис полностью переработал AI-архитектуру для ускорения создания макетов и оптимизации интерфейса.",
-          "source": "manilatimes.net",
-          "favicon_char": "M",
-          "favicon_color": "#00C4CC",
-          "published_at": "2026-12-11",
           "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQU9lQXlsMUtXQ1FfQ1FaOEZuQ3hqZVpVX1BhV3pxLXg3ckNLOUxGZktqQjFCWnU3VkZGS1NEcWJtM01MbUIyQUVhLXR4Z3lBZW92akxnVTN2ZFA0OHJVdWF3YWZyRjdDb2RwYm9XZHpNRXBvbXZlRHFyakJxTFhZUzB4RDVUYXBNQ29ON1RMSzFZcXo2T244ZklLSUpRNEx0cFppcW1Fc3BsdlpkQWRQbXo1cWZoRkxjcFdOcGZvei1WLWJTQlZfOTZLM09lVUxvMW5aVjc0VERzQnUxZ1k4SFdXdkVUYWRO0gHuAUFVX3lxTE1qQTBwMDdwMHdpa1lCSkYxZmlNVkRPUDdlOHdSM1Q5N2l4TnQ1QVF5QVVvVVFSYWw5SEdOY212WDFISEM4czRDYzFHUHBvVHBtdjVaVE4xNUltV09UQXNkUjNZUDJCTmE5N09BVHcySGtsYm83UkRwN2JVaWhOOWt1VDRzb2RmbUJMQzEwaDZZUF9OWEFPZkpWLWVyMWsxZFFTZElFNGMxZ0R1T1o1emZyYmJETjVkQ054Rlg4ck9pbFllLVJPYko5VGNMa2ZhVnJTN3ZxeUhjdUNnbDQ0MXAtOFhNb3JGQmNCd0xNSFE?oc=5"
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUY3YXEtNHNReTh5NEY2LTA5b2E4V3VmYlRXSnpNV3NmanY1RzQ5MTI2cmV3cm5JMTBBa0dZR1ZLNWtPTmFRa2IwTXdmc0lPam5RdHNScU1HcVRidGhaMHBqRURHN1Y1bk5oMGhHYnNBR0RlOVhBOFFlcFh4T1FTZzZORm9EQnByTzhuUDlnUnZDN201TlE?oc=5"
         }
       ]
     },
@@ -104,20 +116,7 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 7,
-          "headline": "Amazon начал испытания роботов для доставки",
-          "description": "Эксперименты с четвероногими роботами для последней мили меняют стандарты логистики и UX доставки.",
-          "source": "prospect.com.ru",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-14",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVmRmSU02bmdYWHVyeENtXzBJYUY3MVNEUzBlcjREaWlpYlNCX2RrYmlja1phQWEzajZ3VE9wT0xONjREWm4tZE1LRGVqZUdVLUJnaDE3cnNXR0FhTTd1R3ZOcVl1ajRBbUlsODFjM0V3OVkzZzRuS1JuSVhqV2NMVDk5Z0xoUFdnZEpsTUZrcC1DZXNtNDBNSWF4LUN6cVBhSlJ3Tk5BZzAzVW94bXdYeg?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
