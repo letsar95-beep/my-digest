@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T05:01:12",
-  "next_issue_at": "2026-12-17T10:00:00",
+  "updated_at": "2026-12-17T05:01:05",
+  "next_issue_at": "2026-12-21T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
     {
@@ -11,20 +11,8 @@
       "items": [
         {
           "id": 1,
-          "headline": "Якоб Нильсен выпустил новый UX-дайджест",
-          "description": "Обзор свежих трендов: новые ИИ-эвристики, симуляция пользователей для практики и анализ ожиданий от ИИ.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6700",
-          "published_at": "2026-12-14",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTmF1dGhId0JCMDdJMjZoMF9XUjhyRDd4TVNrel90OXRCMGNTVk1rbTlxazN4RktHY083MmtOUVB5OGFiclczaE9YQUhTdGdqSGkyUzF6N3hJd25iWmhtenNhSkhmLWFFVmc?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Как UX-командам использовать ИИ и сохранять фокус на людях",
-          "description": "Практические советы о балансировании автоматизации на базе нейросетей и привычных качественных исследованиях.",
+          "headline": "Как UX-команды используют ИИ, оставаясь в центре интересов пользователей",
+          "description": "Разбор баланса между автоматизацией процессов и сохранением человекоцентричного подхода в продуктовом дизайне.",
           "source": "syncni.com",
           "favicon_char": "S",
           "favicon_color": "#6750A4",
@@ -34,16 +22,28 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcThucU1yVFdEZ3A2SDlORnl5eFFCdFVWdlhSWFBKb1JJRnRHcGY3OW50TWdIR0l0c2F1RUJoZ2toektqWUpmcy1CVXVGMUV4NzF2cVBaODRrLXhkWDJVNFpKdVczaTJRLTc0LWIwNzRadHZJWW8xNjRIU0xrRTJTbDNrZ1d0RDY0V0taM1RkUQ?oc=5"
         },
         {
+          "id": 2,
+          "headline": "UX-дайджест Якоба Нильсена: новые эвристики для ИИ и анализ предпочтений",
+          "description": "Обзор свежих исследований интерфейсов для работы с искусственным интеллектом и оценка их влияния на пользовательский опыт.",
+          "source": "jakobnielsenphd.substack.com",
+          "favicon_char": "J",
+          "favicon_color": "#FF6700",
+          "published_at": "2026-12-14",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTmF1dGhId0JCMDdJMjZoMF9XUjhyRDd4TVNrel90OXRCMGNTVk1rbTlxazN4RktHY083MmtOUVB5OGFiclczaE9YQUhTdGdqSGkyUzF6N3hJd25iWmhtenNhSkhmLWFFVmc?oc=5"
+        },
+        {
           "id": 3,
-          "headline": "Виджеты главного экрана Claude выходят в бета-версию",
-          "description": "Новый формат быстрых сценариев взаимодействия для мобильных интерфейсов. Полезно для изучения паттернов.",
-          "source": "remio.ai",
-          "favicon_char": "R",
-          "favicon_color": "#D32F2F",
-          "published_at": "2026-12-15",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2V1NLdmtmM3hPNHNLODV0UUtnalFTNF9Ld0FqQ01QTFhTZW40SHJ4d21YMDJUZVBiM3hTM3RUVWd4SHpKR19lcU5WR3pyZm12QWF0YjVCazlnNVpnX2Uza2NLZHpuMXh3TFZrbTk0TzlyZGRMR0thcUpBcw?oc=5"
+          "headline": "Тестирование юзабилити веб-сайтов: создание интерфейсов для реальных людей",
+          "description": "Практическое руководство по проведению пользовательских тестов и проектированию понятной навигации.",
+          "source": "cmscritic.com",
+          "favicon_char": "C",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-16",
+          "read_min": 6,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVNhcjRjYXRSZmxJU2VJVTN4cmZXaGdNSlZ2T1BwcXlydVk5dzhEZ1oyX3JvV1FNNmFSWW45amE4OF9FazRWQWFGbjkzejdEOVRSVWs0eHRvVU5iaWRrWFZYTjl0cEZiLXNxSDdPNy02OWpwYWJodnY4Znh4M2Rjb0ozM2RKSzc0aGpHUEMwMXdCeFU5Zko5UWpPNXB1M1B3?oc=5"
         }
       ]
     },
@@ -55,39 +55,27 @@
       "items": [
         {
           "id": 4,
-          "headline": "Яндекс Почта добавила ИИ-редактор писем",
-          "description": "В мобильном приложении появилась функция создания и корректировки текстов с помощью искусственного интеллекта.",
-          "source": "cnews.ru",
-          "favicon_char": "C",
-          "favicon_color": "#FC3F1D",
-          "published_at": "2026-12-15",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMb0wwVTBwaFg3VVpOcXp3NGNkamVDaDRnQWhVeFowdGZreExDYW9CU3g1cEJZeTlrcjlkNEsyZmFhV0Fpc3YtR2padERXblB0emlTMWVLNmNYSmpyMVN5MXdzZmF2VndjRW1MWmJacjRqZ0hzRTRwV0ln?oc=5"
-        },
-        {
-          "id": 5,
           "headline": "Авито Услуги подвели итоги премии «Знак мастерства»",
-          "description": "Платформа отметила лучших специалистов сферы услуг, повышая доверие пользователей к рейтингам.",
+          "description": "Платформа наградила лучших специалистов сферы услуг, повышая доверие пользователей к проверенным исполнителям.",
           "source": "sakhalinmedia.ru",
           "favicon_char": "S",
-          "favicon_color": "#7F22FF",
+          "favicon_color": "#00AAFF",
           "published_at": "2026-12-15",
           "read_min": 3,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNk5uUjB5dlc3TXBjcERxa1Ffb1kzbVYta1V5a0ZWdXB3RmZTT2o0NjhSVkRNUnlxbGFUbnAxQTBfQmEySVZvRk45czdzSms?oc=5"
         },
         {
-          "id": 6,
-          "headline": "Авито обучит школьников безопасной выборке услуг",
-          "description": "Новая инициатива по безопасности и шерингу доступа к профилю для молодой аудитории маркетплейса.",
-          "source": "primamedia.ru",
+          "id": 5,
+          "headline": "Авито расширяет рекламный кабинет для самозанятых",
+          "description": "Новый инструмент продвижения стал доступен физическим лицам и самозанятым мастерам на платформе.",
+          "source": "prospect.com.ru",
           "favicon_char": "P",
-          "favicon_color": "#7F22FF",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-16",
-          "read_min": 4,
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4TzJESWpBeU1hdkhpRU9oNERyNlJjOFB1VFJxUUR1WDdNMmk1eVVUUlV2d2NiNFZVWVpKazdJVGFybEk5OHNvLXowZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFI4SzR3Z3RQRDVGMmpFU01fRDNVbzcwNy1aVm1FR1JfOHpQbTNXbWlFeHR6MkV2XzYxaVhZUkFhV0RDeU9rS21jTlQ5NVdMVUZJMjZtT0ZVSTc0aGU2djRHT01oWllJX3VRLUpjMlRJWmhZdENWcHd5VHB6QzdZUFMyek1OeVVkeXotMmFMaGRRX2I5RUlETjdSUWxmN1JoWHZEdGJlSmRRVlRjclE4OEF3ejZXRDQ?oc=5"
         }
       ]
     },
@@ -98,16 +86,40 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 7,
-          "headline": "Midjourney V9 вышел с режимом Thinking и 4K-апскейлером",
-          "description": "Крупное обновление генеративного инструмента включает режим рассуждений и улучшенный предварительный просмотр.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
+          "id": 6,
+          "headline": "Figma интегрирует OpenAI GPT-6.3 Astra в инструмент Make",
+          "description": "Обновление расширяет возможности генеративного прототипирования и автоматизации задач прямо в интерфейсе Figma.",
+          "source": "cryptobriefing.com",
+          "favicon_char": "C",
           "favicon_color": "#6750A4",
           "published_at": "2026-12-14",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fenp1Rzl1MzN6dEd0OEtxVkszMWNaU1lmeWxsZzd4aC02TGdkS3FPd3NQZ19BUnduZmdMY2ZRU00xYjZHNnhKdzQycWxOekV2WlhyUWVLQ1Ffc0pGbTlZbVd0azhvRGhV?oc=5"
+        },
+        {
+          "id": 7,
+          "headline": "Adobe обновляет функции генеративного ИИ в Creative Cloud",
+          "description": "Компания улучшает контроль, прозрачность и выбор моделей генеративного искусственного интеллекта для создателей контента.",
+          "source": "blog.adobe.com",
+          "favicon_char": "B",
+          "favicon_color": "#FF0000",
+          "published_at": "2026-12-16",
           "read_min": 4,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ2t2c0tVc0djcGlNX1hTTHZ3UnZrWHhJY1lzWFoyV3BVLWc5bnVBa1p4eVk0QUdzMFYwM0xEZk40X2xUM2l2Vm04dGRYMUFDWGFOdU1pQjFEODhHeTY1bmFyR1BWaEE5a192cG1xXzNzVmx0VTh1NzBfYnAzWXJ2YzN6Uml3bG1Ya1RJVm5JRHZyVWxYd1dZVnd2blhJYUdnODA0NkhpMXBNR0tPVkFWZmV4SmtuNGFhbENvd0hicFM?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "Mobisoft запускает AI Design Lab с бесплатными UI-китами",
+          "description": "Новая инициатива предлагает дизайнерам готовые ИИ-нативные наборы интерфейсов для ускорения продуктовой разработки.",
+          "source": "detroitnews.com",
+          "favicon_char": "D",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-16",
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUY3YXEtNHNReTh5NEY2LTA5b2E4V3VmYlRXSnpNV3NmanY1RzQ5MTI2cmV3cm5JMTBBa0dZR1ZLNWtPTmFRa2IwTXdmc0lPam5RdHNScU1HcVRidGhaMHBqRURHN1Y1bk5oMGhHYnNBR0RlOVhBOFFlcFh4T1FTZzZORm9EQnByTzhuUDlnUnZDN201TlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWlKa2Y0NlliT2ZXMGZ4TDVaXzJxOWhtYUZSRnZqZUJfVm1tQ294bHJMSHVBRjVpMnRTQmZQN2JvMzVaZm1NSXkzRWhIUlc3X2NHNmNzREppMXN4eWtUM1ZZWDVncXozMWdwMFN0bzU5LVJfWXpWRDRZVzdwRi1odEJOQ1lCNkM0M08tMDZoeHZHNC1NS2djV3RKblRDQXNDRnZUNnNnMi1yejlJZzFVTDQtam5aSFV2eFlZOGFscktFR3ZwTWNrSzdQcw?oc=5"
         }
       ]
     },
@@ -116,7 +128,20 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": []
+      "items": [
+        {
+          "id": 9,
+          "headline": "Ramp привлекает $3 млрд на расширение финансовой платформы",
+          "description": "Крупный финтех-сервис масштабирует свою экосистему и внедряет новые инструменты автоматизации для бизнеса.",
+          "source": "pymnts.com",
+          "favicon_char": "P",
+          "favicon_color": "#002D62",
+          "published_at": "2026-12-16",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWdjbV9jeUoyMUlsbGFQczVXWHVYeFFYZlB2d09PMGRfSjR6QU9uUWxkREIyOGRFaTVsNEN5d0NGa1RWQ0x2MTBjMHJSdzdyeXVTZnlMXzZZekt6RVM0bWxDTWlEYnRhSE42ZGVDNHBTQ2NLM29aQUlTSVR2WTlLeEJjWFJScGt4T01GLXVZRnByeS1fM0tBd2Z1QXZBcDlWUEdvVQ?oc=5"
+        }
+      ]
     }
   ]
 }
