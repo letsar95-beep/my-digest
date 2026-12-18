@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:28:41",
+  "updated_at": "2026-12-18T05:01:14",
   "next_issue_at": "2026-12-21T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,32 +11,32 @@
       "items": [
         {
           "id": 1,
-          "headline": "Якоб Нильсен выпустил новый UX-дайджест",
-          "description": "Обзор свежих AI-эвристик, симуляции поведения пользователей и анализа предрассудков к ИИ-фичам.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#111111",
-          "published_at": "2026-12-14",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTmF1dGhId0JCMDdJMjZoMF9XUjhyRDd4TVNrel90OXRCMGNTVk1rbTlxazN4RktHY083MmtOUVB5OGFiclczaE9YQUhTdGdqSGkyUzF6N3hJd25iWmhtenNhSkhmLWFFVmc?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Превращение скетча в кликабельный прототип",
-          "description": "Инструмент Google Stitch позволяет быстро переносить наброски от руки в рабочие интерфейсы.",
+          "headline": "Создание кликабельного прототипа из эскиза в Google Stitch",
+          "description": "Инструмент позволяет быстро превратить грубый набросок в интерактивный прототип продукта. Помогает ускорить раннее тестирование UX.",
           "source": "economictimes.indiatimes.com",
           "favicon_char": "E",
-          "favicon_color": "#4285F4",
+          "favicon_color": "#1CB0F6",
           "published_at": "2026-12-16",
           "read_min": 3,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjMUNnQk5sanlqWDBPS0dIR0dHYkhXWEtBOW1pNnh4WnI3RUl0RDJTRE1IZzI2TFpoNzY3ZnhpN2MxRExCbzNKN0ZQekVNajVCQWJubnh5WUs3RmF5U0NWdVRUYjc3aWc?oc=5"
         },
         {
+          "id": 2,
+          "headline": "UX-бенчмарк: адаптивный дизайн и кросс-девайс навигация",
+          "description": "Анализ ключевых метрик веб-порталов показывает влияние Core Web Vitals и адаптивности на пользовательский опыт.",
+          "source": "bignewsnetwork.com",
+          "favicon_char": "B",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-16",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdkRROWFCUzVhVnpfN0cxQ3E1M01FM3dLMkxxOUxsd3Q5Z3BCdEIzc2tGdmkxWXFFU1VSaDhVUW1HdkwxZk1lWEJDQXlUZ29mRFlFWjFYUVZyNWtMNi1jVUVIOUo2YUZCMWcyTXNPR2NOTTRzRzVzRndHVjBkdjNkRnNoLXVjY3Uxd0t6MUpjdVdIZzZSbW0yMjUtY3VtY3JyaFFHdzFGaUNkQmNtYWRDckpYNVI4N09yX2d2OFZRRXNja0M3TTNacEo3akFsNUhBUHhPZ013SFBNcU5zLXNIaEpiZUZuQkFWa3ZGZUpEZFFXSXdWNFM0Wk1iMVRBWlNkR3c?oc=5"
+        },
+        {
           "id": 3,
-          "headline": "Дизайн AI-агентов для анализа патентов",
-          "description": "Практические подходы к проектированию интерфейсов для проверяемых и точных юридических AI-исследований.",
+          "headline": "Проектирование ИИ-агентных систем для анализа патентов",
+          "description": "Исследование подходов к проектированию интерфейсов для ИИ-агентов, работающих с верифицируемыми данными.",
           "source": "hackernoon.com",
           "favicon_char": "H",
           "favicon_color": "#FF5722",
@@ -55,27 +55,27 @@
       "items": [
         {
           "id": 4,
-          "headline": "Авито расширил доступ к ИИ-ассистенту «Ави»",
-          "description": "Встроенный помощник стал доступен 35 миллионам пользователей платформы для упрощения поиска и сделок.",
-          "source": "vedomosti.ru",
-          "favicon_char": "V",
-          "favicon_color": "#7E22CE",
+          "headline": "Авито расширил доступ к ИИ-ассистенту Ави до 35 млн пользователей",
+          "description": "Платформа подвела итоги тестирования ИИ-помощника для покупателей и открыла его масштабный доступ. Важный шаг в развитии AI-UX на классифайдах.",
+          "source": "yuga.ru",
+          "favicon_char": "Y",
+          "favicon_color": "#005BFF",
           "published_at": "2026-12-17",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUktWGtFM3JxWmlFaGFCamtwLTc4UlVqeGdpQld0RUc2T3pkcnBIY0lJSnJrLW9RQ1Q1dXJlVVFJbEI1Z0VHUXJCVHdjQmcybGdDNFloUTlIU3l6VjB4Uzh6MXgwdHRDa3lvV1ZleDhoVURQYmFhX2tDamVMdjZCakpWM2RyVU82Zld3c2RGT01FV0lUY3NCVXJDYkFQV0EybXBB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0tibHdjWHlnNTJCcVZXVU0zcXZfTE1TS0ctTS1DeTdPUU82bTR0c3pUc1IwQWFlUElIa1pYWnI1QzVIYWpGbUgyUFNTdzhudWhmdXBzaWRiR1VNeHJtTkhRekxDVVBtSDRlX2pvbzM0YUlneV9sOExkQTBNbmtrVVJSWGFuYzRYVmNtdDY0RnBHUGtxRWVkeEJQdW3SAaIBQVVfeXFMTUFVMXVxc2tFTGZTX1VZOXVueVQzbXdmOVFFa3dmclc4V3FPSVdUWm1GUXBYbFUwcC1FM2NaN0hxem4yYl9oWDh4ZnZFejFMNHRCNFgxNnB1eWxfaFBmeXR5SVVWWi1GX1VHeEVReUozRTFWU05tM3ltSlBsRDVaZ0dWYTljM01EQjZFWEhQc0JPT1IxblVLMlZXcnZfYVQtTFhR?oc=5"
         },
         {
           "id": 5,
-          "headline": "Яндекс Почта получила ИИ-редактор писем",
-          "description": "В мобильном приложении появилась функция генерации и корректировки текстов сообщений с помощью нейросетей.",
-          "source": "cnews.ru",
-          "favicon_char": "C",
-          "favicon_color": "#FFCC00",
+          "headline": "Авито Реклама стала доступна физлицам и самозанятым",
+          "description": "Сервис упростил процесс запуска продвижения для частных специалистов и мастеров сферы услуг. Влияет на монетизацию и путь пользователя.",
+          "source": "reporter63.ru",
+          "favicon_char": "R",
+          "favicon_color": "#005BFF",
           "published_at": "2026-12-15",
           "read_min": 2,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMb0wwVTBwaFg3VVpOcXp3NGNkamVDaDRnQWhVeFowdGZreExDYW9CU3g1cEJZeTlrcjlkNEsyZmFhV0Fpc3YtR2padERXblB0emlTMWVLNmNYSmpyMVN5MXdzZmF2VndjRW1MWmJacjRqZ0hzRTRwV0ln?oc=5"
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDEtV2pDZEY0ZHpXdUJsTFgtckxOTzNVbVZXdWJBTXJ3bUZVOU1tc1lId1UxWWZ6SFMwY1ZGaEFwZ0hOMlRBekprOUlpYW1tbHdhV0c4SWk0N1JFYUNTN2ViZ3FtVGhOV0pfbTY2MDlCNExTTkxPLVFoa19iNndSNDMxR25LX1JtSnpYc1p1YWE2SF9QRWtna0ZkY2tmdw?oc=5"
         }
       ]
     },
@@ -84,14 +84,64 @@
       "title": "AI для дизайнера",
       "chip_label": "AI-инструменты",
       "subtitle": "инструменты, релизы, бета",
-      "items": []
+      "items": [
+        {
+          "id": 6,
+          "headline": "Mobisoft Infotech запускает AI Design Lab с бесплатными UI-китами",
+          "description": "Инициатива предлагает ИИ-нативные UI-компоненты для ускорения продуктовой разработки и проектирования интерфейсов.",
+          "source": "detroitnews.com",
+          "favicon_char": "D",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-16",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSURURFNlTkVsbUhhUGtRTlF3d3Q3VGwzWFFvM3BmTGc3U0FaS1BrZ2Vpd2NkZnFmU0dSb3duZHZ5bWNzZDc5MkpyNUh4NEQxVXhOVVVkcnVwZjV4NWNXb2Y3VlRIdklJZXBoTkY3dUZ4MlR1T2Npc2FiWVIwOFktME5vQUhnV2VSSHRxclQ3NnZ3aFR6Yi1fZVlocWxJX2dGOHBnc2c3ZmdtUzNabmNUT1kyNVBoVnBab1BYQ0RHLXNKNS14Tkk2ODhfaFl1UWg5WDF0emJBNDAtRVItdXBTTzJGMFg0bGM3TG4yNUVaa0M5X0FYbmQ1STZlX1l1ckpIMEd1c2VIQQ?oc=5"
+        },
+        {
+          "id": 7,
+          "headline": "Закрытие Figma Sites в феврале 2027 года: как перенести проекты",
+          "description": "Важное изменение экосистемы Figma: гайд по миграции сайтов на Figma Make и разбор возможных критических ошибок.",
+          "source": "opentools.ai",
+          "favicon_char": "O",
+          "favicon_color": "#F24E1E",
+          "published_at": "2026-12-17",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDBGX256V1YzM0FIeWJtM1dHZFJzelo3MnZMNXVlMm5tUnV3WFNYQVRBQW52d1VqVmlDNC0wV2UtRVF4bk9pQjlWZFVlenUzX1VHakU0eUJ6aUZYLXZWd2s0dVktYzE1b3Vsa0wtOWZpU0ItOXFab1RNdFNfMzMzRWNHdHNGUTNHN2N6dmY0NnNzQ2hvMm81NQ?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "Adobe добавляет переключатель для отключения генеративного ИИ",
+          "description": "В Photoshop и Lightroom появился тумблер для отключения AI-функций. Полезно для понимания контроля над генеративными инструментами.",
+          "source": "opentools.ai",
+          "favicon_char": "O",
+          "favicon_color": "#FF0000",
+          "published_at": "2026-12-17",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREVmVmE0OEFPd3cxUmRYZ1pFQ1hYcUV2bm5YT3hYd0JFRS1XVzV3OFh3UmstMkpic1o4Wjl3WVAwV0RsSUkzRkVRTlpESUtzQ1Nwa1lpSjNPZHdCbnJjQU9oamRDSE0zUFFoM1RKNjRUaWpUdFFZMGx4bDZ6OWNGNHBPSV95M1hWU2xWS0RXNFVHbHpNeEljZk5WQ1h0bXIzVG9lWEMwZVNOZw?oc=5"
+        }
+      ]
     },
     {
       "id": "mp",
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": []
+      "items": [
+        {
+          "id": 9,
+          "headline": "Тренды разработки ПО для рынка недвижимости на 2027 год",
+          "description": "Обзор технологических решений и UX-практик в нишевых двухсторонних платформах и маркетплейсах недвижимости.",
+          "source": "azbigmedia.com",
+          "favicon_char": "A",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-14",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTJEbDY2dzl3amozQU44WU1rMVhuc3QtUFVRWGh1TV9QT25nQXMwdU5vSi02cjNzd2djU0U5TGx0ek1GRklrUm94SjI2R1YzbjlYazhwaUt0b1I5U1ZNeXVGcHNRclU5eFRnamI0WHAxMDlncDc1cWtZY1RDcEl2RWZIQ0hMY2hXVjAwNHZIOTA4TUlzR2FqVw?oc=5"
+        }
+      ]
     }
   ]
 }
