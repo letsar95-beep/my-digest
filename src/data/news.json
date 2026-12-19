@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:01:14",
+  "updated_at": "2026-12-19T05:01:08",
   "next_issue_at": "2026-12-21T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,39 +11,39 @@
       "items": [
         {
           "id": 1,
-          "headline": "Создание кликабельного прототипа из эскиза в Google Stitch",
-          "description": "Инструмент позволяет быстро превратить грубый набросок в интерактивный прототип продукта. Помогает ускорить раннее тестирование UX.",
-          "source": "economictimes.indiatimes.com",
-          "favicon_char": "E",
-          "favicon_color": "#1CB0F6",
-          "published_at": "2026-12-16",
+          "headline": "Свежие тренды веб-дизайна: возвращение стиля дуотон",
+          "description": "Дуотон снова в тренде в веб-дизайне, помогая создавать выразительные визуальные акценты и улучшать атмосферу бренда.",
+          "source": "designmodo.com",
+          "favicon_char": "D",
+          "favicon_color": "#FF5722",
+          "published_at": "2026-12-15",
           "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjMUNnQk5sanlqWDBPS0dIR0dHYkhXWEtBOW1pNnh4WnI3RUl0RDJTRE1IZzI2TFpoNzY3ZnhpN2MxRExCbzNKN0ZQekVNajVCQWJubnh5WUs3RmF5U0NWdVRUYjc3aWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40UU00VzlvX0tPdGx1bVBJbG9iNFl6b05JUXRabjZuc21KVTN3NHlhX2YwUTFPQWpwWlJaQXcwRks2UHM2azg4YTNybEsyVk1EaFNoRGVGVHZvZw?oc=5"
         },
         {
           "id": 2,
-          "headline": "UX-бенчмарк: адаптивный дизайн и кросс-девайс навигация",
-          "description": "Анализ ключевых метрик веб-порталов показывает влияние Core Web Vitals и адаптивности на пользовательский опыт.",
-          "source": "bignewsnetwork.com",
-          "favicon_char": "B",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-16",
-          "read_min": 4,
+          "headline": "Итоги года UX: главные обсуждения и вызовы",
+          "description": "Свежий дайджест затрагивает темы влияния ИИ на эмоциональное состояние дизайнеров и борьбу с однообразными интерфейсами.",
+          "source": "jakobnielsenphd.substack.com",
+          "favicon_char": "J",
+          "favicon_color": "#000000",
+          "published_at": "2026-12-18",
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdkRROWFCUzVhVnpfN0cxQ3E1M01FM3dLMkxxOUxsd3Q5Z3BCdEIzc2tGdmkxWXFFU1VSaDhVUW1HdkwxZk1lWEJDQXlUZ29mRFlFWjFYUVZyNWtMNi1jVUVIOUo2YUZCMWcyTXNPR2NOTTRzRzVzRndHVjBkdjNkRnNoLXVjY3Uxd0t6MUpjdVdIZzZSbW0yMjUtY3VtY3JyaFFHdzFGaUNkQmNtYWRDckpYNVI4N09yX2d2OFZRRXNja0M3TTNacEo3akFsNUhBUHhPZ013SFBNcU5zLXNIaEpiZUZuQkFWa3ZGZUpEZFFXSXdWNFM0Wk1iMVRBWlNkR3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnZ0xIVFRvYU9IZVQ2RklydFJTWTB4VS1ucVo2Y2pZODNreGJPeGo0WjhGTnc1ZGI1UDdOSXpKMTVwSEtmY1VyaXlMN21zQjB1Q3NoRjZhYWVSenV0XzF5a3ZCMXNPQm5ka2c?oc=5"
         },
         {
           "id": 3,
-          "headline": "Проектирование ИИ-агентных систем для анализа патентов",
-          "description": "Исследование подходов к проектированию интерфейсов для ИИ-агентов, работающих с верифицируемыми данными.",
-          "source": "hackernoon.com",
-          "favicon_char": "H",
-          "favicon_color": "#FF5722",
-          "published_at": "2026-12-16",
-          "read_min": 5,
+          "headline": "Эргономика и AR: уроки из прототипирования для мастерских",
+          "description": "Исследование внедрения AR-интерфейсов показывает барьеры, с которыми сталкиваются реальные пользователи при освоении новых технологий.",
+          "source": "bioengineer.org",
+          "favicon_char": "B",
+          "favicon_color": "#2196F3",
+          "published_at": "2026-12-18",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTRva3FSeE9QUlJFMU14czJpZ2dvVnB4R2hmT3ZNNm9MbDBucHk3WEpmcWk0d1d2ZkNRTkg1elFfQm5hTHZhb29UQ1FjM1Y3SU81QUw3VnJJRTFjbDA3UHMtV3o4YUd1YlVBYzQybUZvWktXeDRaRkFtMEVCU3M3T1c0UElQVFdKVUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjNGaklyUE92SU9yU3N0Wld3UW15Mm5FeU1MOUVJejRTaENNUk5FUnZZSDlEeXRkZzd2THNBVGwwWU1QMXltdXFWQkptTUcxcVJLV2U4Qk5LM0YxcGxWdlBBTUZxNTh1MzdfQnNLekprS1czcnh5emVmUEZ6Qk9HUVNZbXo1Q3V0blJYNVVMSDE5a0dFSnhqdkR6RnE?oc=5"
         }
       ]
     },
@@ -55,27 +55,15 @@
       "items": [
         {
           "id": 4,
-          "headline": "Авито расширил доступ к ИИ-ассистенту Ави до 35 млн пользователей",
-          "description": "Платформа подвела итоги тестирования ИИ-помощника для покупателей и открыла его масштабный доступ. Важный шаг в развитии AI-UX на классифайдах.",
-          "source": "yuga.ru",
-          "favicon_char": "Y",
-          "favicon_color": "#005BFF",
-          "published_at": "2026-12-17",
+          "headline": "Яндекс обновил механику уровней программы лояльности",
+          "description": "Изменения в Яндекс Плюс затронули систему пользовательских статусов, напрямую влияющих на персональные предложения и опыт взаимодействия.",
+          "source": "banki.ru",
+          "favicon_char": "B",
+          "favicon_color": "#FFCC00",
+          "published_at": "2026-12-18",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0tibHdjWHlnNTJCcVZXVU0zcXZfTE1TS0ctTS1DeTdPUU82bTR0c3pUc1IwQWFlUElIa1pYWnI1QzVIYWpGbUgyUFNTdzhudWhmdXBzaWRiR1VNeHJtTkhRekxDVVBtSDRlX2pvbzM0YUlneV9sOExkQTBNbmtrVVJSWGFuYzRYVmNtdDY0RnBHUGtxRWVkeEJQdW3SAaIBQVVfeXFMTUFVMXVxc2tFTGZTX1VZOXVueVQzbXdmOVFFa3dmclc4V3FPSVdUWm1GUXBYbFUwcC1FM2NaN0hxem4yYl9oWDh4ZnZFejFMNHRCNFgxNnB1eWxfaFBmeXR5SVVWWi1GX1VHeEVReUozRTFWU05tM3ltSlBsRDVaZ0dWYTljM01EQjZFWEhQc0JPT1IxblVLMlZXcnZfYVQtTFhR?oc=5"
-        },
-        {
-          "id": 5,
-          "headline": "Авито Реклама стала доступна физлицам и самозанятым",
-          "description": "Сервис упростил процесс запуска продвижения для частных специалистов и мастеров сферы услуг. Влияет на монетизацию и путь пользователя.",
-          "source": "reporter63.ru",
-          "favicon_char": "R",
-          "favicon_color": "#005BFF",
-          "published_at": "2026-12-15",
-          "read_min": 2,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDEtV2pDZEY0ZHpXdUJsTFgtckxOTzNVbVZXdWJBTXJ3bUZVOU1tc1lId1UxWWZ6SFMwY1ZGaEFwZ0hOMlRBekprOUlpYW1tbHdhV0c4SWk0N1JFYUNTN2ViZ3FtVGhOV0pfbTY2MDlCNExTTkxPLVFoa19iNndSNDMxR25LX1JtSnpYc1p1YWE2SF9QRWtna0ZkY2tmdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdzM5Q1pzeFVWUUQzSVFQQklYZ2dFX1ZRUWx6eEVMVVpEalBCOTJOQkc5WThzSW9XWjMzbGVpZVRJN1IxN1lzZUxsVnAzZzZEVUluN19n?oc=5"
         }
       ]
     },
@@ -86,40 +74,28 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 6,
-          "headline": "Mobisoft Infotech запускает AI Design Lab с бесплатными UI-китами",
-          "description": "Инициатива предлагает ИИ-нативные UI-компоненты для ускорения продуктовой разработки и проектирования интерфейсов.",
-          "source": "detroitnews.com",
-          "favicon_char": "D",
+          "id": 5,
+          "headline": "Adobe выпускает Photoshop 28.1 с переключателем генеративного ИИ",
+          "description": "Пользователи получили возможность полностью отключать генеративные функции ИИ в интерфейсе для классических рабочих процессов.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-16",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSURURFNlTkVsbUhhUGtRTlF3d3Q3VGwzWFFvM3BmTGc3U0FaS1BrZ2Vpd2NkZnFmU0dSb3duZHZ5bWNzZDc5MkpyNUh4NEQxVXhOVVVkcnVwZjV4NWNXb2Y3VlRIdklJZXBoTkY3dUZ4MlR1T2Npc2FiWVIwOFktME5vQUhnV2VSSHRxclQ3NnZ3aFR6Yi1fZVlocWxJX2dGOHBnc2c3ZmdtUzNabmNUT1kyNVBoVnBab1BYQ0RHLXNKNS14Tkk2ODhfaFl1UWg5WDF0emJBNDAtRVItdXBTTzJGMFg0bGM3TG4yNUVaa0M5X0FYbmQ1STZlX1l1ckpIMEd1c2VIQQ?oc=5"
-        },
-        {
-          "id": 7,
-          "headline": "Закрытие Figma Sites в феврале 2027 года: как перенести проекты",
-          "description": "Важное изменение экосистемы Figma: гайд по миграции сайтов на Figma Make и разбор возможных критических ошибок.",
-          "source": "opentools.ai",
-          "favicon_char": "O",
-          "favicon_color": "#F24E1E",
-          "published_at": "2026-12-17",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDBGX256V1YzM0FIeWJtM1dHZFJzelo3MnZMNXVlMm5tUnV3WFNYQVRBQW52d1VqVmlDNC0wV2UtRVF4bk9pQjlWZFVlenUzX1VHakU0eUJ6aUZYLXZWd2s0dVktYzE1b3Vsa0wtOWZpU0ItOXFab1RNdFNfMzMzRWNHdHNGUTNHN2N6dmY0NnNzQ2hvMm81NQ?oc=5"
-        },
-        {
-          "id": 8,
-          "headline": "Adobe добавляет переключатель для отключения генеративного ИИ",
-          "description": "В Photoshop и Lightroom появился тумблер для отключения AI-функций. Полезно для понимания контроля над генеративными инструментами.",
-          "source": "opentools.ai",
-          "favicon_char": "O",
-          "favicon_color": "#FF0000",
           "published_at": "2026-12-17",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREVmVmE0OEFPd3cxUmRYZ1pFQ1hYcUV2bm5YT3hYd0JFRS1XVzV3OFh3UmstMkpic1o4Wjl3WVAwV0RsSUkzRkVRTlpESUtzQ1Nwa1lpSjNPZHdCbnJjQU9oamRDSE0zUFFoM1RKNjRUaWpUdFFZMGx4bDZ6OWNGNHBPSV95M1hWU2xWS0RXNFVHbHpNeEljZk5WQ1h0bXIzVG9lWEMwZVNOZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNjcVltLXFmdE1qY3pWU3NhNlMyZ1duQjhXR0FxVXl6cDhpdjBLTzBxemM4Y1pENmZLWXc5THc2OU1HSm1sbnVYekI4RnFZdUdDZmY5RmxlQjlIMHJYZmRBOEdWY0FWQjhVNTZfVFBJeFlUYUl2RVhscUhHNk1xYzlVSWtXcTRKdDg1XzlaalFyem9ZN2FnZXdOaDk1MlR3eDBr?oc=5"
+        },
+        {
+          "id": 6,
+          "headline": "Google представил голосовой ИИ Gemini Live Duplex 1",
+          "description": "Новая модель способна одновременно слушать пользователя и продолжать говорить, что задает новый стандарт для голосовых интерфейсов.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
+          "favicon_color": "#4285F4",
+          "published_at": "2026-12-18",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbE1OOVJ6dVJqMi1GMWdaSUpnQXpKUVpBOHMtcFVHSmRBS3VRTXNHX2ZNOUUzcnM5dzUxU2dGd0NwQ2JNODJkSDVnamVFRHJ3TmpKbmpleDU4UF9yRUV0ZGpiYW41bnBzT2Z0SFpDRWFzdGlGRFpyTTRNYUhScWZsUV9XWDFLSlBUWTdhSmlJRXpwdW9HOC11bW9B?oc=5"
         }
       ]
     },
@@ -128,20 +104,7 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 9,
-          "headline": "Тренды разработки ПО для рынка недвижимости на 2027 год",
-          "description": "Обзор технологических решений и UX-практик в нишевых двухсторонних платформах и маркетплейсах недвижимости.",
-          "source": "azbigmedia.com",
-          "favicon_char": "A",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-14",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTJEbDY2dzl3amozQU44WU1rMVhuc3QtUFVRWGh1TV9QT25nQXMwdU5vSi02cjNzd2djU0U5TGx0ek1GRklrUm94SjI2R1YzbjlYazhwaUt0b1I5U1ZNeXVGcHNRclU5eFRnamI0WHAxMDlncDc1cWtZY1RDcEl2RWZIQ0hMY2hXVjAwNHZIOTA4TUlzR2FqVw?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
