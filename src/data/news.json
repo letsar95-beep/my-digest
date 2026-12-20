@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:01:08",
+  "updated_at": "2026-12-20T05:01:51",
   "next_issue_at": "2026-12-21T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,35 +11,47 @@
       "items": [
         {
           "id": 1,
-          "headline": "Свежие тренды веб-дизайна: возвращение стиля дуотон",
-          "description": "Дуотон снова в тренде в веб-дизайне, помогая создавать выразительные визуальные акценты и улучшать атмосферу бренда.",
-          "source": "designmodo.com",
-          "favicon_char": "D",
-          "favicon_color": "#FF5722",
-          "published_at": "2026-12-15",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40UU00VzlvX0tPdGx1bVBJbG9iNFl6b05JUXRabjZuc21KVTN3NHlhX2YwUTFPQWpwWlJaQXcwRks2UHM2azg4YTNybEsyVk1EaFNoRGVGVHZvZw?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Итоги года UX: главные обсуждения и вызовы",
-          "description": "Свежий дайджест затрагивает темы влияния ИИ на эмоциональное состояние дизайнеров и борьбу с однообразными интерфейсами.",
+          "headline": "UX Roundup: выгорание от ИИ и дизайн для пожилых пользователей",
+          "description": "Якоб Нильсен делится заметками о влиянии искусственного интеллекта на UX и особенностях голосовых интерфейсов для старшего поколения.",
           "source": "jakobnielsenphd.substack.com",
           "favicon_char": "J",
-          "favicon_color": "#000000",
+          "favicon_color": "#FF5722",
           "published_at": "2026-12-18",
           "read_min": 5,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnZ0xIVFRvYU9IZVQ2RklydFJTWTB4VS1ucVo2Y2pZODNreGJPeGo0WjhGTnc1ZGI1UDdOSXpKMTVwSEtmY1VyaXlMN21zQjB1Q3NoRjZhYWVSenV0XzF5a3ZCMXNPQm5ka2c?oc=5"
         },
         {
+          "id": 2,
+          "headline": "Эвристическая оценка: ключевые принципы веб-интерфейсов",
+          "description": "Разбор классического метода экспертной оценки юзабилити, который помогает быстро находить критические ошибки в интерфейсе продукта.",
+          "source": "fourweekmba.com",
+          "favicon_char": "F",
+          "favicon_color": "#0052CC",
+          "published_at": "2026-12-17",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lV1J5OU9LVWd4Rzl6ZVhsX2ZhVThfRXdUSmZtdTJYeV9SRmVJVjVud3N0YUJ6eEdEQ3dwc29zaG9VdG1iOHgyYlhBVGo5QlVrdlVhTmswbTc?oc=5"
+        },
+        {
           "id": 3,
-          "headline": "Эргономика и AR: уроки из прототипирования для мастерских",
-          "description": "Исследование внедрения AR-интерфейсов показывает барьеры, с которыми сталкиваются реальные пользователи при освоении новых технологий.",
+          "headline": "Тестирование веб-юзабилити для реальных пользователей",
+          "description": "Практическое руководство по организации проверок сайтов на удобство с целью повышения конверсии и снижения пользовательского трения.",
+          "source": "cmscritic.com",
+          "favicon_char": "C",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-16",
+          "read_min": 6,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVNhcjRjYXRSZmxJU2VJVTN4cmZXaGdNSlZ2T1BwcXlydVk5dzhEZ1oyX3JvV1FNNmFSWW45amE4OF9FazRWQWFGbjkzejdEOVRSVWs0eHRvVU5iaWRrWFZYTjl0cEZiLXNxSDdPNy02OWpwYWJodnY4Znh4M2Rjb0ozM2RKSzc0aGpHUEMwMXdCeFU5Zko5UWpPNXB1M1B3?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "AR-прототипирование в обучении: вызовы для UX",
+          "description": "Исследование применения дополненной реальности показывает, с какими барьерами сталкиваются новички при освоении новых интерфейсов.",
           "source": "bioengineer.org",
           "favicon_char": "B",
-          "favicon_color": "#2196F3",
+          "favicon_color": "#107C41",
           "published_at": "2026-12-18",
           "read_min": 4,
           "is_ui_update": false,
@@ -54,16 +66,16 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 4,
-          "headline": "Яндекс обновил механику уровней программы лояльности",
-          "description": "Изменения в Яндекс Плюс затронули систему пользовательских статусов, напрямую влияющих на персональные предложения и опыт взаимодействия.",
-          "source": "banki.ru",
-          "favicon_char": "B",
-          "favicon_color": "#FFCC00",
-          "published_at": "2026-12-18",
+          "id": 5,
+          "headline": "ИИ-ассистент «Ави» от Авито стал доступен 35 миллионам пользователей",
+          "description": "Авито подвел итоги тестирования и масштабировал ИИ-помощника для поиска, сравнения и выбора товаров и услуг на массовую аудиторию.",
+          "source": "vedomosti.ru",
+          "favicon_char": "V",
+          "favicon_color": "#76232F",
+          "published_at": "2026-12-17",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdzM5Q1pzeFVWUUQzSVFQQklYZ2dFX1ZRUWx6eEVMVVpEalBCOTJOQkc5WThzSW9XWjMzbGVpZVRJN1IxN1lzZUxsVnAzZzZEVUluN19n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUktWGtFM3JxWmlFaGFCamtwLTc4UlVqeGdpQld0RUc2T3pkcnBIY0lJSnJrLW9RQ1Q1dXJlVVFJbEI1Z0VHUXJCVHdjQmcybGdDNFloUTlIU3l6VjB4Uzh6MXgwdHRDa3lvV1ZleDhoVURQYmFhX2tDamVMdjZCakpWM2RyVU82Zld3c2RGT01FV0lUY3NCVXJDYkFQV0EybXBB?oc=5"
         }
       ]
     },
@@ -74,28 +86,28 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 5,
-          "headline": "Adobe выпускает Photoshop 28.1 с переключателем генеративного ИИ",
-          "description": "Пользователи получили возможность полностью отключать генеративные функции ИИ в интерфейсе для классических рабочих процессов.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-17",
+          "id": 6,
+          "headline": "Mobisoft Infotech запускает AI Design Lab с бесплатными UI-китами",
+          "description": "Новая инициатива предлагает ИИ-нативные дизайн-системы и наборы компонентов для ускорения продуктовой разработки интерфейсов.",
+          "source": "detroitnews.com",
+          "favicon_char": "D",
+          "favicon_color": "#002B49",
+          "published_at": "2026-12-16",
           "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNjcVltLXFmdE1qY3pWU3NhNlMyZ1duQjhXR0FxVXl6cDhpdjBLTzBxemM4Y1pENmZLWXc5THc2OU1HSm1sbnVYekI4RnFZdUdDZmY5RmxlQjlIMHJYZmRBOEdWY0FWQjhVNTZfVFBJeFlUYUl2RVhscUhHNk1xYzlVSWtXcTRKdDg1XzlaalFyem9ZN2FnZXdOaDk1MlR3eDBr?oc=5"
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSURURFNlTkVsbUhhUGtRTlF3d3Q3VGwzWFFvM3BmTGc3U0FaS1BrZ2Vpd2NkZnFmU0dSb3duZHZ5bWNzZDc5MkpyNUh4NEQxVXhOVVVkcnVwZjV4NWNXb2Y3VlRIdklJZXBoTkY3dUZ4MlR1T2Npc2FiWVIwOFktME5vQUhnV2VSSHRxclQ3NnZ3aFR6Yi1fZVlocWxJX2dGOHBnc2c3ZmdtUzNabmNUT1kyNVBoVnBab1BYQ0RHLXNKNS14Tkk2ODhfaFl1UWg5WDF0emJBNDAtRVItdXBTTzJGMFg0bGM3TG4yNUVaa0M5X0FYbmQ1STZlX1l1ckpIMEd1c2VIQQ?oc=5"
         },
         {
-          "id": 6,
-          "headline": "Google представил голосовой ИИ Gemini Live Duplex 1",
-          "description": "Новая модель способна одновременно слушать пользователя и продолжать говорить, что задает новый стандарт для голосовых интерфейсов.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#4285F4",
+          "id": 7,
+          "headline": "Эволюция платформы Magic Patterns для генеративного дизайна",
+          "description": "Обзор текущих возможностей инструмента быстрой генерации интерфейсов и прототипов на основе текстовых промптов.",
+          "source": "foro3d.com",
+          "favicon_char": "F",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-18",
           "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbE1OOVJ6dVJqMi1GMWdaSUpnQXpKUVpBOHMtcFVHSmRBS3VRTXNHX2ZNOUUzcnM5dzUxU2dGd0NwQ2JNODJkSDVnamVFRHJ3TmpKbmpleDU4UF9yRUV0ZGpiYW41bnBzT2Z0SFpDRWFzdGlGRFpyTTRNYUhScWZsUV9XWDFLSlBUWTdhSmlJRXpwdW9HOC11bW9B?oc=5"
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3UwYk5OTVBtV0o1M19SNFlrQlNkdmc2MkFjVnF6RkpfOG04alAtc3dmelV3U1poVzF0VXNMeEF5VVpuR2Z1VGpwYjQ0LU9mZHFIQjRxYkEwak1EazJaaVFlREZwakFrMmpXRDVFRk1fT1lGaXhSc1pNZExDNFpKZFd1TkZweDFBRXc?oc=5"
         }
       ]
     },
@@ -104,7 +116,20 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": []
+      "items": [
+        {
+          "id": 8,
+          "headline": "Big Ideas 2027: видение развития платформ от a16z",
+          "description": "Фонд Andreessen Horowitz опубликовал стратегический прогноз развития двухсторонних маркетплейсов и технологических экосистем.",
+          "source": "a16z.com",
+          "favicon_char": "A",
+          "favicon_color": "#FF6B6B",
+          "published_at": "2026-12-16",
+          "read_min": 7,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxb3Ntd0J4Mko5YjZtTDhyTVVuZ0FCaUFpcVl6YVNBTzlrTWp4dHY3R3JaS2ppaS1fbzl3SXliRzhYZmhrVFhHb011RkRZbjlZQmhaaTZ2NnA2ckNWWlJN?oc=5"
+        }
+      ]
     }
   ]
 }
