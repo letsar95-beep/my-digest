@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T05:01:51",
-  "next_issue_at": "2026-12-21T10:00:00",
+  "updated_at": "2026-12-21T05:01:05",
+  "next_issue_at": "2026-12-24T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
     {
@@ -11,51 +11,27 @@
       "items": [
         {
           "id": 1,
-          "headline": "UX Roundup: выгорание от ИИ и дизайн для пожилых пользователей",
-          "description": "Якоб Нильсен делится заметками о влиянии искусственного интеллекта на UX и особенностях голосовых интерфейсов для старшего поколения.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF5722",
-          "published_at": "2026-12-18",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnZ0xIVFRvYU9IZVQ2RklydFJTWTB4VS1ucVo2Y2pZODNreGJPeGo0WjhGTnc1ZGI1UDdOSXpKMTVwSEtmY1VyaXlMN21zQjB1Q3NoRjZhYWVSenV0XzF5a3ZCMXNPQm5ka2c?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Эвристическая оценка: ключевые принципы веб-интерфейсов",
-          "description": "Разбор классического метода экспертной оценки юзабилити, который помогает быстро находить критические ошибки в интерфейсе продукта.",
-          "source": "fourweekmba.com",
+          "headline": "Open Source AI-агенты нового поколения",
+          "description": "Обзор автономных AI-систем, способных к саморазвитию. Полезно для понимания трендов автоматизации интерфейсов.",
+          "source": "finance.biggo.com",
           "favicon_char": "F",
-          "favicon_color": "#0052CC",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-17",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lV1J5OU9LVWd4Rzl6ZVhsX2ZhVThfRXdUSmZtdTJYeV9SRmVJVjVud3N0YUJ6eEdEQ3dwc29zaG9VdG1iOHgyYlhBVGo5QlVrdlVhTmswbTc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFVngwMERtU281SllVbVBqd0ZaQnVZc3NzYW1LTmZQa3dSUVZkZ2FaM2x2dzlvTjJBWGJuSFR0Nmx5T0VSTVpFVm5HZjctQklQWWFJVGY1TlY0MURDWUsw?oc=5"
         },
         {
-          "id": 3,
-          "headline": "Тестирование веб-юзабилити для реальных пользователей",
-          "description": "Практическое руководство по организации проверок сайтов на удобство с целью повышения конверсии и снижения пользовательского трения.",
-          "source": "cmscritic.com",
-          "favicon_char": "C",
+          "id": 2,
+          "headline": "Hermes Mobile: AI-агент для iOS и Android",
+          "description": "Новый мобильный агент от Nous Research для интеграции ИИ в смартфоны. Влияет на паттерны взаимодействия с мобильным UX.",
+          "source": "karlobag.eu",
+          "favicon_char": "K",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-16",
-          "read_min": 6,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVNhcjRjYXRSZmxJU2VJVTN4cmZXaGdNSlZ2T1BwcXlydVk5dzhEZ1oyX3JvV1FNNmFSWW45amE4OF9FazRWQWFGbjkzejdEOVRSVWs0eHRvVU5iaWRrWFZYTjl0cEZiLXNxSDdPNy02OWpwYWJodnY4Znh4M2Rjb0ozM2RKSzc0aGpHUEMwMXdCeFU5Zko5UWpPNXB1M1B3?oc=5"
-        },
-        {
-          "id": 4,
-          "headline": "AR-прототипирование в обучении: вызовы для UX",
-          "description": "Исследование применения дополненной реальности показывает, с какими барьерами сталкиваются новички при освоении новых интерфейсов.",
-          "source": "bioengineer.org",
-          "favicon_char": "B",
-          "favicon_color": "#107C41",
           "published_at": "2026-12-18",
-          "read_min": 4,
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjNGaklyUE92SU9yU3N0Wld3UW15Mm5FeU1MOUVJejRTaENNUk5FUnZZSDlEeXRkZzd2THNBVGwwWU1QMXltdXFWQkptTUcxcVJLV2U4Qk5LM0YxcGxWdlBBTUZxNTh1MzdfQnNLekprS1czcnh5emVmUEZ6Qk9HUVNZbXo1Q3V0blJYNVVMSDE5a0dFSnhqdkR6RnE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa245ZkNSQjZEY1Z5SVNUVFlsalJ1WjFxbW9qVkxNZTI3QTFqMmRxZGR2WEVKVVg4UXpHekhHNkI1T1JmYk9vQ3p0b1FqOUw5VS1Mc0pJMU1lSE5UMm9EN2xsN04tYU5La1F0YkU0WDVvSF85RElna0tRTVNmTElLRmphTzFacnIzN3Y2M0pHM2t2M0pvNGZwNXdRVG9iWjFfNlZ3TkFQM0pUUERtZEYwQnE2YjBGZXJoTmhGeXFR?oc=5"
         }
       ]
     },
@@ -66,12 +42,12 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 5,
-          "headline": "ИИ-ассистент «Ави» от Авито стал доступен 35 миллионам пользователей",
-          "description": "Авито подвел итоги тестирования и масштабировал ИИ-помощника для поиска, сравнения и выбора товаров и услуг на массовую аудиторию.",
+          "id": 3,
+          "headline": "ИИ-ассистент «Ави» от Авито доступен 35 млн пользователей",
+          "description": "Авито масштабирует встроенного ИИ-помощника для подбора товаров и услуг после года тестирования. Важный ориентир для клиентского опыта.",
           "source": "vedomosti.ru",
           "favicon_char": "V",
-          "favicon_color": "#76232F",
+          "favicon_color": "#7E3BFF",
           "published_at": "2026-12-17",
           "read_min": 3,
           "is_ui_update": true,
@@ -86,28 +62,16 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 6,
-          "headline": "Mobisoft Infotech запускает AI Design Lab с бесплатными UI-китами",
-          "description": "Новая инициатива предлагает ИИ-нативные дизайн-системы и наборы компонентов для ускорения продуктовой разработки интерфейсов.",
-          "source": "detroitnews.com",
-          "favicon_char": "D",
-          "favicon_color": "#002B49",
-          "published_at": "2026-12-16",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSURURFNlTkVsbUhhUGtRTlF3d3Q3VGwzWFFvM3BmTGc3U0FaS1BrZ2Vpd2NkZnFmU0dSb3duZHZ5bWNzZDc5MkpyNUh4NEQxVXhOVVVkcnVwZjV4NWNXb2Y3VlRIdklJZXBoTkY3dUZ4MlR1T2Npc2FiWVIwOFktME5vQUhnV2VSSHRxclQ3NnZ3aFR6Yi1fZVlocWxJX2dGOHBnc2c3ZmdtUzNabmNUT1kyNVBoVnBab1BYQ0RHLXNKNS14Tkk2ODhfaFl1UWg5WDF0emJBNDAtRVItdXBTTzJGMFg0bGM3TG4yNUVaa0M5X0FYbmQ1STZlX1l1ckpIMEd1c2VIQQ?oc=5"
-        },
-        {
-          "id": 7,
-          "headline": "Эволюция платформы Magic Patterns для генеративного дизайна",
-          "description": "Обзор текущих возможностей инструмента быстрой генерации интерфейсов и прототипов на основе текстовых промптов.",
-          "source": "foro3d.com",
-          "favicon_char": "F",
-          "favicon_color": "#6750A4",
+          "id": 4,
+          "headline": "Сертификация по навыкам работы с AI в дизайне",
+          "description": "Новые стандарты и программы оценки компетенций для продуктовых дизайнеров, использующих нейросети в работе.",
+          "source": "aicerts.ai",
+          "favicon_char": "A",
+          "favicon_color": "#2563EB",
           "published_at": "2026-12-18",
-          "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3UwYk5OTVBtV0o1M19SNFlrQlNkdmc2MkFjVnF6RkpfOG04alAtc3dmelV3U1poVzF0VXNMeEF5VVpuR2Z1VGpwYjQ0LU9mZHFIQjRxYkEwak1EazJaaVFlREZwakFrMmpXRDVFRk1fT1lGaXhSc1pNZExDNFpKZFd1TkZweDFBRXc?oc=5"
+          "read_min": 2,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iT29YZlBRa2JOc2trV3BpZkN5VFZGNUg1SzI3YW1aNENDVlJzajQzQ2MzSGF1dVZaY3RVbXpZQnRmSld0Yk9iRzV6aUo4TFRxM0tNMTBKQ3hSSG5KYmkyRXhxZk9fdmRHQi1lSUxtRnBwMC1fbGVkYw?oc=5"
         }
       ]
     },
@@ -116,20 +80,7 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 8,
-          "headline": "Big Ideas 2027: видение развития платформ от a16z",
-          "description": "Фонд Andreessen Horowitz опубликовал стратегический прогноз развития двухсторонних маркетплейсов и технологических экосистем.",
-          "source": "a16z.com",
-          "favicon_char": "A",
-          "favicon_color": "#FF6B6B",
-          "published_at": "2026-12-16",
-          "read_min": 7,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxb3Ntd0J4Mko5YjZtTDhyTVVuZ0FCaUFpcVl6YVNBTzlrTWp4dHY3R3JaS2ppaS1fbzl3SXliRzhYZmhrVFhHb011RkRZbjlZQmhaaTZ2NnA2ckNWWlJN?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
