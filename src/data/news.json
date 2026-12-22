@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:39:50",
+  "updated_at": "2026-12-22T05:01:27",
   "next_issue_at": "2026-12-24T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,8 +11,8 @@
       "items": [
         {
           "id": 1,
-          "headline": "Якоб Нильсен выпустил новый UX-дайджест",
-          "description": "Разбор актуальных паттернов взаимодействия с ИИ и возрастных особенностей пользователей в интерфейсах.",
+          "headline": "Якоб Нильсен выпустил итоговый UX-дайджест за год",
+          "description": "Разбор главных трендов в исследованиях пользовательского опыта и актуальных требований к интерфейсам. Важно для понимания вектора UX-индустрии.",
           "source": "jakobnielsenphd.substack.com",
           "favicon_char": "J",
           "favicon_color": "#FF6700",
@@ -23,39 +23,15 @@
         },
         {
           "id": 2,
-          "headline": "ЕС оштрафовал TikTok на 1,91 млрд евро за аддиктивный дизайн",
-          "description": "Регуляторы обратили внимание на паттерны вовлечения и бесконечный скролл, влияющие на пользовательский опыт.",
-          "source": "pasqualepillitteri.it",
-          "favicon_char": "P",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-17",
-          "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclRLOFdfTlJBNXd4WnFfVDZ3X05ObUdUamNyRDYycDlRTXREYWlXRnJlYjIzemU4UVp2VmlUemNpUEdzRXdBNWNaWllXQ3p5LWJmRUhYY3gyOWtxZ1hla3dOMHZvNHlEd21kUkdpYzhuaWE5UDd4Tlp5ck5YMVhGZ3duZm5KWFhkRlRZ?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Ретроспектива финтех-трендов 2026 года в продуктовом дизайне",
-          "description": "Обзор ключевых изменений интерфейсов финансовых приложений и роста доверия пользователей к цифровым сервисам.",
-          "source": "fintechfutures.com",
-          "favicon_char": "F",
-          "favicon_color": "#002D62",
-          "published_at": "2026-12-21",
-          "read_min": 6,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFRlbWlZQXVnX1FiQXJYNXUteFZBTGloS0x5UHdZOHVPWEJUU01NQjUtSnJJUXNwRkN2MHdGNWNFUjZOUlBQdlNFY0pIRnR2Rm1MSEpFZWQ2LTdGWkh1eWM3dUVzWWtINTR5QUI0TGlfSlp1SHB3NG5vVnctRmpQd0dxbU9xRHVCSEE0blp0NnFoUQ?oc=5"
-        },
-        {
-          "id": 4,
-          "headline": "Исследование AR-прототипов в обучении и ремеслах",
-          "description": "Анализ того, почему пользователи с трудом принимают новые интерфейсы дополненной реальности и как улучшить UX.",
-          "source": "bioengineer.org",
+          "headline": "Проблемы онбординга и роль службы поддержки",
+          "description": "Анализ того, как слабый продуктовый онбординг перекладывает нагрузку на команду поддержки. Помогает пересмотреть сценарии первого знакомства с сервисом.",
+          "source": "blog.startupstash.com",
           "favicon_char": "B",
-          "favicon_color": "#2E7D32",
-          "published_at": "2026-12-18",
-          "read_min": 5,
+          "favicon_color": "#232323",
+          "published_at": "2026-12-19",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzJNOWpFZWJQaUhBTXlNSlZSMkxBbDdqNWNVa0hBdkQyYTRYdG9jUldPc2VjbFFqbWV2RkNtNThWTkp2eTdRVHdIY1pYN1lMRGhvc3dfa3VVS3hoaEJHMDQxczVsVUZUc1pVRVMzeU9aN2FhVmdGVTg1MFZ0anhUdmdpQTZDZTR5cG55QnVpMXZSalN4QUVSdG1Da2Iwb19OSG5faVJxbDFSWWNJLXBvNlBR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXNsODl0RlBIaVlzb0V2RHl1N2hlTzlzcVFycVF5VTNnY3ktWldRanc0b0F2SkEwbXFfRW9ZdmFiRlBiTmd2ZF9lcG5kWW5BZEs5OW9vZ2tpYThEZEQ1NmJ4bTlucnQ1TWl3Y3lkNDNGSHFNYU9KSW5BVmJlRHR2QXpNX1Qwd0lYdGI3MGJleHBUTjRqNndsampwUEhseU1lTXROdGV2RGtmazJnUDR3X0REMHNrOTg4QzV3eVdrdnZZQ3FTYUE?oc=5"
         }
       ]
     },
@@ -66,40 +42,28 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 5,
-          "headline": "Авито расширил доступ к ИИ-ассистенту «Ави» на 35 млн пользователей",
-          "description": "Маркетплейс интегрировал нейросетевого помощника для помощи в поиске, сравнении товаров и оформлении услуг.",
-          "source": "ixbt.com",
+          "id": 3,
+          "headline": "Авито запустил ИИ-ассистента «Ави» для 35 млн пользователей",
+          "description": "Масштабный запуск умного помощника для помощи в поиске и выборе услуг. Важный бенчмарк интеграции LLM в интерфейсы классифайдов.",
+          "source": "itspeaker.ru",
           "favicon_char": "I",
-          "favicon_color": "#7928CA",
+          "favicon_color": "#7E57C2",
           "published_at": "2026-12-18",
-          "read_min": 4,
+          "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMktFZDFTcGRYNE1qQ28wYnd3TWRqRkszdE4tcHpqWEZzWElhSGU4Wkp5Uzg1SERzaUY5NWR4X3FMMFBOYXpHN2liVDJxWjdPamZNYlh1Wmdid2ExYjlzMVlDSTUwcHBWbFhqa2JBNzVHZnhqcWU5LUM5NXJIaFFDLXB0UHBtV3hnczl5SWlHdTJqc195aWpxRVh6RmpmdEtEakhFQ2xhOEYyNUpZdWFwSUl4VDR1MGhaQWkxdkpwTmLSAcYBQVVfeXFMT25USGpBN0pmUlIzZ0RWQ0dkeWZBY0JrLWY1RGU3Z1I0Uy0tTTNKMWxUcDlpS3E1OUkzTUFsaU5xbUZTV0VKTlNLM1FJMXlDQTVxaW5rY3FMLUM1R19GMVNJWFhJMnllSjVneGZsckhhanlHem5hMVFoYjNudTZESVZ3WmNrSW1rSGF0U1JXSXA5VHBZZUZobTFMWGVGM2lXalhkTk5GOGV5QW05T01oYjFNX3RCMkxMOWMzeHQzcjMtdktmNG5B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGhxcmxyU0kycUh1aXZ1LWRwZ3FFd1VaYUJJaFZQd25kdThQdGxGVV9iNHhTNFJTZE5nc1V0NU4yNExRc3lLYmt0b1Zpb0RyOXI5NXc5UHVJQ1VRUndRYkJOU3ZsNjA4eE9feDY4V1pVVTl3WDZydmp6LUt5d2ZveXFNUGFKSnBBck1j?oc=5"
         },
         {
-          "id": 6,
-          "headline": "Авито научит школьников безопасно выбирать услуги",
-          "description": "Платформа запускает образовательные материалы по безопасной коммуникации и управлению доступом к профилю.",
-          "source": "magadanmedia.ru",
-          "favicon_char": "M",
-          "favicon_color": "#6750A4",
+          "id": 4,
+          "headline": "Авито открыл рекламный кабинет для физических лиц",
+          "description": "Платформа расширяет инструменты монетизации и продвижения для частных пользователей. Влияет на развитие кабинета исполнителей.",
+          "source": "adindex.ru",
+          "favicon_char": "A",
+          "favicon_color": "#00AAFF",
           "published_at": "2026-12-21",
           "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81WHp5NHdCc2Q1Z3F4N25seGJEd1ZKR1YxZGRvbS1XanpORFZsb05LMTc2clYxZS1vZmoxbTYzYlFueDVvUmpiNlBuV2RsQQ?oc=5"
-        },
-        {
-          "id": 7,
-          "headline": "Алиса AI от Яндекса получила три новые профессиональные роли",
-          "description": "Обновление экосистемы позволяет использовать ассистента для узкоспециализированных повседневных и бизнес-задач.",
-          "source": "prospect.com.ru",
-          "favicon_char": "P",
-          "favicon_color": "#FFCC00",
-          "published_at": "2026-12-21",
-          "read_min": 4,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlFxdmlUcUdkT1dieGJqdjg3ZUJVOWZQS3N6TTBfRENsZmJ2V0k3aGg1X3ptUGw0aDFUMldlLVRNRGE3VFVpakszMnhTMGZ2dlVuTzduLVNxYXRmMi1mUTVJNkRjWXF2Ni1Ba3dxNlJiYUlQRE5ONUJmbDgwVnliQWVIQnZyRUJaSXhqNzdLWmVJeGEzQ3pMMUstSmQwTV8xUzBWeEpvTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RZ2VXRmRyXzE5ME1YTHFVOXFGQWtLOERMTUoxOXhzNnpYVTNDSG1fMC1JQnNiN2xVdFJEVTM1ak9wZ1FCOFFSLTFleGk0Tmw3YkZKWFNwa0hna24yS1dNNkx0cUNnbUxT?oc=5"
         }
       ]
     },
@@ -108,52 +72,14 @@
       "title": "AI для дизайнера",
       "chip_label": "AI-инструменты",
       "subtitle": "инструменты, релизы, бета",
-      "items": [
-        {
-          "id": 8,
-          "headline": "Основатели Sketch запустили Elyx — бесплатное Mac-приложение для дизайна с ИИ",
-          "description": "Новый инструмент создан специально для продуктовых дизайнеров, желающих интегрировать нейросети в рабочий процесс.",
-          "source": "9to5mac.com",
-          "favicon_char": "9",
-          "favicon_color": "#000000",
-          "published_at": "2026-12-17",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MZ3pZemNaS3VZTTVjVkNfRk81b0RCUmhCVEJfU01VVU5nZFNCc0hyYXM2WEtVeFJ0SU1hSkRJQWNlSjRNQW5OWE1pZzM4S0pEbWctLVdNX1VjRlVtX1dDUUp6dC1HWEdvd1BxZQ?oc=5"
-        },
-        {
-          "id": 9,
-          "headline": "Как ИИ-инструменты меняют визуальный контент в электронной коммерции",
-          "description": "Обзор того, как генеративные модели влияют на создание промо-материалов и карточек товаров на маркетплейсах.",
-          "source": "thehypemagazine.com",
-          "favicon_char": "T",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-21",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1BpTmZVYXBoTzMyV0ZMZl9VTFQwRlduSjk5Vmxsbm1EUEo2Si1CMkFTWjFQTi1RT09HNHBiVkc1YWpLRmF5QnZYVXVLbjg0ZF90UGhFM3oxQmZfem1EVmlkOHZ5TlVWVHlIV2xhdk9BQjJKSTRjeUhGWldRR0ZJdmU2akUtVUU1SjI3YUpfSVBVZHFQZzRVV1lySnU5NnJxRExPeA?oc=5"
-        }
-      ]
+      "items": []
     },
     {
       "id": "mp",
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 10,
-          "headline": "Обзор ИИ-инструментов для оптимизации операций в ecommerce",
-          "description": "Анализ логистических и пользовательских решений на крупных платформах для автоматизации рутинных процессов.",
-          "source": "thehypemagazine.com",
-          "favicon_char": "T",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-21",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://thehypemagazine.com"
-        }
-      ]
+      "items": []
     }
   ]
 }
