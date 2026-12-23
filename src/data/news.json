@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:01:27",
+  "updated_at": "2026-12-23T05:01:16",
   "next_issue_at": "2026-12-24T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,27 +11,15 @@
       "items": [
         {
           "id": 1,
-          "headline": "Якоб Нильсен выпустил итоговый UX-дайджест за год",
-          "description": "Разбор главных трендов в исследованиях пользовательского опыта и актуальных требований к интерфейсам. Важно для понимания вектора UX-индустрии.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6700",
-          "published_at": "2026-12-21",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WeWxwM25zb3B0N2g3WFVHRnZ6cUpYZmtCdnJVQ2ZYcjIxbExveWZtQnVnUEhyc0Y1dEhUM3MydTl0TmR4dGJtQ2EtTkJFUGcxYWZWTlhTeVNjc3dKamRReVQ5YXhtV0c3N3c?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Проблемы онбординга и роль службы поддержки",
-          "description": "Анализ того, как слабый продуктовый онбординг перекладывает нагрузку на команду поддержки. Помогает пересмотреть сценарии первого знакомства с сервисом.",
-          "source": "blog.startupstash.com",
-          "favicon_char": "B",
-          "favicon_color": "#232323",
-          "published_at": "2026-12-19",
+          "headline": "Тренды travel-приложений на рынке США",
+          "description": "Обзор ведущих разработчиков мобильных приложений для путешествий. Полезно для анализа UX в сфере бронирования и услуг.",
+          "source": "whatech.com",
+          "favicon_char": "W",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-22",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXNsODl0RlBIaVlzb0V2RHl1N2hlTzlzcVFycVF5VTNnY3ktWldRanc0b0F2SkEwbXFfRW9ZdmFiRlBiTmd2ZF9lcG5kWW5BZEs5OW9vZ2tpYThEZEQ1NmJ4bTlucnQ1TWl3Y3lkNDNGSHFNYU9KSW5BVmJlRHR2QXpNX1Qwd0lYdGI3MGJleHBUTjRqNndsampwUEhseU1lTXROdGV2RGtmazJnUDR3X0REMHNrOTg4QzV3eVdrdnZZQ3FTYUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHg5dTZRWGdfdTBwS2pJdThNOEJ1SE9NMHd5MUdmSkF1b2NCWXAtV29PaEVNQzBabk1qZUp0MF9ZT0wwR3J6a0VlWE1YVC1Wa01XM2ZTRDJJZm1CdTdPd3VQOFB0c3kxN29UUDVRc0puSGwtRVpWTUd4WTBDb3JxVkE2MU9qWGc3WU5WR1dzd0lTUlRnU016by1Jd3p0VHgxZC1iQnZXa053dnfSAasBQVVfeXFMUER4OXU2UVhnX3UwcEtqSXU4TThCdUhPTTB3eTFHZkpBdW9jQllwLVdvT2hFTUMwWm5NamVKdDBfWU9MMEdyemtFZVhNWFQtVmtNVzNmU0QySWZtQnU3T3d1UDhQdHN5MTdvVFA1UXNKbkhsLUVaVk1HeFkwQ29ycVZBNjFPalhnN1lOVkdXc3dJU1JUZ1NNem8tSXd6dFR4MWQtYkJ2V2tOd3Z3?oc=5"
         }
       ]
     },
@@ -42,28 +30,40 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 3,
-          "headline": "Авито запустил ИИ-ассистента «Ави» для 35 млн пользователей",
-          "description": "Масштабный запуск умного помощника для помощи в поиске и выборе услуг. Важный бенчмарк интеграции LLM в интерфейсы классифайдов.",
-          "source": "itspeaker.ru",
-          "favicon_char": "I",
-          "favicon_color": "#7E57C2",
-          "published_at": "2026-12-18",
+          "id": 2,
+          "headline": "Яндекс тестирует функцию доступа в парадные без домофона",
+          "description": "Новый сценарий для курьеров и пользователей упрощает доставку в жилые дома Санкт-Петербурга. Важно для логистики сервисов.",
+          "source": "fontanka.ru",
+          "favicon_char": "F",
+          "favicon_color": "#FEE12B",
+          "published_at": "2026-12-22",
           "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGhxcmxyU0kycUh1aXZ1LWRwZ3FFd1VaYUJJaFZQd25kdThQdGxGVV9iNHhTNFJTZE5nc1V0NU4yNExRc3lLYmt0b1Zpb0RyOXI5NXc5UHVJQ1VRUndRYkJOU3ZsNjA4eE9feDY4V1pVVTl3WDZydmp6LUt5d2ZveXFNUGFKSnBBck1j?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JQUFyYWM4c1J2M2t6M0ZDNmFvRktzWUNtamN5dEtSb1VrRGt6bHZaOVU4UDdJRXFSemdTTWY3MlB2T3JIM0VBRDVoeTVOQXNPV0VlZWpkQQ?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Яндекс запустил площадку для тестирования новых функций Поиска",
+          "description": "Компания предложила пользователям тестировать экспериментальные фичи интерфейса. Хороший пример раннего доступа к продукту.",
+          "source": "seonews.ru",
+          "favicon_char": "S",
+          "favicon_color": "#FFCC00",
+          "published_at": "2026-12-22",
+          "read_min": 3,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGQwSW9zc1ZKS2RJTVVRVmMteHU5MFV4WExFa29UUDcxekczWTJNTVVDSGpjdV9Wa1l4U0RiWXRSMUswSnFZWENpbEs0czNWT1YwbWk0N1E2LWNLUUNjeUtvS1BQa0l2NHcwTmF0UmRuUnYzVnYyY0NWYmp2cXNFTVJYd0hXOVJ4QmR4cnZGR1NUMDVzTm9VejlYZ1ZySmxQ0gGjAUFVX3lxTE85VjdPWVRSdmd0dFRjYXJKcVRHeTRwTmJFNG8zRjNmYUNKR0EwWk1Sb1d2RldOZWs4ekJuRHZPUlVWbk5PaWY1OHpJRTZLTjhJSTFfMGZuWVZ4djVKM3RoRXZ1cUpSVFkyQkpWX2Q5V0g5RldiekhpQmFCb3p6cHlHTlNxTW42c3lMbkRlMU1iOFp3ZWM5TFRoY2FqUDJ3TlNqeEU?oc=5"
         },
         {
           "id": 4,
-          "headline": "Авито открыл рекламный кабинет для физических лиц",
-          "description": "Платформа расширяет инструменты монетизации и продвижения для частных пользователей. Влияет на развитие кабинета исполнителей.",
-          "source": "adindex.ru",
-          "favicon_char": "A",
-          "favicon_color": "#00AAFF",
+          "headline": "Авито запускает образовательные инициативы по безопасности",
+          "description": "Платформа обучает пользователей безопасному выбору услуг и защите профиля. Важный кейс для доверия и безопасности на маркетплейсах.",
+          "source": "magadanmedia.ru",
+          "favicon_char": "M",
+          "favicon_color": "#7E3DC6",
           "published_at": "2026-12-21",
           "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RZ2VXRmRyXzE5ME1YTHFVOXFGQWtLOERMTUoxOXhzNnpYVTNDSG1fMC1JQnNiN2xVdFJEVTM1ak9wZ1FCOFFSLTFleGk0Tmw3YkZKWFNwa0hna24yS1dNNkx0cUNnbUxT?oc=5"
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81WHp5NHdCc2Q1Z3F4N25seGJEd1ZKR1YxZGRvbS1XanpORFZsb05LMTc2clYxZS1vZmoxbTYzYlFueDVvUmpiNlBuV2RsQQ?oc=5"
         }
       ]
     },
@@ -72,7 +72,68 @@
       "title": "AI для дизайнера",
       "chip_label": "AI-инструменты",
       "subtitle": "инструменты, релизы, бета",
-      "items": []
+      "items": [
+        {
+          "id": 5,
+          "headline": "Houseify.ai: инструмент дизайна интерьеров с учетом бюджета",
+          "description": "AI-платформа для генерации планировок и дизайна под заданную стоимость. Интересный кейс применения ИИ в сфере ремонта и услуг.",
+          "source": "indystar.com",
+          "favicon_char": "I",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-22",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTFNYZnBnTy1zWjFJTHpuMnEtdlAzaG5JSmIzRWU3eE5hdzFfaTJuMnVySWFmT0F5U2FEdTRVMnNwZndaTnRMQUwtU2tIM2swZVJmdTVwRkdBVTEyMmRmY2xJMHlxNndkSkt4eWpLeGRFQ3hiX1JVTzd1Mi04MXFLUGI1TTliMWszdmYwUmZRdUtlNFlscEtFVktoYlE3V2dWUEVsUVBjVVhkUV9RTTctNURZOUpFOWZ3Q0d3WEoxRi16THhYR25LNHRJTVo?oc=5"
+        },
+        {
+          "id": 6,
+          "headline": "Anthropic анонсировала Claude Opus 5.6 и Sonnet 5.6",
+          "description": "Обновление линейки языковых моделей с улучшенными возможностями анализа кода и интерфейсов. Полезно для продуктовых задач.",
+          "source": "anthropic.com",
+          "favicon_char": "A",
+          "favicon_color": "#D4A373",
+          "published_at": "2026-12-21",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5"
+        },
+        {
+          "id": 7,
+          "headline": "Vertical привлекает $15 млн на AI-инструменты для инженеров",
+          "description": "Стартап создает ИИ, который помогает редактировать дизайн прямо в существующих рабочих инструментах. Тренд на интеграцию ИИ в софт.",
+          "source": "superpowerdaily.com",
+          "favicon_char": "S",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-20",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm1WeERQdmtCV2FMR3hTTE5WOUFKbGowakhvRVMycEs1WndncC1tUHdOVndUcWdHU0R0VFpMckpqcV9BLXVQTzhqRWJMakVHXzJUWHJNTjl2Uk5fRjEwSXIyVi1uYlF0T09ubjBGeHhSQzRQNG9fTnpWN0tQUXpsdDBmVmJodnlWMkRRbVhlbkFxbF9JYzhfaGFZXzJMOFhIVUZEVDBfNnBocE9kdkJfNk84a29UazloeVBRUm8ybGlfOGs?oc=5"
+        },
+        {
+          "id": 8,
+          "headline": "Anthropic запускает Claude 3D Builds в бета-тестировании",
+          "description": "Новый инструмент позволяет проектировать, симулировать и экспортировать физические объекты через ИИ. Расширение границ генеративного дизайна.",
+          "source": "opentools.ai",
+          "favicon_char": "O",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-22",
+          "read_min": 4,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDR1aFZYUU5Ub3Q5Qm9SSlhGTUFrbld5RVRtU09OMDhpOWdrNjh4MmY1QlYxdkhnMV9wNWZOSTJxMUVGWEVaWjI2aVh5aF9WQ3B1NVlvMXZJTE9yWFlveXZwV0l2bXk1S2FsMFVsOEpGMnNhSk1seVZ5Sk9La2xDMWRldVVQUmtsSFhhcQ?oc=5"
+        },
+        {
+          "id": 9,
+          "headline": "Обзор лучших AI-инструментов для переноса Figma в код",
+          "description": "Подборка актуальных решений для автоматической конвертации макетов интерфейсов в рабочий код. Ускоряет процесс дизайн-систем.",
+          "source": "analyticsinsight.net",
+          "favicon_char": "A",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-20",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTlVFMVlYTlNkb2ViSTJCa09hNmdSSHZSNE43Z2w2WjRXbEtQODdjT0psVzNIV21iandrTEVZUEw3Z1U1alI0MnBiQlgtVlBUc2xlU0M4bHdFU3hnUTBrblJla2t1X2c3amlENEJwWV9tcGRPTDUwOVlPdWpDUUU2TWtNdXhCQVRmWGJaQmhuZGxKQ0VWZ0ZhWlVXdlltYjhaRDJiQTlqaGVRZTDSAbgBQVVfeXFMUGJRMHhsQmhZZkFIODBNMUdiWDBVX19ibWkyTW82Q1VOVWRnT3BrN0o1UjdnbUZtZmNPSFp1LURkamthOEE4Qk5Vckdra0s5dUw3VjJ3cUNoVnlQX3VYZzdjLUF4Q3JNc1JaVnlhU3R6NVNCSU5sbDdUMFA4YXBENmFyWjZ3QWtIVU5LTHhGcU5NVUdqWmluNVJ0NXE2dFI5R3VaXzQtMU44OTlJYnFqYTJvSHlLZUpaSQ?oc=5"
+        }
+      ]
     },
     {
       "id": "mp",
