@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:09:55",
+  "updated_at": "2026-12-25T05:01:14",
   "next_issue_at": "2026-12-28T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -12,38 +12,50 @@
         {
           "id": 1,
           "headline": "Главные тренды веб-дизайна 2026 года",
-          "description": "Обзор ключевых визуальных и продуктовых тенденций, определивших облик цифровых интерфейсов в уходящем году.",
-          "source": "creativebloq.com",
-          "favicon_char": "C",
-          "favicon_color": "#E53935",
+          "description": "Обзор ключевых визуальных и продуктовых тенденций, определивших развитие интерфейсов в уходящем году.",
+          "source": "fox26medford.com",
+          "favicon_char": "F",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-22",
-          "read_min": 5,
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGxvVHpSNnZpc1JZX0pRNUVObW40YzdGR1RJS0ZsdnNtTV9iOG5OeWxsRlpOOFlxTnlJa1duelROZlByejJUODRsRU9DUldlWlc1RVdQNHpndENXaUQxSHpQbHJiZnBLaVV5QzEzUmpmc2I1M3puRkUyYWg1c0xDTEV2VldjZ2dDbkhFbENjdEZNR2N4LTJWbA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVVRTVYtRFpTTEhjYWQ3bUN4QWh2S2ZxVnN4V1RoeDAzaHREcW5FcWJZNVkwR3pFZmtmc2J5MFNDbWk4Wi0tY2JGTTZIMDlZVVpZVHpGWHN0NVBuaU8xZjN6Q0dyWnN5SW02VXFHSFdFMDdNTEw1TENXc3RFTlBQNEswU3FRYXllQm1XWU9EYjM2elJhWGxfSlBfSnJuUDJ2eWpPcEh5NmFVNWRuc1FYcTRPbHpxZXZzX3pQaTB3?oc=5"
         },
         {
           "id": 2,
-          "headline": "Обновление Tencent Design Ardot: слои и экспорт кода",
-          "description": "В инструменте появился сложный многослойный редактор и функция экспорта кода, ускоряющая работу продуктовых команд.",
-          "source": "news.lavx.hu",
-          "favicon_char": "N",
-          "favicon_color": "#1877F2",
-          "published_at": "2026-12-23",
-          "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUE3NlZtbGZRemFwWVEwNVBZTzc0WWU5TDhTSk1jUzFHcnBHNEFxU25DNHhfbFZScHVEWWZnQk4xOXJ3WU04cG01U0lxREhRdEhnbzFQZzVXb2RGd3BQbWtmUjdLRjFhTlZyRTMxYVNqSGJNUVgxYThfZ2swclNiZ090OWpzUFR1NDVWQnlQMjVheDcwNVNuYmVXNEN1ZjVFbUJkMk1WS3FDemc?oc=5"
+          "headline": "Креативные тренды графического дизайна на 2027 год",
+          "description": "Изучаем новые визуальные подходы: от «теплых» и нестандартных сетчатых решений до заимствованных стилей.",
+          "source": "creativebloq.com",
+          "favicon_char": "C",
+          "favicon_color": "#F47920",
+          "published_at": "2026-12-22",
+          "read_min": 5,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX2FRa1FkTWFtOVg4eDlVb0h0TE13dUFhNHVNcWw1a1JwcXhVTl9xNEp3eG5iTHFOazg1dWZiaHZFUmVpaDlFVUdlcThLQzhCdHpzRUlwQ0JZYzBaejRTeVVyc1ZtMmZzeElXcjQ1SW9VYmFPMWVWLThGT1dfYTBlTlAxTDZtYW9JZG9V?oc=5"
         },
         {
           "id": 3,
-          "headline": "UX-дайджест Якоба Нильсена: борьба с монокультурой интерфейсов",
-          "description": "Эксперт анализирует проблемы ИИ-инструментов, метрики использования и тренд на отход от шаблонных UI-решений.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6700",
-          "published_at": "2026-12-21",
+          "headline": "Отказ от классических логотипов в брендинге",
+          "description": "Анализ тренда 2026 года, когда айдентика брендов стала строиться на гибких системах, отодвигая лого на второй план.",
+          "source": "creativebloq.com",
+          "favicon_char": "C",
+          "favicon_color": "#F47920",
+          "published_at": "2026-12-23",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeTBuYTdJc0FLcGNKOFV5c2wxZlk1YVI0M05TSlhWdm1XSHE2SEhlWU5zemhxVVdxRVJzTVYxbzlTal9NWTJ6U0JlVGVvbUlDQV9nZDJKS2NMUHV0V3N2QlJ4MU1iTURSdVgzVkdlbjdYeUdLUlRqSElPenVxYlhjTUl6Vmt4dzU0VWZrT1o0RzlGNU5VRktJNmV2TWNCRFBPVFE?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "Итоги 2026: главные ошибки и победы в дизайне",
+          "description": "Мнения креативных лид-дизайнеров о том, какие решения оправдали ожидания, а какие привели к засилью шаблонного ИИ-контента.",
+          "source": "creativebloq.com",
+          "favicon_char": "C",
+          "favicon_color": "#F47920",
+          "published_at": "2026-12-23",
           "read_min": 6,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WeWxwM25zb3B0N2g3WFVHRnZ6cUpYZmtCdnJVQ2ZYcjIxbExveWZtQnVnUEhyc0Y1dEhUM3MydTl0TmR4dGJtQ2EtTkJFUGcxYWZWTlhTeVNjc3dKamRReVQ5YXhtV0c3N3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGxvVHpSNnZpc1JZX0pRNUVObW40YzdGR1RJS0ZsdnNtTV9iOG5OeWxsRlpOOFlxTnlJa1duelROZlByejJUODRsRU9DUldlWlc1RVdQNHpndENXaUQxSHpQbHJiZnBLaVV5QzEzUmpmc2I1M3puRkUyYWg1c0xDTEV2VldjZ2dDbkhFbENjdEZNR2N4LTJWbA?oc=5"
         }
       ]
     },
@@ -54,9 +66,9 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 4,
-          "headline": "Яндекс тестирует функцию автоматического доступа курьеров в парадные",
-          "description": "Новый сервис интеграции с домофонами упрощает доставку в Санкт-Петербурге, влияя на UX всего процесса получения заказа.",
+          "id": 5,
+          "headline": "Яндекс тестирует автооткрытие дверей для курьеров в Петербурге",
+          "description": "Новая функция позволяет курьерам проходить в парадные без звонка в домофон, улучшая скорость доставки и UX сервиса.",
           "source": "fontanka.ru",
           "favicon_char": "F",
           "favicon_color": "#FC3F1D",
@@ -66,28 +78,16 @@
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JQUFyYWM4c1J2M2t6M0ZDNmFvRktzWUNtamN5dEtSb1VrRGt6bHZaOVU4UDdJRXFSemdTTWY3MlB2T3JIM0VBRDVoeTVOQXNPV0VlZWpkQQ?oc=5"
         },
         {
-          "id": 5,
-          "headline": "Авито подвел итоги тестирования встроенного ИИ-ассистента",
-          "description": "Платформа оценила результаты внедрения искусственного интеллекта для помощи пользователям в создании объявлений и чатах.",
-          "source": "primamedia.ru",
-          "favicon_char": "P",
-          "favicon_color": "#7E57C2",
-          "published_at": "2026-12-21",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pZ1UxUHl3RnZyLTFkNmhfQVBfT1MwWUVmbFEtOWdRSDlGaXhCSnc4Ym9idk4xU2pFVXNRZEoxMmVFY1lpNVlhbGFPSQ?oc=5"
-        },
-        {
           "id": 6,
-          "headline": "Яндекс Такси отменил доплату за детские бустеры",
-          "description": "Сервис изменил тарифную политику и интерфейс выбора опций поездки с детьми, сделав детские удерживающие устройства бесплатными.",
-          "source": "vvmvd.ru",
-          "favicon_char": "V",
-          "favicon_color": "#00A8FF",
-          "published_at": "2026-12-23",
-          "read_min": 2,
+          "headline": "Авито открыл рекламный кабинет для физических лиц",
+          "description": "Платформа расширяет инструменты монетизации и продвижения, позволяя частным пользователям запускать рекламу.",
+          "source": "adindex.ru",
+          "favicon_char": "A",
+          "favicon_color": "#792EC0",
+          "published_at": "2026-12-21",
+          "read_min": 3,
           "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEdPcDZPSlRBZ1ZZN2JoV1hUcHhkSWt2Yks5OTk5eGRjamU0ZDVWRmJoWER5UVlpWlZpcThyUUl4ZHhibDZhM0xiVHF4WGNFTnI3LVdPS1FvTTkxdTZWb3hMOHp4cHlwaXh5Mzd2bmlURmJOUDQ0aHp5QVFJTG1BUHF3U3VIVVdDejFqX1QybzFUcU4wSFFIRWpmb1RINVhwcTVnVTFEWE9hZzlX?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RZ2VXRmRyXzE5ME1YTHFVOXFGQWtLOERMTUoxOXhzNnpYVTNDSG1fMC1JQnNiN2xVdFJEVTM1ak9wZ1FCOFFSLTFleGk0Tmw3YkZKWFNwa0hna24yS1dNNkx0cUNnbUxT?oc=5"
         }
       ]
     },
@@ -99,39 +99,15 @@
       "items": [
         {
           "id": 7,
-          "headline": "Anthropic выпустила бету 3D-инструментов в Claude для прототипирования",
-          "description": "Нейросеть теперь позволяет проектировать, симулировать и экспортировать физические объекты, расширяя границы генеративного дизайна.",
-          "source": "opentools.ai",
-          "favicon_char": "O",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-22",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDR1aFZYUU5Ub3Q5Qm9SSlhGTUFrbld5RVRtU09OMDhpOWdrNjh4MmY1QlYxdkhnMV9wNWZOSTJxMUVGWEVaWjI2aVh5aF9WQ3B1NVlvMXZJTE9yWFlveXZwV0l2bXk1S2FsMFVsOEpGMnNhSk1seVZ5Sk9La2xDMWRldVVQUmtsSFhhcQ?oc=5"
-        },
-        {
-          "id": 8,
-          "headline": "Обновление Open-Source AI-инструмента для UI/UX дизайна до версии 2.0",
-          "description": "Популярный на GitHub проект получил масштабное обновление интерфейса и функционала для быстрой генерации макетов.",
-          "source": "blockchain.news",
-          "favicon_char": "B",
-          "favicon_color": "#121212",
-          "published_at": "2026-12-24",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PM1dxajlmZ1ZkUElxajh2dFh0WDdxNER1SW1obDNrNGl5NlVncnJ4RG55UlYzbUJKcmpQaU5PNXAyVHlVZWVHUkoyUXU5Vk5jRHNIMTFvZkVSd0VmN01tVVlwQlhhU2psUHlPcWxpeWE1RUFCWm9NRldWeG4?oc=5"
-        },
-        {
-          "id": 9,
-          "headline": "OpenAI представила новые возможности модели GPT для разработки интерфейсов",
-          "description": "Компания анонсировала инструменты, призванные ускорить рутинные задачи разработчиков и продуктовых дизайнеров.",
-          "source": "ascii.jp",
-          "favicon_char": "A",
-          "favicon_color": "#00A67E",
-          "published_at": "2026-12-22",
+          "headline": "Почему LLM-визуализации требуют строгого управления данными",
+          "description": "Разбор проблем генерации графиков с помощью ИИ и важность чистоты данных для получения релевантных интерфейсных инсайтов.",
+          "source": "gamedev.net",
+          "favicon_char": "G",
+          "favicon_color": "#000000",
+          "published_at": "2026-12-21",
           "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrb2RKdGdrUngxVGxOTm5MQU10aGtpZzNZN0d0X0Q5S2xzTUdFeGlxSXJDMnhCVzE0d19nbFBmRFVuYkVHdHd0UGoyOVZ5VHc5U2NmdVNCZXg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQalYtTDFoUmg2aGpXMHlOc2R4d1ZPZnp1OWVieFJMa053N0hnUzZlaERJeTBIU0U1UnZLSEtBMmtRa2NTTm9JbmRzTXJQRjQ0UUVPc2JrYTBuT1hsaUhNbHZxMDNval96ZVpJRzQ1UWsxaXIyWTcxM1NRcUZyX0xWenhGbnVTUDg1YUJuSjdMbHFYQWdoSUVzWWQtcmFzTlpfSTNUcQ?oc=5"
         }
       ]
     },
@@ -142,28 +118,16 @@
       "subtitle": "решения из больших платформ",
       "items": [
         {
-          "id": 10,
-          "headline": "Итоги года: как ИИ изменил UX двухсторонних платформ в 2026",
-          "description": "Анализ того, как маркетплейсы переосмысляют поиск, метчинги и онбординг с помощью генеративных интерфейсов.",
-          "source": "semiengineering.com",
-          "favicon_char": "S",
-          "favicon_color": "#336699",
+          "id": 8,
+          "headline": "Роль инфраструктуры в построении доверия на платформах",
+          "description": "Опыт создания надежной цифровой и физической основы для двухсторонних маркетплейсов и сервисов.",
+          "source": "arageek.com",
+          "favicon_char": "A",
+          "favicon_color": "#2D6232",
           "published_at": "2026-12-22",
-          "read_min": 6,
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FSS10WmVrckItYUQ5MkNxRUNlc3NhUFFSU0t6LTBjZW1LZzA5MEtNT0dvUnNRRzJldzYtUUpNYWtwTWNaMUVYNTJnbDVrRXZFZ0NBY2kzNjB2bGpOQzY1VlJJOEZyNlRyc25SUGgtVG4yOTVkQy1sT3c3dF83dw?oc=5"
-        },
-        {
-          "id": 11,
-          "headline": "CJ THE MARKET масштабирует применение ИИ в онбординге",
-          "description": "Крупный маркетплейс внедряет алгоритмы для персонализации пользовательского пути и улучшения клиентского опыта.",
-          "source": "nbntv.co.kr",
-          "favicon_char": "N",
-          "favicon_color": "#FF3366",
-          "published_at": "2026-12-23",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3RWgxSnZaWkkwSmZjay02ZWlKbGdZVkcyNFVwWWNRUlIwVmY2RlpuM3UtWmpzdjh6Nmk4c2NTSEhXZnd1QU9Ec0dtY1E4S2lBd1owVVFYcVA2UWZEX1lqTVNyWTdEa1FsdEZUUk0yUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1FRbm4wamo4NWVsOTB6cFlvZ3VwTXIzcUROZ0lMRU4wVDJ3Qldadzdnd2NFcUJ4ZzhmdDB0czNISC1TNk1yN2xDekRONUxzbFRZcWhuWUNRTnhoMGxvMlJ6OFhuc0FiSnBTcTBPTmo1Y2ZWTVBHNUQ2a2dySHNIck9zdmNaMU1Icy1SOTVfdldxcWE1WHltX1RrYw?oc=5"
         }
       ]
     }
