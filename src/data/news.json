@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:01:19",
+  "updated_at": "2026-12-28T13:56:42",
   "next_issue_at": "2026-12-31T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,75 +11,39 @@
       "items": [
         {
           "id": 1,
-          "headline": "Тренды программной архитектуры и дизайна на 2026 год",
-          "description": "Обзор ключевых технологических и архитектурных тенденций. Помогает продуктовым дизайнерам учитывать системные ограничения.",
-          "source": "infoq.com",
-          "favicon_char": "I",
-          "favicon_color": "#002B49",
-          "published_at": "2026-12-24",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04UDZzaXZPemp0ZVRsTW4wMWFwRUk3TldxM0FPbEV1dTl0X1VncFNNcl9uZTk2NExUaXIwaDUza3BtUGgyWUs0bnhqUWw3bEZrM3prdXZGZ1VJMkh3VUxFaU15ZFktXzg?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "SaaS UI Design: 10 примеров интерфейсов и лучшие практики",
-          "description": "Подборка паттернов для B2B-сервисов. Полезно для проектирования сложных рабочих пространств и дашбордов.",
+          "headline": "Паттерны карточек в веб-дизайне",
+          "description": "Разбор того, как Card UI доминирует в современных интерфейсах. Полезно для проектирования каталогов услуг.",
           "source": "designmodo.com",
           "favicon_char": "D",
-          "favicon_color": "#FF3366",
-          "published_at": "2026-12-24",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVUElGREpLUDJHaW51eXBzMHhvLUt5bkNXY2JtQWFqc2Nob0ZIbFpiNDBfd2Vackc0M2tGbFNRR2R1LUhyMk1Oa1ozYXpwbXhNRENCSVU4YVI?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Паттерны карточного UI в современном веб-дизайне",
-          "description": "Анализ того, как карточки доминируют в интерфейсах. Важно для создания удобных каталог-страниц и выдачи услуг.",
-          "source": "designmodo.com",
-          "favicon_char": "D",
-          "favicon_color": "#FF3366",
-          "published_at": "2026-12-25",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41cEUwRG5LQ2V6WUdTUUhVUHktN3pYb2VJWFVrd0FHM3B2X1luT0NxTXF1RTFhUHl4ams1Skc5OVRibUlIQTJaRXI3bXJtREZpanYxcHhEWFRZSUk?oc=5"
-        },
-        {
-          "id": 4,
-          "headline": "Дизайн форм регистрации: лучшие практики и примеры",
-          "description": "Разбор проектирования полей ввода для конверсии. Помогает снизить процент брошенных анкет при онбординге.",
-          "source": "designmodo.com",
-          "favicon_char": "D",
-          "favicon_color": "#FF3366",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-25",
           "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CZk5nbFBRbXJlNnFPODRxTW9TLVZGS3lfNXBlZEJMTkIzX1RjZkxLQ2E0bnJKT196UWZVSFVXMEJoRkRKQ2FnTFVPRXdIUjgt?oc=5"
-        },
-        {
-          "id": 5,
-          "headline": "Вкладки в веб-дизайне: примеры и код виджетов",
-          "description": "Обзор паттернов табов для эффективной организации контента на экранах мобильных и десктопных устройств.",
-          "source": "designmodo.com",
-          "favicon_char": "D",
-          "favicon_color": "#FF3366",
-          "published_at": "2026-12-24",
-          "read_min": 3,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZDF0dGdEUFFSLUxZRjF4QVNzWlF2RTBUaXlCdHp0N04zQWc4VmlKaktyVmdsRUV6eVBMZTFFTnhYa0lDTmZZanc3ZVpNc1NxNVE?oc=5"
         },
         {
-          "id": 6,
-          "headline": "Проектирование финансовых продуктов для африканского рынка",
-          "description": "Опыт создания доверия и удобных цифровых кошельков. Кейс инклюзивного UX для специфических аудиторий.",
+          "id": 2,
+          "headline": "Проектирование финансовых продуктов в Африке",
+          "description": "Опыт создания цифровых кошельков, которым доверяют пользователи. Важные инсайты по доверию и UX.",
           "source": "businessday.ng",
           "favicon_char": "B",
-          "favicon_color": "#006633",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-26",
-          "read_min": 6,
+          "read_min": 5,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUo0TmxHWkw1UkF2V09VaFJuS2I4MzFIbi13YVRvWWczWHR5ek5YMnBXSVBUVXYyckFkNUFQWEJNOHI0UmlXSFZUR0p1WlN4WDRucTZUaG1zaWdGNjBhSm1iaWQ1QTgwUzBPZ3ZXcXlreFZqNXdyZG9wcEp1cTAxWFBwcHh5YXo2MUpST05TMm1WM0NtdHI2a1Z0eUJnVFlWR3RySFRyLUxpb2JUcVU1a3ZDNkRkT0ZfUXNoOERKYzk2ZGdPeHc?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Почему пользователи бросают медицинские приложения",
+          "description": "Исследование причин оттока аудитории и способы повышения вовлеченности через продуктовый дизайн.",
+          "source": "bignewsnetwork.com",
+          "favicon_char": "B",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-25",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVdwcGE3RFQ2TjB1LVkxdW1fdjkyWE5fbXh1WFlGZGxvZmVsd2tHTjlzZV94cFNXeFJWaEJNcFJ6NWFlbkRXN0dZWE1CRndHYWpSb2Q1ckFmZVVad0REQjFrckxBMTZPekpkMGNvOWRjOWNUSllGU00tZ0UzY3BiNVdoNmxWbHlhazFDa0NyTTA0MldMdmNud3JpbHBpMmVlZUhwYjZ3VEFJTi1r?oc=5"
         }
       ]
     },
@@ -90,40 +54,28 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 7,
-          "headline": "Авито Услуги: спрос на ИИ-поздравления вырос почти вчетверо",
-          "description": "Анализ новых потребительских трендов на маркетплейсе услуг. Помогает адаптировать категории под сезонный спрос.",
-          "source": "eaomedia.ru",
-          "favicon_char": "E",
-          "favicon_color": "#7B1FA2",
+          "id": 4,
+          "headline": "Авито Услуги: рост спроса на ИИ-поздравления",
+          "description": "На платформе зафиксирован многократный рост заказов на услуги с использованием генеративного контента.",
+          "source": "primamedia.ru",
+          "favicon_char": "P",
+          "favicon_color": "#7E32F9",
           "published_at": "2026-12-28",
           "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOZkU1WE55aC1FVl9kemhQV1pmMC1fZ3U2cW1BNWxyZjJhWE1LbTI1TXRBWTUwc1FmbW8wYzNuZkJPdnNJcjI3Ng?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iY3pHMlJJX3pydEp0ZzNLWU1hMHdpdzBLeVBhYXBrTWN4YjBNM2duWXF2OHZwaGdSUWRFWEZoVmQ5aWtNZkNQZzZnMA?oc=5"
         },
         {
-          "id": 8,
-          "headline": "«Алиса AI» в «Яндекс Браузере» научилась оплачивать счета",
-          "description": "Интеграция голосового ИИ-агента в пользовательские сценарии. Важный ориентир для автономизации сервисных платформ.",
+          "id": 5,
+          "headline": "Алиса AI научилась управлять Яндекс Браузером",
+          "description": "Голосовой ассистент теперь может выполнять сценарии от Госуслуг до оплаты счетов, меняя UX взаимодействия.",
           "source": "3dnews.ru",
           "favicon_char": "3",
-          "favicon_color": "#CC0000",
+          "favicon_color": "#FFCC00",
           "published_at": "2026-12-25",
           "read_min": 4,
           "is_ui_update": true,
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TR2dGdHdCLUJodzdtdnNmTHVDMG5qMGRoaE9Gdm1fTWxMUTAwUVFpR05NQUI4WjNWS3QzV0FXd1FXeWtBTmdtci1ITldhWHZNN2g2b2hWbGV3RTA2MWNXeEt4QUZfcUotVVpoeFpjU1p5S2NmYkJkU2Q0NlTSAYIBQVVfeXFMTm84NkVsd2NWcndKRmREcllwbmZoRUhpQy1yZXp2dzVSZjU0ZXpXOVlwX0VuX1FSNnVKZlRtQzMzTVpOZTg4dkJwbUJvdERuNFpUMDRCTXJTTU1hSVd4R1cwcTYtWmdIeHVvR1RZRkE4LVplcC01WnFjOEI0U1p3SWNJZw?oc=5"
-        },
-        {
-          "id": 9,
-          "headline": "Авито назвало ресейл словом года в категории «Мода и стиль»",
-          "description": "Трендовое позиционирование сегмента на платформе. Влияет на развитие разделов б/у товаров и услуг.",
-          "source": "reporter63.ru",
-          "favicon_char": "R",
-          "favicon_color": "#333333",
-          "published_at": "2026-12-24",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1FRUUxBdl9uaGt1cGJmLTlyTGFlZDhWeHAxa1BPdS1nbjdDbEpjQ1hBRUpEWTdKd3V6bTIyNVZGeWxQX1Q3d0RkTWlRVWdTaHloMzRyZFlwSDJaLW94UlZXLWhGMHM4YWlHZzk1Q19scjY4YTVodl91dW1ZTHV5cnM3R01DRFYwMXRJbmkxbm03WFZsOVQ3T1ZXX3FJY2FpcWduX3d3?oc=5"
         }
       ]
     },
@@ -134,76 +86,16 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 10,
-          "headline": "Лучшие AI-инструменты для UI-дизайна в 2026 году",
-          "description": "Сравнение 5 популярных платформ на одинаковом брифце. Полезно для выбора генеративных инструментов в команду.",
-          "source": "felloai.com",
-          "favicon_char": "F",
-          "favicon_color": "#1890FF",
-          "published_at": "2026-12-27",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UWEtUFMya0MtNWt5eVdVUkIxclB1OGhpd1EzRVlPX0VscVdzSE1QVW5FRnZQYndST0JiQXZuTjZETFhqZmJTaTdULU5yWDdhMDhfVg?oc=5"
-        },
-        {
-          "id": 11,
-          "headline": "Claude Design: разбор инструмента генеративного дизайна",
-          "description": "Обзор возможностей интерфейса от Anthropic для продуктовых дизайнеров. Оценка ценности и сценариев применения.",
-          "source": "felloai.com",
-          "favicon_char": "F",
-          "favicon_color": "#1890FF",
-          "published_at": "2026-12-26",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fc0tZNDF6a1pOV0dsbGxsUF9pNl9iNlBLd0NncTR4ZjVBYjNJLW9UZl9fRDBQdkJXR2dxclM5LTZHQjJFd3hkZnVhZFJCa096V0hBX1U4cw?oc=5"
-        },
-        {
-          "id": 12,
-          "headline": "Исследование Canva: 74% теряют интерес к ИИ-айдентике",
-          "description": "Статистика пользовательского восприятия визуалов, сгенерированных нейросетями. Важно для баланса бренда.",
-          "source": "emergent.sh",
-          "favicon_char": "E",
-          "favicon_color": "#00C4CC",
-          "published_at": "2026-12-26",
+          "id": 6,
+          "headline": "Финансовые показатели Figma на фоне роста продаж",
+          "description": "Анализ бизнес-модели Figma и её позиций на рынке инструментов для продуктовых дизайнеров.",
+          "source": "trefis.com",
+          "favicon_char": "T",
+          "favicon_color": "#000000",
+          "published_at": "2026-12-28",
           "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb25oenRWU3pzUlZYYzBfVGNXRVBDcmM2LWNONDF5R2U2YUNucUtuZEJrZVYtVW5rVE5RTmdLb0gzRU9IMm94enZnNnotZ2F6b281LWxLTkQyUm5vcGphSV9ZcGEzR3JVQWRaS0JJRGdqSzRHd05qMmkzQS1BR0d1Wl9vMEhucTRjMFE?oc=5"
-        },
-        {
-          "id": 13,
-          "headline": "Топ-12 голосовых AI-технологий 2026 года для интерфейсов",
-          "description": "Обзор полнодуплексных моделей и voice computer use. Помогает проектировать голосовые сценарии в продуктах.",
-          "source": "marktechpost.com",
-          "favicon_char": "M",
-          "favicon_color": "#FF6B00",
-          "published_at": "2026-12-27",
-          "read_min": 6,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORDBXZXpHNUFfRDMwa2ZoUFZNNlVVVW1CNWRQV0hfem9hcFp4MU16LVFCSnBhY0VjSWJLUFkzbjYwVTZJSnhPSDdjdlNJd0FSNV96dWpqMTJseEdaQUdlTXpQWXRpcWRhaF9MbTBLRnQwaUc3MzA5UTRIaXJuVEVhVk9jd9IBgwFBVV95cUxORDBXZXpHNUFfRDMwa2ZoUFZNNlVVVW1CNWRQV0hfem9hcFp4MU16LVFCSnBhY0VjSWJLUFkzbjYwVTZJSnhPSDdjdlNJd0FSNV96dWpqMTJseEdaQUdlTXpQWXRpcWRhaF9MbTBLRnQwaUc3MzA5UTRIaXJuVEVhVk9jdw?oc=5"
-        },
-        {
-          "id": 14,
-          "headline": "Итоги 2026 года: главные релизы 3D-софта и новых инструментов",
-          "description": "Сводка обновлений профессионального софта для работы с графикой и визуализацией.",
-          "source": "80.lv",
-          "favicon_char": "8",
-          "favicon_color": "#222222",
-          "published_at": "2026-12-24",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZWh1RTNaSEYtTDZRall6TnZFc0tkMDZJMzFwS1BTQlV6ZGM1OE5mZEc0UUhMX1o1YXB5UXFpS2tnYjdZcU1BRlFNZ1hYaVNaOFUyUHh6Vm9Hdk54VmF2eTZzTmRPdUVUck8zYllSZlY5dG1GSHlwbVlISmVvVmRuNnFB?oc=5"
-        },
-        {
-          "id": 15,
-          "headline": "Обзор лучших приложений для дизайна логотипов на 2027 год",
-          "description": "Анализ лидеров рынка, где ИИ-функции трансформируют создание брендинга для массовой аудитории.",
-          "source": "ibtimes.com.au",
-          "favicon_char": "I",
-          "favicon_color": "#00539F",
-          "published_at": "2026-12-25",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjdWZ1dRajFJX0ZMU3Z6SzUwZ1JXSHBYVHNqZW1WY1V2QlVkRExCLVdaWDU3amtaMWpPdE9ObXRWckxLa0Y2NWgtS1JfZ3laWFJFRnNDRlBOSGdRbWRTaXBPdFFqNy1falQ3XzFkNC1ZaThKLUlJV0FKdExTUmE0REdRX1A?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3c4SHBXbUZUNkhvMVFQN1ZmLVQ2NlZnUnlBME5MQ3p6Z2xCS29Sd213MVlpd1VnbVJLaTlTQ3ZvdkpobV9kREg2cF9jUE9DNHYwUVk5cnk2SXlmcmhzTjdsX1YtTU9LTklKSmhVRmdKQUoyT2pMbzl6Y1k5WmxXUUs1NElVell6N3lyaWtFQk0yOGF0dG9iR3M0UjMwR3VWVTN1SjItd1Aydw?oc=5"
         }
       ]
     },
@@ -212,32 +104,7 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 16,
-          "headline": "Топ-10 разработок для автоматизированных складов",
-          "description": "Обзор логистических и складских инноваций. Полезно для понимания инфраструктурных процессов маркетплейсов.",
-          "source": "therobotreport.com",
-          "favicon_char": "T",
-          "favicon_color": "#E63946",
-          "published_at": "2026-12-28",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEpCY21HZDN1X3B3eFZab3ZuT2ItSzByZFdiOFYwY19DazF0bDZBTjdEQnVsM2huTmVGY0Y2SUZiLTB5aEdnOUJ2alNYbzRxYUoyRFNvWDhXMUR3bl9BcEhvenBLT0FrdzFnQlNmR083Y0VYWnE5YkxnbHZZM3l5ejdkY01kVl9HbzBR?oc=5"
-        },
-        {
-          "id": 17,
-          "headline": "Ambi Robotics представляет AmbiVision для центров выдачи",
-          "description": "Применение компьютерного зрения в логистике платформ. Решения для улучшения скорости обработки заказов.",
-          "source": "therobotreport.com",
-          "favicon_char": "T",
-          "favicon_color": "#E63946",
-          "published_at": "2026-12-25",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1h6cGhVTy1mU1NTeW4yS3NaTGQ1ZERJNlVybkhDd2s2Z3pIbzV4OHA2cTRnX2dyaEdaYUJkX0U3dTdDbENIUl90cmJvY2hhOVgxTkIwbFNsODhZbGw1NllId1haYktmb0NIOHM1aUhWR2g0WEp6NzFNajFoM1ZXLUZGdVlTM2U5cHdzcHAwdGNnaEV0emFpX2JQRnFRclk?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
