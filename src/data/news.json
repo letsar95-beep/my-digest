@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:56:42",
+  "updated_at": "2026-12-29T05:01:32",
   "next_issue_at": "2026-12-31T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,39 +11,39 @@
       "items": [
         {
           "id": 1,
-          "headline": "Паттерны карточек в веб-дизайне",
-          "description": "Разбор того, как Card UI доминирует в современных интерфейсах. Полезно для проектирования каталогов услуг.",
-          "source": "designmodo.com",
-          "favicon_char": "D",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-25",
-          "read_min": 4,
+          "headline": "Лучшие темы, статьи и видео 2026 года по версии Якоба Нильсена",
+          "description": "Итоги года от эксперта по юзабилити: ключевые инсайты и тренды в UX, важные для развития цифровых продуктов.",
+          "source": "jakobnielsenphd.substack.com",
+          "favicon_char": "J",
+          "favicon_color": "#FF6700",
+          "published_at": "2026-12-28",
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZDF0dGdEUFFSLUxZRjF4QVNzWlF2RTBUaXlCdHp0N04zQWc4VmlKaktyVmdsRUV6eVBMZTFFTnhYa0lDTmZZanc3ZVpNc1NxNVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nVEszRVZjWmxNOHcxa2pqUExRbU1OODVEb0NPODdLeXVuQVdGcWpJTTZsX0J3ejk4Slc5Ny1penFSXzc5U1hab0NCQjE3c1lGSloxY2lsenFXSTV2VUVLbWc4c1BFYWVPU2NPSkZ0T0p1RWVW?oc=5"
         },
         {
           "id": 2,
-          "headline": "Проектирование финансовых продуктов в Африке",
-          "description": "Опыт создания цифровых кошельков, которым доверяют пользователи. Важные инсайты по доверию и UX.",
-          "source": "businessday.ng",
-          "favicon_char": "B",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-26",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUo0TmxHWkw1UkF2V09VaFJuS2I4MzFIbi13YVRvWWczWHR5ek5YMnBXSVBUVXYyckFkNUFQWEJNOHI0UmlXSFZUR0p1WlN4WDRucTZUaG1zaWdGNjBhSm1iaWQ1QTgwUzBPZ3ZXcXlreFZqNXdyZG9wcEp1cTAxWFBwcHh5YXo2MUpST05TMm1WM0NtdHI2a1Z0eUJnVFlWR3RySFRyLUxpb2JUcVU1a3ZDNkRkT0ZfUXNoOERKYzk2ZGdPeHc?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Почему пользователи бросают медицинские приложения",
-          "description": "Исследование причин оттока аудитории и способы повышения вовлеченности через продуктовый дизайн.",
+          "headline": "Почему пациенты бросают медицинские приложения и как поднять вовлеченность",
+          "description": "Разбор причин отказа пользователей от health-сервисов. Полезные практики онбординга и удержания для продуктовых команд.",
           "source": "bignewsnetwork.com",
           "favicon_char": "B",
-          "favicon_color": "#6750A4",
+          "favicon_color": "#1CB0F6",
           "published_at": "2026-12-25",
           "read_min": 4,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVdwcGE3RFQ2TjB1LVkxdW1fdjkyWE5fbXh1WFlGZGxvZmVsd2tHTjlzZV94cFNXeFJWaEJNcFJ6NWFlbkRXN0dZWE1CRndHYWpSb2Q1ckFmZVVad0REQjFrckxBMTZPekpkMGNvOWRjOWNUSllGU00tZ0UzY3BiNVdoNmxWbHlhazFDa0NyTTA0MldMdmNud3JpbHBpMmVlZUhwYjZ3VEFJTi1r?oc=5"
+        },
+        {
+          "id": 3,
+          "headline": "Проектирование доверия и удобства в финансовых продуктах для Африки",
+          "description": "Кейс о создании доступных интерфейсов цифровых кошельков. Важные паттерны UX для формирования доверия у новой аудитории.",
+          "source": "businessday.ng",
+          "favicon_char": "B",
+          "favicon_color": "#008751",
+          "published_at": "2026-12-26",
+          "read_min": 6,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUo0TmxHWkw1UkF2V09VaFJuS2I4MzFIbi13YVRvWWczWHR5ek5YMnBXSVBUVXYyckFkNUFQWEJNOHI0UmlXSFZUR0p1WlN4WDRucTZUaG1zaWdGNjBhSm1iaWQ1QTgwUzBPZ3ZXcXlreFZqNXdyZG9wcEp1cTAxWFBwcHh5YXo2MUpST05TMm1WM0NtdHI2a1Z0eUJnVFlWR3RySFRyLUxpb2JUcVU1a3ZDNkRkT0ZfUXNoOERKYzk2ZGdPeHc?oc=5"
         }
       ]
     },
@@ -52,32 +52,7 @@
       "title": "Конкуренты",
       "chip_label": "Конкуренты",
       "subtitle": "что меняют конкуренты",
-      "items": [
-        {
-          "id": 4,
-          "headline": "Авито Услуги: рост спроса на ИИ-поздравления",
-          "description": "На платформе зафиксирован многократный рост заказов на услуги с использованием генеративного контента.",
-          "source": "primamedia.ru",
-          "favicon_char": "P",
-          "favicon_color": "#7E32F9",
-          "published_at": "2026-12-28",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iY3pHMlJJX3pydEp0ZzNLWU1hMHdpdzBLeVBhYXBrTWN4YjBNM2duWXF2OHZwaGdSUWRFWEZoVmQ5aWtNZkNQZzZnMA?oc=5"
-        },
-        {
-          "id": 5,
-          "headline": "Алиса AI научилась управлять Яндекс Браузером",
-          "description": "Голосовой ассистент теперь может выполнять сценарии от Госуслуг до оплаты счетов, меняя UX взаимодействия.",
-          "source": "3dnews.ru",
-          "favicon_char": "3",
-          "favicon_color": "#FFCC00",
-          "published_at": "2026-12-25",
-          "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TR2dGdHdCLUJodzdtdnNmTHVDMG5qMGRoaE9Gdm1fTWxMUTAwUVFpR05NQUI4WjNWS3QzV0FXd1FXeWtBTmdtci1ITldhWHZNN2g2b2hWbGV3RTA2MWNXeEt4QUZfcUotVVpoeFpjU1p5S2NmYkJkU2Q0NlTSAYIBQVVfeXFMTm84NkVsd2NWcndKRmREcllwbmZoRUhpQy1yZXp2dzVSZjU0ZXpXOVlwX0VuX1FSNnVKZlRtQzMzTVpOZTg4dkJwbUJvdERuNFpUMDRCTXJTTU1hSVd4R1cwcTYtWmdIeHVvR1RZRkE4LVplcC01WnFjOEI0U1p3SWNJZw?oc=5"
-        }
-      ]
+      "items": []
     },
     {
       "id": "ai",
@@ -86,16 +61,16 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 6,
-          "headline": "Финансовые показатели Figma на фоне роста продаж",
-          "description": "Анализ бизнес-модели Figma и её позиций на рынке инструментов для продуктовых дизайнеров.",
-          "source": "trefis.com",
-          "favicon_char": "T",
-          "favicon_color": "#000000",
-          "published_at": "2026-12-28",
-          "read_min": 3,
+          "id": 4,
+          "headline": "Как искусственный интеллект трансформирует полный цикл разработки ПО",
+          "description": "Обзор влияния нейросетей на процессы проектирования и разработки. Как AI меняет рутинные задачи продуктовых дизайнеров.",
+          "source": "community.nasscom.in",
+          "favicon_char": "C",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-25",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3c4SHBXbUZUNkhvMVFQN1ZmLVQ2NlZnUnlBME5MQ3p6Z2xCS29Sd213MVlpd1VnbVJLaTlTQ3ZvdkpobV9kREg2cF9jUE9DNHYwUVk5cnk2SXlmcmhzTjdsX1YtTU9LTklKSmhVRmdKQUoyT2pMbzl6Y1k5WmxXUUs1NElVell6N3lyaWtFQk0yOGF0dG9iR3M0UjMwR3VWVTN1SjItd1Aydw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pVWt3Zm1IQjBTM09JT0pJemlNazgzQ3RWNXM0OTJmckZ2aU9QS2gtZkw4TjNweXdsMU9HR0tsdjJOMS1CX1l4eWkydElRVTRzektsdmZYOFgwdjRmV2FLUnBra3dNU0JfLW55UGhEMm42ZnloMDhZ?oc=5"
         }
       ]
     },
