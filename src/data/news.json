@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:01:13",
+  "updated_at": "2026-12-31T12:54:37",
   "next_issue_at": "2027-01-04T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,23 +11,23 @@
       "items": [
         {
           "id": 1,
-          "headline": "Тренды типографики на 2027 год",
-          "description": "Обзор актуальных шрифтовых решений: от черного письма до кастомных рукописных шрифтов.",
+          "headline": "Тренды веб-разработки и цифрового дизайна на 2027 год",
+          "description": "Обзор ключевых визуальных трендов, включая типографику и минимализм. Помогает адаптировать дизайн-систему под актуальные ожидания пользователей.",
           "source": "creativebloq.com",
           "favicon_char": "C",
-          "favicon_color": "#E44D26",
-          "published_at": "2026-12-29",
+          "favicon_color": "#E53935",
+          "published_at": "2026-12-28",
           "read_min": 4,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGFtd1M1ZDRfYVBRSzA5ZHFFRkg4VmpzRVpYUE14R2g2b0xSc0NRWFNnUExENlQyYVZ3QUw4ZjA0cFFXT2tYNm1iNHFDcktUeXRrS2FpTUtBR1hDUEcxdXBRVGM4dFVNM3dLTjFKdWkzSnNwZ0ExeUx3cld6QzloMHI0Nk9MN1JERUZOVktaQkwtb1Iyci1ncXVZUzJid0MwUkZXMVFzM00xQ2stZ0NQak5SalZHcVlmNGNEbmZBUnJmSlE?oc=5"
         },
         {
           "id": 2,
-          "headline": "AI-инструменты в продуктовом дизайне",
-          "description": "Shopify поделился актуальными советами и обзором инструментов для продуктовых дизайнеров.",
+          "headline": "AI в продуктовом дизайне: актуальные инструменты и советы",
+          "description": "Практическое руководство по внедрению нейросетей в ежедневные процессы UI/UX-дизайнера для ускорения прототипирования.",
           "source": "shopify.com",
           "favicon_char": "S",
-          "favicon_color": "#96bf48",
+          "favicon_color": "#96BF48",
           "published_at": "2026-12-28",
           "read_min": 5,
           "is_ui_update": false,
@@ -35,15 +35,15 @@
         },
         {
           "id": 3,
-          "headline": "Итоги 2026 года от Якоба Нильсена",
-          "description": "Подборка лучших тем, статей и видео по UX-исследованиям и юзабилити за прошедший год.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6700",
-          "published_at": "2026-12-28",
-          "read_min": 6,
+          "headline": "Типографика 2027: кастомные шрифты и ручная работа",
+          "description": "Анализ шрифтовых трендов, которые формируют уникальный визуальный язык цифровых продуктов в новом году.",
+          "source": "creativebloq.com",
+          "favicon_char": "C",
+          "favicon_color": "#E53935",
+          "published_at": "2026-12-29",
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nVEszRVZjWmxNOHcxa2pqUExRbU1OODVEb0NPODdLeXVuQVdGcWpJTTZsX0J3ejk4Slc5Ny1penFSXzc5U1hab0NCQjE3c1lGSloxY2lsenFXSTV2VUVLbWc4c1BFYWVPU2NPSkZ0T0p1RWVW?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV0xNZ2xGR3FzU1ZWN2hwUFhqd2FrX1ZEOXlET21hYU9EUDhMejF4TFpkdHpQU2drekdDQ3BxSFozV0pWRERteUtCNUpUaldaa0VrQ3JBbVNmbkxoOE41NElmSE5fVkxDUXlvRzRSRXF3aTd3RWpaMmxZREk0bkNsUm5NX0hUOEtFRG5iZU5fb1V0SEotS2pXRC1zSXlKYVB6b3lz?oc=5"
         }
       ]
     },
@@ -55,11 +55,11 @@
       "items": [
         {
           "id": 4,
-          "headline": "Авито Услуги: рост спроса на ИИ-поздравления",
-          "description": "В сервисе зафиксировали резкий рост интереса пользователей к услугам с использованием искусственного интеллекта.",
+          "headline": "Авито Услуги фиксируют рост спроса на ИИ-поздравления",
+          "description": "Анализ пользовательского поведения на платформе показал резкий рост востребованности услуг с применением нейросетей.",
           "source": "primamedia.ru",
           "favicon_char": "P",
-          "favicon_color": "#6750A4",
+          "favicon_color": "#00AAFF",
           "published_at": "2026-12-28",
           "read_min": 3,
           "is_ui_update": false,
@@ -67,8 +67,8 @@
         },
         {
           "id": 5,
-          "headline": "Онлайн-страхование питомцев на Авито",
-          "description": "На платформе появилась новая функция оформления страховки для домашних животных прямо в интерфейсе.",
+          "headline": "На Авито появилась возможность онлайн-страхования питомцев",
+          "description": "Новый финансовый продукт интегрирован в экосистему классифайда, расширяя сценарии безопасного взаимодействия пользователей.",
           "source": "reporter63.ru",
           "favicon_char": "R",
           "favicon_color": "#6750A4",
@@ -87,27 +87,27 @@
       "items": [
         {
           "id": 6,
-          "headline": "Лучшие AI-инструменты для UI-дизайна",
-          "description": "Тестирование пяти популярных платформ для генерации и прототипирования интерфейсов по единому брифу.",
-          "source": "felloai.com",
-          "favicon_char": "F",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-27",
-          "read_min": 5,
+          "headline": "Генератор Arcadium 3D переводит идеи в редактируемые 3D-модели",
+          "description": "Новый инструмент позволяет создавать объемные планировки без навыков профессионального 3D-моделирования через текстовый промпт.",
+          "source": "globenewswire.com",
+          "favicon_char": "G",
+          "favicon_color": "#1F618D",
+          "published_at": "2026-12-30",
+          "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UWEtUFMya0MtNWt5eVdVUkIxclB1OGhpd1EzRVlPX0VscVdzSE1QVW5FRnZQYndST0JiQXZuTjZETFhqZmJTaTdULU5yWDdhMDhfVg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXFZRkpfd3BtNnBmX0R0clc3ZmpWak9aUlRTcldzbkg0Q3puOE92Nnl2d1dJVmYxMzljanhoQldDTGFpbm1FbFkzc0dmeE9vdWpibHcwTEVEb0Z5bjRMSGtTVkN4UUNHYVR4XzM3VmxWcHFsY21JRnpYQmNlRmVEcVlCdmVqc3EyYlJzR2xXMDgxZ09yRlhfU1lmU3Nfb2hPQUMzTVlHWnVsS1JmdVhqNTY1V0w1YlMzLVBOajdXbGJGVWxHRnF0ZzJhMzg4YVFCLXJqVTZjYUZ4cVVERjQ4bDBEcGMwdElodjJ1Qmw0aG1uWTRE?oc=5"
         },
         {
           "id": 7,
-          "headline": "Arcadium 3D: дизайн интерьеров без навыков",
-          "description": "Новый инструмент превращает идеи в редактируемые 3D-пространства с помощью генеративного ИИ.",
-          "source": "globenewswire.com",
-          "favicon_char": "G",
+          "headline": "Обзор платформы DesignX с базой из 36 тысяч шаблонов",
+          "description": "Агентские навыки автоматизации дизайна помогают быстро собирать макеты на основе готовых дизайн-систем.",
+          "source": "explainx.ai",
+          "favicon_char": "E",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-30",
-          "read_min": 4,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXFZRkpfd3BtNnBmX0R0clc3ZmpWak9aUlRTcldzbkg0Q3puOE92Nnl2d1dJVmYxMzljanhoQldDTGFpbm1FbFkzc0dmeE9vdWpibHcwTEVEb0Z5bjRMSGtTVkN4UUNHYVR4XzM3VmxWcHFsY21JRnpYQmNlRmVEcVlCdmVqc3EyYlJzR2xXMDgxZ09yRlhfU1lmU3Nfb2hPQUMzTVlHWnVsS1JmdVhqNTY1V0w1YlMzLVBOajdXbGJGVWxHRnF0ZzJhMzg4YVFCLXJqVTZjYUZ4cVVERjQ4bDBEcGMwdElodjJ1Qmw0aG1uWTRE?oc=5"
+          "published_at": "2026-12-31",
+          "read_min": 3,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaTdLck9EWmVCNmpJQUJtM21Yc0ctZzZyXzZWaURrMkVXSGRETHBJbU1xZW5BSHRTeWwyMWlNMVJzQWd5eC11Z2dLWEstNXVZNUtXUGxKSGl3Z1gzMTYyTnc1SFd3YUVQZXZmbHhiYi1JUVc2M1FJVFd4MGZQVktFT1JYWTZkWk0xTGF4alBPRFdjZW16S0dldHB4TjBTRm9KTExGUFl0Uzh5dXVsY0VlS0hNN0c5NmI3M1BKWlI4VQ?oc=5"
         }
       ]
     },
