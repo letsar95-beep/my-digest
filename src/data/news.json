@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T05:02:43",
-  "next_issue_at": "2026-12-31T10:00:00",
+  "updated_at": "2026-12-31T05:01:13",
+  "next_issue_at": "2027-01-04T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
     {
@@ -11,39 +11,39 @@
       "items": [
         {
           "id": 1,
-          "headline": "Тренды типографики на 2027 год: акцидентные и рукописные шрифты",
-          "description": "Обзор ключевых типографических трендов: от черного письма до кастомных шрифтовых решений ручной работы.",
+          "headline": "Тренды типографики на 2027 год",
+          "description": "Обзор актуальных шрифтовых решений: от черного письма до кастомных рукописных шрифтов.",
           "source": "creativebloq.com",
           "favicon_char": "C",
-          "favicon_color": "#E53935",
+          "favicon_color": "#E44D26",
           "published_at": "2026-12-29",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV0xNZ2xGR3FzU1ZWN2hwUFhqd2FrX1ZEOXlET21hYU9EUDhMejF4TFpkdHpQU2drekdDQ3BxSFozV0pWRERteUtCNUpUaldaa0VrQ3JBbVNmbkxoOE41NElmSE5fVkxDUXlvRzRSRXF3aTd3RWpaMmxZREk0bkNsUm5NX0hUOEtFRG5iZU5fb1V0SEotS2pXRC1zSXlKYVB6b3lz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGFtd1M1ZDRfYVBRSzA5ZHFFRkg4VmpzRVpYUE14R2g2b0xSc0NRWFNnUExENlQyYVZ3QUw4ZjA0cFFXT2tYNm1iNHFDcktUeXRrS2FpTUtBR1hDUEcxdXBRVGM4dFVNM3dLTjFKdWkzSnNwZ0ExeUx3cld6QzloMHI0Nk9MN1JERUZOVktaQkwtb1Iyci1ncXVZUzJid0MwUkZXMVFzM00xQ2stZ0NQak5SalZHcVlmNGNEbmZBUnJmSlE?oc=5"
         },
         {
           "id": 2,
-          "headline": "Лучший логотип 2026 года и сила минималистичного дизайна",
-          "description": "Анализ знаковых айдентик уходящего года доказывает долговечность и эффективность чистого минимализма.",
-          "source": "creativebloq.com",
-          "favicon_char": "C",
-          "favicon_color": "#E53935",
+          "headline": "AI-инструменты в продуктовом дизайне",
+          "description": "Shopify поделился актуальными советами и обзором инструментов для продуктовых дизайнеров.",
+          "source": "shopify.com",
+          "favicon_char": "S",
+          "favicon_color": "#96bf48",
           "published_at": "2026-12-28",
-          "read_min": 3,
+          "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdW44YzVxVndFR0dkUnR5SER2aGFvR01pTWE3MUxHaXNzVEc5NXFKeWZnNWFzRG5aOVFQaVVFTG9sQTRCanMtZmxQX2lWV1VBQU9ZRk1ENjNiQ1F5ZE5jZmthSWZlQjUyQjV3dFFYRnA1Y3gyVUU5MUtoaGkwWlpHaUdRYnBBelpjTnRKTVI5RUVHMUNodjUzRVk1ZGY4SGxza1hDeg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aM2M0R2E4OG1qQzVrbW5iVk96Wmd2YVo2cXAteEYzRVdwbUFILV9GbmlyZ1VvTXJLUnF6RF9ETllPQnRnWlFHNFJVMUpJOVFKWUt6VUJjamxNY2dxMGc?oc=5"
         },
         {
           "id": 3,
-          "headline": "Защита авторских прав для UI: иконки, интерфейсы и анимации",
-          "description": "Новые юридические инициативы и требования для получения явной защиты элементов дизайна приложений.",
-          "source": "medianews4u.com",
-          "favicon_char": "M",
-          "favicon_color": "#1E88E5",
-          "published_at": "2026-12-30",
-          "read_min": 5,
+          "headline": "Итоги 2026 года от Якоба Нильсена",
+          "description": "Подборка лучших тем, статей и видео по UX-исследованиям и юзабилити за прошедший год.",
+          "source": "jakobnielsenphd.substack.com",
+          "favicon_char": "J",
+          "favicon_color": "#FF6700",
+          "published_at": "2026-12-28",
+          "read_min": 6,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTk1cW1BYUNxM0VVLWh4RjhNbnliczBJOWZ2TUhJT3FUNF81ajJlY09hQ1ltb09NREhhcGtFUmZGeGI4Zi15N3hxWmVoVW5lVjJTVlY4MDNmbEZJV3RERllrMUktRVVfZ1o0TDJGLXVwcEZGLXAwRmRibHRWcWdaeWxnMHIyaWFhYThUSXBKRHRqRnVCU0J4N1ptdDQzOXNiNE9TOVdJRkpyc280bHE5WWdB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nVEszRVZjWmxNOHcxa2pqUExRbU1OODVEb0NPODdLeXVuQVdGcWpJTTZsX0J3ejk4Slc5Ny1penFSXzc5U1hab0NCQjE3c1lGSloxY2lsenFXSTV2VUVLbWc4c1BFYWVPU2NPSkZ0T0p1RWVW?oc=5"
         }
       ]
     },
@@ -55,27 +55,27 @@
       "items": [
         {
           "id": 4,
-          "headline": "Авито Услуги: четырехкратный рост спроса на ИИ-поздравления",
-          "description": "Платформа фиксирует взрывной рост популярности услуг по генерации контента и поздравлений с помощью нейросетей.",
+          "headline": "Авито Услуги: рост спроса на ИИ-поздравления",
+          "description": "В сервисе зафиксировали резкий рост интереса пользователей к услугам с использованием искусственного интеллекта.",
           "source": "primamedia.ru",
           "favicon_char": "P",
-          "favicon_color": "#00AAFF",
+          "favicon_color": "#6750A4",
           "published_at": "2026-12-28",
-          "read_min": 2,
+          "read_min": 3,
           "is_ui_update": false,
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iY3pHMlJJX3pydEp0ZzNLWU1hMHdpdzBLeVBhYXBrTWN4YjBNM2duWXF2OHZwaGdSUWRFWEZoVmQ5aWtNZkNQZzZnMA?oc=5"
         },
         {
           "id": 5,
-          "headline": "Авито подвел итоги 2026 года на рынке ремонта и строительства",
-          "description": "Аналитика платформы показывает изменение потребительского поведения и рост спроса на точечные услуги в сегменте.",
-          "source": "mkset.ru",
-          "favicon_char": "M",
+          "headline": "Онлайн-страхование питомцев на Авито",
+          "description": "На платформе появилась новая функция оформления страховки для домашних животных прямо в интерфейсе.",
+          "source": "reporter63.ru",
+          "favicon_char": "R",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-29",
+          "published_at": "2026-12-30",
           "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTXNGalJCalRyOFR5RG45R2UzdjlSM3FrUnFCU3VpME53UEFXLXNGOGh1MkZzUnREclRvdk1tWlRBc2drQkpkS1MxcFlLc25uWjByQXl5MUU0RFpvQ2FCWTN0YmZqRV81VktoMzZyQlMwR0ViNi1Fb24yV01hY2p6TndBcjZvMjl1OEFoOElrVk4tUDFScWlfN3l1Umk4b0o0MXMtaHpONA?oc=5"
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGVJcXVpYjkwU2Vsa1lFOUwwR1FCQUJhcnlYRVM4TFJPN1VoUmZMMHpfeUppX3dwaTdDcUJCcDlFVWFkR0FEa1JlMGlKQUE3d1NhT2NvRzdNRUxmUEN1OEo4T0h3VFhpMGxxbVktOW9VNmpFbkVHZzFJZnJvLURaODlWbGo5OWw2OTFsSlV4bVJURWN1ZFNNeG9mYw?oc=5"
         }
       ]
     },
@@ -87,15 +87,27 @@
       "items": [
         {
           "id": 6,
-          "headline": "Итоги 2026: ключевые материалы и темы по версии Якоба Нильсена",
-          "description": "Подборка главных статей эксперта по юзабилити, включая влияние искусственного интеллекта на UX-практики.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6600",
-          "published_at": "2026-12-28",
+          "headline": "Лучшие AI-инструменты для UI-дизайна",
+          "description": "Тестирование пяти популярных платформ для генерации и прототипирования интерфейсов по единому брифу.",
+          "source": "felloai.com",
+          "favicon_char": "F",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-27",
           "read_min": 5,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nVEszRVZjWmxNOHcxa2pqUExRbU1OODVEb0NPODdLeXVuQVdGcWpJTTZsX0J3ejk4Slc5Ny1penFSXzc5U1hab0NCQjE3c1lGSloxY2lsenFXSTV2VUVLbWc4c1BFYWVPU2NPSkZ0T0p1RWVW?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UWEtUFMya0MtNWt5eVdVUkIxclB1OGhpd1EzRVlPX0VscVdzSE1QVW5FRnZQYndST0JiQXZuTjZETFhqZmJTaTdULU5yWDdhMDhfVg?oc=5"
+        },
+        {
+          "id": 7,
+          "headline": "Arcadium 3D: дизайн интерьеров без навыков",
+          "description": "Новый инструмент превращает идеи в редактируемые 3D-пространства с помощью генеративного ИИ.",
+          "source": "globenewswire.com",
+          "favicon_char": "G",
+          "favicon_color": "#6750A4",
+          "published_at": "2026-12-30",
+          "read_min": 4,
+          "is_ui_update": true,
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcXFZRkpfd3BtNnBmX0R0clc3ZmpWak9aUlRTcldzbkg0Q3puOE92Nnl2d1dJVmYxMzljanhoQldDTGFpbm1FbFkzc0dmeE9vdWpibHcwTEVEb0Z5bjRMSGtTVkN4UUNHYVR4XzM3VmxWcHFsY21JRnpYQmNlRmVEcVlCdmVqc3EyYlJzR2xXMDgxZ09yRlhfU1lmU3Nfb2hPQUMzTVlHWnVsS1JmdVhqNTY1V0w1YlMzLVBOajdXbGJGVWxHRnF0ZzJhMzg4YVFCLXJqVTZjYUZ4cVVERjQ4bDBEcGMwdElodjJ1Qmw0aG1uWTRE?oc=5"
         }
       ]
     },
