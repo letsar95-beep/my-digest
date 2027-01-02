@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:01:03",
+  "updated_at": "2027-01-02T05:01:08",
   "next_issue_at": "2027-01-04T10:00:00",
   "schedule": "по понедельникам и четвергам",
   "sections": [
@@ -11,51 +11,27 @@
       "items": [
         {
           "id": 1,
-          "headline": "Эволюция AI в продуктовом дизайне: итоги 2026 года",
-          "description": "Обзор ключевых изменений в инструментах генеративного дизайна и прототипирования за прошедший год.",
-          "source": "shopify.com",
-          "favicon_char": "S",
-          "favicon_color": "#96bf48",
-          "published_at": "2026-12-28",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RU3hkT1h1bWNRLWx4TTRNRGpQVXRJZWNDVVgtb0R2SFpjaU8wM2FyUTRRbDN0OExBeFM1VF9GNVdWaGdOaVZHV2NhamhOdG1saHo2eC1PUV84UQ?oc=5"
-        },
-        {
-          "id": 2,
-          "headline": "Тренды веб-разработки и интерфейсов на 2027 год",
-          "description": "Подборка лучших портфолио и актуальных примеров проектирования интерфейсов для вдохновения.",
-          "source": "hostinger.com",
-          "favicon_char": "H",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-29",
-          "read_min": 4,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnVUNnVmptTTB1akdUd0dEb3kzT3hfaXNrTTF3YnhabExPX2xkQ25iWHMxWHdLbkVubzNmVFVyUnRHSnJGQ1Rod2NueFZXV2lsLWFVNlExMFNRQVN0Q1QtLVZjNEJLdlA4b2ZyaFUyQzI?oc=5"
-        },
-        {
-          "id": 3,
-          "headline": "Итоги года от Якоба Нильсена: лучшие UX-статьи",
-          "description": "Главные материалы по юзабилити и пользовательскому опыту за 2026 год от эксперта индустрии.",
-          "source": "jakobnielsenphd.substack.com",
-          "favicon_char": "J",
-          "favicon_color": "#FF6700",
-          "published_at": "2026-12-28",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nVEszRVZjWmxNOHcxa2pqUExRbU1OODVEb0NPODdLeXVuQVdGcWpJTTZsX0J3ejk4Slc5Ny1penFSXzc5U1hab0NCQjE3c1lGSloxY2lsenFXSTV2VUVLbWc4c1BFYWVPU2NPSkZ0T0p1RWVW?oc=5"
-        },
-        {
-          "id": 4,
-          "headline": "Дизайн-агентство Goodpatch и проектирование бизнес-моделей",
-          "description": "Как продуктовый подход помогает создавать не просто интерфейсы, а устойчивые бизнес-системы.",
-          "source": "yespress.io",
-          "favicon_char": "Y",
-          "favicon_color": "#6750A4",
+          "headline": "Эволюция дизайна в 2026 году: от онлайна к физическому миру",
+          "description": "Лучшие дизайн-решения года выходили за рамки экранов. Полезно для продуктовых дизайнеров, расширяющих кругозор.",
+          "source": "creativebloq.com",
+          "favicon_char": "C",
+          "favicon_color": "#E44D26",
           "published_at": "2026-12-30",
           "read_min": 4,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5JakllS1c1UmM0QURra0x5TGhWeVpkWk9rTXdPUFV1LS0tOGdCMWxMVXZJT09SVzRKbFJ4RGFxWmJCMkk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGFtd1M1ZDRfYVBRSzA5ZHFFRkg4VmpzRVpYUE14R2g2b0xSc0NRWFNnUExENlQyYVZ3QUw4ZjA0cFFXT2tYNm1iNHFDcktUeXRrS2FpTUtBR1hDUEcxdXBRVGM4dFVNM3dLTjFKdWkzSnNwZ0ExeUx3cld6QzloMHI0Nk9MN1JERUZOVktaQkwtb1Iyci1ncXVZUzJid0MwUkZXMVFzM00xQ2stZ0NQak5SalZHcVlmNGNEbmZBUnJmSlE?oc=5"
+        },
+        {
+          "id": 2,
+          "headline": "Применение UX-грамматики для кодирования аффордансов",
+          "description": "Новое исследование интерфейсных паттернов помогает точнее проектировать интерактивные элементы в цифровых продуктах.",
+          "source": "cambridge.org",
+          "favicon_char": "C",
+          "favicon_color": "#00539F",
+          "published_at": "2026-12-31",
+          "read_min": 6,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPaTk2Q3dtbnEtWnlBUC1ZM3Q0eUJIME01QXUyRThiTGItSjRxQU95S2ZZZ0c3OFFHcDJKMmctSVFkZUVXU0lNY0tiUUs3TUd2bmhCZmRidFJtVzd6TGRPMDNvMWdfUWtHNWlmNWlxaG1DUzU4cXdlTC14UXJHdzNOQlJqNW4tTVpGeXZ0RXV5OVU4NUJQVlp5cm9GVWxmOEIyTmtxZXk3M2thcU9Tak9IUHlFTDhNcW1NT3RvODVLSHFoRVg3R09Ob0lBQVh4d2haTW5vTHFyQ1dWRDJwd0kzMjJzb0xCMEN2cXU2c1hSLWp3dDVyamJNRVh0bkw3R1hXZ09N?oc=5"
         }
       ]
     },
@@ -66,28 +42,28 @@
       "subtitle": "что меняют конкуренты",
       "items": [
         {
-          "id": 5,
-          "headline": "Авито подвел итоги 2026 года на рынке ремонта и услуг",
-          "description": "Анализ роста спроса на точечные услуги ремонта и строительство в категориях платформы.",
-          "source": "mkset.ru",
-          "favicon_char": "M",
-          "favicon_color": "#00AAFF",
-          "published_at": "2026-12-29",
-          "read_min": 3,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTXNGalJCalRyOFR5RG45R2UzdjlSM3FrUnFCU3VpME53UEFXLXNGOGh1MkZzUnREclRvdk1tWlRBc2drQkpkS1MxcFlLc25uWjByQXl5MUU0RFpvQ2FCWTN0YmZqRV81VktoMzZyQlMwR0ViNi1Fb24yV01hY2p6TndBcjZvMjl1OEFoOElrVk4tUDFScWlfN3l1Umk4b0o0MXMtaHpONA?oc=5"
-        },
-        {
-          "id": 6,
-          "headline": "На Авито появилась возможность застраховать питомца онлайн",
-          "description": "Новый цифровой сервис расширяет экосистему страховых продуктов платформы для пользователей.",
+          "id": 3,
+          "headline": "Авито запустил онлайн-страхование домашних питомцев",
+          "description": "Маркетплейс расширяет экосистему финансовых услуг для пользователей, интегрируя страховые продукты прямо в интерфейс.",
           "source": "reporter63.ru",
           "favicon_char": "R",
-          "favicon_color": "#6750A4",
+          "favicon_color": "#7B1FA2",
           "published_at": "2026-12-30",
-          "read_min": 2,
+          "read_min": 3,
           "is_ui_update": true,
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGVJcXVpYjkwU2Vsa1lFOUwwR1FCQUJhcnlYRVM4TFJPN1VoUmZMMHpfeUppX3dwaTdDcUJCcDlFVWFkR0FEa1JlMGlKQUE3d1NhT2NvRzdNRUxmUEN1OEo4T0h3VFhpMGxxbVktOW9VNmpFbkVHZzFJZnJvLURaODlWbGo5OWw2OTFsSlV4bVJURWN1ZFNNeG9mYw?oc=5"
+        },
+        {
+          "id": 4,
+          "headline": "Авито подвел итоги 2026 года на рынке ремонта и строительства",
+          "description": "Аналитика платформы показывает ключевые тренды в категории услуг, важные для планирования продуктовых фич в Профи.",
+          "source": "mkset.ru",
+          "favicon_char": "M",
+          "favicon_color": "#2E7D32",
+          "published_at": "2026-12-29",
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTXNGalJCalRyOFR5RG45R2UzdjlSM3FrUnFCU3VpME53UEFXLXNGOGh1MkZzUnREclRvdk1tWlRBc2drQkpkS1MxcFlLc25uWjByQXl5MUU0RFpvQ2FCWTN0YmZqRV81VktoMzZyQlMwR0ViNi1Fb24yV01hY2p6TndBcjZvMjl1OEFoOElrVk4tUDFScWlfN3l1Umk4b0o0MXMtaHpONA?oc=5"
         }
       ]
     },
@@ -98,28 +74,28 @@
       "subtitle": "инструменты, релизы, бета",
       "items": [
         {
-          "id": 7,
-          "headline": "Обзор Canva AI в 2027 году: возможности и тарифы",
-          "description": "Что изменилось в генеративных инструментах платформы и кому стоит переходить на платный тариф.",
-          "source": "memeburn.com",
-          "favicon_char": "M",
+          "id": 5,
+          "headline": "Alibaba представила генеративную модель Qwen Image 3.5",
+          "description": "Новая нейросеть позволяет создавать и точечно редактировать изображения, ускоряя генерацию визуального контента.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
           "favicon_color": "#6750A4",
-          "published_at": "2026-12-28",
-          "read_min": 4,
+          "published_at": "2026-12-30",
+          "read_min": 3,
           "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zeHRIVllENGlmUFhyUnhrSDZjQjVRMDJWZnNpMDRXWUZEdTBTRTg2aWp3NTlUZHpLMFZucWRUOEFYb2swVEc0eEJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEhScnhPNDVraXJGMkhlTWl4Ni1ER0hoc2xsbjNEMFlqMFQ5bVlUUTV5M1dYd01iY1VkaFlYRUtqZjZZRzRhX0hRUG5VN2pHTlcwTlVucDhQVnIwWFNsRzNUOHFJeXdJVEY3UVl4TFI2MmpjWFprU1FGNlZrY1ZuUERXZDJvZVltLVNTZEdBdmtOaFZGYVJiYmFLTUl4TlM0R3JNOQ?oc=5"
         },
         {
-          "id": 8,
-          "headline": "Fable — инструмент моушн-дизайна прямо в браузере",
-          "description": "Разбор веб-интерфейса и возможностей для быстрой анимации продуктовых интерфейсов.",
-          "source": "yespress.io",
-          "favicon_char": "Y",
+          "id": 6,
+          "headline": "Гид по AI-агенту Lovart: кредиты, стоимость и альтернативы",
+          "description": "Обзор возможностей нового инструмента автоматизации дизайн-задач помогает оценить целесообразность его внедрения.",
+          "source": "pasqualepillitteri.it",
+          "favicon_char": "P",
           "favicon_color": "#6750A4",
           "published_at": "2026-12-29",
-          "read_min": 3,
-          "is_ui_update": true,
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE0zWVpWNG5Jbkp2cW5OQkRuTHpQYWRsUFd3ckdGdTdJYXd3RjQ5YVhGWUV5SElvNDU5ajlFWURB?oc=5"
+          "read_min": 4,
+          "is_ui_update": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU25pY1FYWGhmbU5CSVFJOTVWUGJPSVdOanBlVTl3WHFXUVZvWlpJcjl4SGlvV25veEU4bXJtaFNFOVdGa09Pc1lLMmFWSDhTUjBKUWRWNGpsQWZ1MXNCMTJGUVAxSkV3V2hpRkdRZGszUXltUElNTEJBVFE3Y2lYeUtFX1NIZlhUNnBr?oc=5"
         }
       ]
     },
@@ -128,20 +104,7 @@
       "title": "Кейсы маркетплейсов",
       "chip_label": "Маркетплейсы",
       "subtitle": "решения из больших платформ",
-      "items": [
-        {
-          "id": 9,
-          "headline": "Экономика платформ: реальные доходы на DoorDash и Uber",
-          "description": "Исследование заработка исполнителей и метрик вовлеченности на крупнейших двусторонних рынках.",
-          "source": "thecollegeinvestor.com",
-          "favicon_char": "T",
-          "favicon_color": "#6750A4",
-          "published_at": "2026-12-28",
-          "read_min": 5,
-          "is_ui_update": false,
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DWXJub0kxNFVRbTUtTHFRVzJyNzI1TnU4cGhKcWFadURSZ3Q5bmNuWWFWbng0bmNUMDNqYVk3VWxoZU9UWWh1d3ZyLTNobnBxd0RTdm5YUEllOUZYNEVBakMzMXludw?oc=5"
-        }
-      ]
+      "items": []
     }
   ]
 }
